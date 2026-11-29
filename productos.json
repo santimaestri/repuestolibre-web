@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "productos": [
     {
       "id": "MLA4183258980",
@@ -74,17 +74,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4119019870-juego-de-hongos-palanca-para-joystick-xbox-one-blanco-_JM",
       "foto": "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA2229370921",
-      "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Negro",
-      "precio": 3239,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2229370921-juego-de-hongos-palanca-para-joystick-xbox-one-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_713316-MLA120067221695_102026-O.jpg",
       "grupo": "Consolas",
       "full": true,
       "envio_gratis": false
@@ -195,17 +184,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4085232840-kit-gomitas-conductivas-para-joystick-ps5-v2-bdm-020-_JM",
       "foto": "https://http2.mlstatic.com/D_774533-MLA119555611775_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA4085233332",
-      "titulo": "Kit Gomitas Conductivas Para Joystick Ps5 V3 Bdm-030",
-      "precio": 2799,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4085233332-kit-gomitas-conductivas-para-joystick-ps5-v3-bdm-030-_JM",
-      "foto": "https://http2.mlstatic.com/D_751234-MLA120586443800_112026-O.webp",
       "grupo": "Consolas",
       "full": true,
       "envio_gratis": false
@@ -789,17 +767,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4183321780-conector-fpc-display-para-iphone-xs-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_610335-MLA119478188364_112026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA3854595378",
-      "titulo": "Flex Placa Pin De Carga Para iPhone 14 A2649 Repuesto",
-      "precio": 7699,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854595378-flex-placa-pin-de-carga-para-iphone-14-a2649-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_714101-MLA118970544503_102026-O.webp",
       "grupo": "iPhone",
       "full": true,
       "envio_gratis": false
@@ -1773,17 +1740,6 @@
       "envio_gratis": false
     },
     {
-      "id": "MLA2180173155",
-      "titulo": "Flex Power Volumen G200 Para Motorola Repuesto",
-      "precio": 3340,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2180173155-flex-power-volumen-g200-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_829708-MLA119198460305_102026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
       "id": "MLA4066443948",
       "titulo": "Flex Power Volumen G22 E32 Para Motorola Repuesto",
       "precio": 3340,
@@ -1856,17 +1812,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1802224371-modulo-edge-40-edge-40-neo-calidad-incell-para-moto-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_790126-MLA112194506623_052026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": true
-    },
-    {
-      "id": "MLA1802276015",
-      "titulo": "Modulo Edge 50 Pro Incell Xt2403 Edge 50 Pantalla Para Moto Negro",
-      "precio": 55999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1802276015-modulo-edge-50-pro-incell-xt2403-edge-50-pantalla-para-moto-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_922505-MLA116255127894_092026-O.jpg",
       "grupo": "Motorola",
       "full": true,
       "envio_gratis": true
@@ -2620,17 +2565,6 @@
       "envio_gratis": false
     },
     {
-      "id": "MLA4013411662",
-      "titulo": "Flex Power Volumen A03 Core Para Samsung Repuesto",
-      "precio": 3073,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4013411662-flex-power-volumen-a03-core-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_663414-MLA117374502708_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
       "id": "MLA3986835568",
       "titulo": "Flex Power Volumen A03 Para Samsung Repuesto",
       "precio": 3340,
@@ -2780,17 +2714,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2167987169-flex-power-volumen-a23-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_756187-MLA117423791478_102026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA2145292207",
-      "titulo": "Flex Power Volumen A30 Para Samsung Repuesto",
-      "precio": 2399,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2145292207-flex-power-volumen-a30-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_881208-MLA117374882894_102026-O.jpg",
       "grupo": "Samsung",
       "full": true,
       "envio_gratis": false
@@ -3038,17 +2961,6 @@
       "envio_gratis": true
     },
     {
-      "id": "MLA2180172837",
-      "titulo": "Modulo A36 A366 Pantalla Oled Para Samsung Negro",
-      "precio": 69489,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2180172837-modulo-a36-a366-pantalla-oled-para-samsung-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_972086-MLA117424967738_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": true
-    },
-    {
       "id": "MLA2105586572",
       "titulo": "Modulo Pantalla A15 Incell Con Marco Para Samsung Negro",
       "precio": 32999,
@@ -3110,17 +3022,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786545358-placa-de-carga-a20-para-samsung-a205-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_801661-MLA118971037183_102026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA1831561843",
-      "titulo": "Placa De Carga A21s Para Samsung A217 Repuesto Pin Plaqueta",
-      "precio": 6308,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1831561843-placa-de-carga-a21s-para-samsung-a217-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_638306-MLA113049054495_062026-O.jpg",
       "grupo": "Samsung",
       "full": true,
       "envio_gratis": false
