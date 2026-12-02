@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-02",
   "productos": [
     {
       "id": "MLA4183258980",
@@ -217,17 +217,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1992398029-lb-rb-bumper-para-joystick-1914-xbox-series-x-y-s-blanco-_JM",
       "foto": "https://http2.mlstatic.com/D_646177-MLA118970747291_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA2229356615",
-      "titulo": "Membrana Flex Botones Repuesto Para Joystick Ps5 V1 Bdm-010",
-      "precio": 3459,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2229356615-membrana-flex-botones-repuesto-para-joystick-ps5-v1-bdm-010-_JM",
-      "foto": "https://http2.mlstatic.com/D_882749-MLA119236072922_112026-O.webp",
       "grupo": "Consolas",
       "full": true,
       "envio_gratis": false
@@ -1069,20 +1058,9 @@
       "envio_gratis": true
     },
     {
-      "id": "MLA3065787394",
-      "titulo": "Modulo Para iPhone 11 Pro Max Incell Hx Ic Negro",
-      "precio": 43007,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065787394-modulo-para-iphone-11-pro-max-incell-hx-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_943839-MLA108101469684_032026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true
-    },
-    {
       "id": "MLA3065814332",
       "titulo": "Modulo Para iPhone 13 Pro Incell Kd Hd Ic Negro",
-      "precio": 55547,
+      "precio": 58825,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3065814332-modulo-para-iphone-13-pro-incell-kd-hd-ic-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_642717-MLA108101382232_032026-O.webp",
@@ -1542,17 +1520,6 @@
       "envio_gratis": false
     },
     {
-      "id": "MLA3854319408",
-      "titulo": "Flex Main G200 Para Motorola Repuesto",
-      "precio": 5661,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854319408-flex-main-g200-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_607927-MLA115259166592_082026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
       "id": "MLA2032608401",
       "titulo": "Flex Main G32 Para Motorola Repuesto",
       "precio": 4913,
@@ -1592,17 +1559,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854244222-flex-main-g8-play-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_834709-MLA118971020983_102026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA3854244234",
-      "titulo": "Flex Main G9 Plus Para Motorola Repuesto",
-      "precio": 3474,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854244234-flex-main-g9-plus-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_704887-MLA117374841702_102026-O.webp",
       "grupo": "Motorola",
       "full": true,
       "envio_gratis": false
@@ -2202,17 +2158,6 @@
       "envio_gratis": false
     },
     {
-      "id": "MLA2220156419",
-      "titulo": "Conector Fpc Display A23 Para Samsung Repuesto",
-      "precio": 2717,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2220156419-conector-fpc-display-a23-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_760756-MLA119919368923_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
       "id": "MLA2225363245",
       "titulo": "Conector Fpc Display A30 Para Samsung Repuesto",
       "precio": 2670,
@@ -2246,45 +2191,12 @@
       "envio_gratis": false
     },
     {
-      "id": "MLA2220182493",
-      "titulo": "Conector Fpc Display A32 4g Para Samsung Repuesto",
-      "precio": 2717,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2220182493-conector-fpc-display-a32-4g-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_799407-MLA119919309225_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA4194872996",
-      "titulo": "Conector Fpc Display A52 4g Para Samsung Repuesto",
-      "precio": 2717,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4194872996-conector-fpc-display-a52-4g-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_610219-MLA121456227747_112026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
       "id": "MLA2220181035",
       "titulo": "Conector Fpc Display A52s Para Samsung Repuesto",
       "precio": 3180,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2220181035-conector-fpc-display-a52s-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_934697-MLA118273093246_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA4194860492",
-      "titulo": "Conector Fpc Display A54 Para Samsung Repuesto",
-      "precio": 2717,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4194860492-conector-fpc-display-a54-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_694400-MLA121455575541_112026-O.webp",
       "grupo": "Samsung",
       "full": true,
       "envio_gratis": false
@@ -2787,7 +2699,7 @@
     {
       "id": "MLA2105689478",
       "titulo": "Modulo A12 A125f Pantalla Con Marco Para Samsung Negro",
-      "precio": 26524,
+      "precio": 23999,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2105689478-modulo-a12-a125f-pantalla-con-marco-para-samsung-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_882909-MLA93029023004_092025-O.webp",
@@ -2956,17 +2868,6 @@
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786570828-placa-de-carga-a70-para-samsung-a705-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_875359-MLA114774996266_082026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false
-    },
-    {
-      "id": "MLA3786532536",
-      "titulo": "Placa De Carga S21 Para Samsung G991 Repuesto Pin Plaqueta",
-      "precio": 18199,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532536-placa-de-carga-s21-para-samsung-g991-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_684637-MLA117840841564_102026-O.jpg",
       "grupo": "Samsung",
       "full": true,
       "envio_gratis": false
