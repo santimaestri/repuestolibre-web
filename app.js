@@ -47,7 +47,8 @@
     const lista = prods.filter(
       (p) => (grupo === 'Todos' || p.grupo === grupo) && palabras.every((w) => p._q.includes(w))
     );
-    lista.sort((a, b) => ORDEN.indexOf(a.grupo) - ORDEN.indexOf(b.grupo) || a.titulo.localeCompare(b.titulo, 'es'));
+    const mod = (p) => (/^m[oó]dulo/i.test(p.titulo) ? 0 : 1);
+    lista.sort((a, b) => mod(a) - mod(b) || ORDEN.indexOf(a.grupo) - ORDEN.indexOf(b.grupo) || a.titulo.localeCompare(b.titulo, 'es'));
     $('grilla').innerHTML = lista.slice(0, limite).map(card).join('');
     $('ver-mas').hidden = lista.length <= limite;
     $('cuenta').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}`;

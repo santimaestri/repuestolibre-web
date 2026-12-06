@@ -153,6 +153,56 @@ TIPOS = [
 ]
 
 
+TIPO_SLUG = {
+    "Módulo de pantalla": "modulos-de-pantalla", "Placa de carga": "placas-de-carga",
+    "Flex de encendido y volumen": "flex-de-encendido-y-volumen", "Conector FPC de display": "conectores-fpc",
+    "Flex main": "flex-main", "Hongos para sticks": "hongos-para-sticks", "Gomitas conductivas": "gomitas-conductivas",
+    "Membrana de botones": "membranas-de-botones", "Stick analógico": "sticks-analogicos",
+    "Gatillos y botones": "gatillos-y-botones", "Flex de botón": "flex-de-boton", "Pegamento": "pegamentos",
+}
+TIPO_PLURAL = {
+    "Módulo de pantalla": "Módulos de pantalla", "Placa de carga": "Placas de carga",
+    "Flex de encendido y volumen": "Flex de encendido y volumen", "Conector FPC de display": "Conectores FPC de display",
+    "Flex main": "Flex main", "Hongos para sticks": "Hongos para sticks", "Gomitas conductivas": "Gomitas conductivas",
+    "Membrana de botones": "Membranas de botones", "Stick analógico": "Sticks analógicos",
+    "Gatillos y botones": "Gatillos y botones", "Flex de botón": "Flex de botón", "Pegamento": "Pegamentos",
+}
+MARCAS_SOLAS = {"apple", "lg", "motorola", "samsung", "iphone", "xiaomi", "nokia", "huawei", "sony", "nintendo"}
+
+
+def compatibles(p):
+    """Modelos compatibles de la ficha de ML, sin las listas que son sólo marcas."""
+    c = p.get("compatibles") or ""
+    partes = [x.strip() for x in c.split(",") if x.strip()]
+    if not partes or all(x.lower() in MARCAS_SOLAS for x in partes):
+        return []
+    vistos, out = set(), []
+    for x in partes:
+        if x.lower() not in vistos:
+            vistos.add(x.lower())
+            out.append(x)
+    return out
+
+
+def preguntas(p, tnom):
+    q = []
+    if p["grupo"] in CELULARES:
+        q.append(("¿Cómo sé si sirve para mi celular?",
+                  "Mirá el modelo exacto en Ajustes › Acerca del teléfono y comparalo con la lista de compatibles. "
+                  "Si tenés dudas, preguntá en la publicación de Mercado Libre antes de comprar."))
+    if tnom == "Módulo de pantalla":
+        q.append(("¿Qué diferencia hay entre Incell y OLED?",
+                  "Incell es una pantalla LCD con el táctil integrado: es la opción más económica. "
+                  "OLED da colores y negros más parecidos a la pantalla original y cuesta más."))
+    q.append(("¿Cómo lo compro?",
+              "Por Mercado Libre: tocá «Comprar en Mercado Libre». Pagás ahí, con Compra Protegida."))
+    q.append(("¿Hacen factura A?",
+              "Sí. Cargá tus datos fiscales en Mercado Libre cuando comprás."))
+    q.append(("¿Lo puedo devolver?",
+              "Sí. Tenés 30 días desde que lo recibís y la devolución es gratis, por Mercado Libre."))
+    return q
+
+
 def tipo(p):
     t = p["titulo"].lower()
     for rx, nombre, texto in TIPOS:
@@ -277,6 +327,27 @@ def pagina_marca(grupo, ps, mods):
 
 
 CELULARES = ("Samsung", "iPhone", "Motorola", "Xiaomi")
+
+
+def pagina_tipo(n, ps):
+    plural = TIPO_PLURAL[n]
+    s = TIPO_SLUG[n]
+    marcas = []
+    for p in ps:
+        m = MARCA_TITULO[p["grupo"]]
+        if p["grupo"] in CELULARES and m not in marcas:
+            marcas.append(m)
+    titulo = f"{plural}" + (f" para {', '.join(marcas)}" if marcas else "") + " — Repuestolibre"
+    _, texto = next(((a, c) for r, a, c in TIPOS if a == n), (None, ""))
+    desc = (f"{plural}: {len(ps)} productos nuevos" + (f" para {', '.join(marcas)}" if marcas else "")
+            + ". Se compran por Mercado Libre, con garantía y Compra Protegida.")
+    canon = f"{BASE}repuestos/{s}/"
+    migas = [("Inicio", ""), (plural, None)]
+    cuerpo = (f'<main class="wrap listado">{miga(migas, 2)}<h1>{html.escape(plural)}</h1>'
+              f'<p class="sub">{html.escape(texto)} {len(ps)} producto{"s" if len(ps) != 1 else ""}. '
+              'Cada uno se compra por Mercado Libre.</p>'
+              f'<div class="grilla">{"".join(tarjeta(p, 2) for p in ps)}</div></main>')
+    return cabeza(titulo, desc, canon, 2, [miga_ld(migas)]) + cuerpo + PIE.format(b="../../")
 ORDEN_GRUPOS = ["Samsung", "iPhone", "Motorola", "Xiaomi", "Consolas", "Herramientas e insumos", "Otros"]
 
 
@@ -293,10 +364,12 @@ def pagina(p, hermanos=None):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p["titulo"],
-        "image": p["foto"],
+        "image": (p.get("fotos") or [p["foto"]])[:8],
         "description": descripcion(p),
         "sku": p["id"],
         "brand": {"@type": "Brand", "name": "RepuestoLibre"},
+        **({"gtin13": p["gtin"]} if p.get("gtin") and len(p["gtin"]) == 13 else {}),
+        **({"color": p["color"]} if p.get("color") else {}),
         "offers": {
             "@type": "Offer",
             "url": url_pag,
@@ -327,12 +400,34 @@ def pagina(p, hermanos=None):
         if ttexto:
             lineas.append(html.escape(ttexto))
         lineas += [html.escape(c) for c in calidad(p)]
+        if p.get("pantalla") and p["pantalla"].lower() not in ("pegamento",) and not calidad(p):
+            lineas.append("Calidad: " + html.escape(p["pantalla"]) + ".")
         if mods:
             lineas.append("Sirve para: " + ", ".join(
                 f'<a href="../repuestos/{ms}/">{html.escape(mn)}</a>' for mn, ms in mods) + ".")
             if p["grupo"] in CELULARES:
                 lineas.append("Antes de comprar, confirmá el modelo exacto en Ajustes › Acerca del teléfono.")
         sirve = '<h2>Para qué sirve</h2><p>' + "</p><p>".join(lineas) + "</p>"
+    comp = compatibles(p)
+    if comp:
+        sirve += ('<h2>Modelos compatibles</h2><ul class="compat">'
+                  + "".join(f"<li>{html.escape(c)}</li>" for c in comp[:30]) + "</ul>")
+    if tnom and tnom in TIPO_SLUG:
+        sirve += (f'<p><a href="../repuestos/{TIPO_SLUG[tnom]}/">Ver todos los '
+                  f'{html.escape(TIPO_PLURAL[tnom].lower())} →</a></p>')
+    faq = preguntas(p, tnom)
+    faq_html = ('<section class="wrap faq"><h2>Preguntas frecuentes</h2>'
+                + "".join(f"<details><summary>{html.escape(a)}</summary><p>{html.escape(b)}</p></details>" for a, b in faq)
+                + "</section>")
+    ld_faq = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]},
+        ensure_ascii=False)
+    fotos = (p.get("fotos") or [p["foto"]])[:8]
+    galeria = ""
+    if len(fotos) > 1:
+        galeria = ('<div class="galeria">' + "".join(
+            f'<a href="{html.escape(u)}" target="_blank" rel="noopener"><img src="{html.escape(u)}" alt="{t} — foto {i + 1}" loading="lazy"></a>'
+            for i, u in enumerate(fotos[1:], 1)) + "</div>")
     otros = ""
     if hermanos:
         otros = (f'<section class="wrap relacionados"><h2>Otros repuestos para {html.escape(mods[0][0])}</h2>'
@@ -354,6 +449,7 @@ def pagina(p, hermanos=None):
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{ld_miga}</script>
+<script type="application/ld+json">{ld_faq}</script>
 </head>
 <body>
 <header class="top">
@@ -364,7 +460,7 @@ def pagina(p, hermanos=None):
 </header>
 <div class="wrap">{miga(migas, 1)}</div>
 <main class="wrap producto">
-  <img class="producto-foto" src="{html.escape(p['foto'])}" alt="{t}">
+  <div class="producto-fotos"><img class="producto-foto" src="{html.escape(p['foto'])}" alt="{t}">{galeria}</div>
   <div class="producto-info">
     <h1>{t}</h1>
     <div class="precio">{antes}{pesos(p['precio'])}</div>
@@ -376,6 +472,7 @@ def pagina(p, hermanos=None):
     <p><a href="../repuestos/{MARCA_SLUG[p['grupo']]}/">← Ver todos los repuestos para {html.escape(MARCA_TITULO[p['grupo']])}</a></p>
   </div>
 </main>
+{faq_html}
 {otros}
 <footer class="pie"><div class="wrap"><span>© Repuestolibre · Capital Federal, Argentina</span><a href="../devoluciones.html">Cambios y devoluciones</a></div></footer>
 </body>
@@ -394,9 +491,10 @@ def item_feed(p):
         ("g:condition", "new"),
         ("g:price", f"{p['precio']:.2f} ARS"),
         ("g:brand", "RepuestoLibre"),
-        ("g:identifier_exists", "no"),
+        *([("g:gtin", p["gtin"])] if p.get("gtin") else [("g:identifier_exists", "no")]),
         ("g:product_type", p["grupo"]),
     ]
+    campos += [("g:additional_image_link", u) for u in (p.get("fotos") or [])[1:8]]
     if p.get("precio_antes") and p["precio_antes"] > p["precio"]:
         campos[7] = ("g:price", f"{p['precio_antes']:.2f} ARS")
         campos.append(("g:sale_price", f"{p['precio']:.2f} ARS"))
@@ -448,13 +546,36 @@ def main():
         nav.append(f'<div class="modelos-marca"><h3><a href="repuestos/{MARCA_SLUG[g]}/">{html.escape(cap(g))}</a> '
                    f'<small>({len(ps)})</small></h3><div class="chips modelos">{enlaces}</div></div>')
 
+    # páginas por tipo de pieza (06/12/2026): /repuestos/modulos-de-pantalla/ ...
+    por_tipo = {}
+    for p in prods:
+        n, _ = tipo(p)
+        if n in TIPO_SLUG:
+            por_tipo.setdefault(n, []).append(p)
+    tipos_ok = [n for n in nombres_tipo if n in por_tipo]
+    for n in tipos_ok:
+        ts = TIPO_SLUG[n]
+        assert not (rep / ts).exists(), f"choque de slug: {ts}"
+        (rep / ts).mkdir(parents=True)
+        (rep / ts / "index.html").write_text(pagina_tipo(n, sorted(por_tipo[n], key=lambda x: (ORDEN_GRUPOS.index(x["grupo"]), x["titulo"]))))
+        urls_extra.insert(0, f"{BASE}repuestos/{ts}/")
+    chips_tipo = "".join(f'<a class="chip" href="repuestos/{TIPO_SLUG[n]}/">{html.escape(TIPO_PLURAL[n])} <small>({len(por_tipo[n])})</small></a>'
+                         for n in tipos_ok)
+    modulos = sorted(por_tipo.get("Módulo de pantalla", []), key=lambda x: (ORDEN_GRUPOS.index(x["grupo"]), x["titulo"]))
+    bloque_mod = ""
+    if modulos:
+        bloque_mod = ('<h2>Módulos de pantalla</h2><p class="sub">Incell y OLED para iPhone, Samsung y Motorola.</p>'
+                      f'<div class="grilla">{"".join(tarjeta(p, 0) for p in modulos[:12])}</div>'
+                      f'<p><a class="btn btn-ml" href="repuestos/modulos-de-pantalla/">Ver los {len(modulos)} módulos de pantalla</a></p>')
+    nav.insert(0, f'{bloque_mod}<h2>Por tipo de repuesto</h2><div class="chips modelos">{chips_tipo}</div><h2>Por marca y modelo</h2>')
+
     # bloque estático en la portada, entre marcadores
     idx = RAIZ / "index.html"
     ih = idx.read_text()
     a, b = "<!-- MODELOS:INICIO -->", "<!-- MODELOS:FIN -->"
     assert a in ih and b in ih, "faltan los marcadores de modelos en index.html"
     bloque = (f'{a}\n<section id="modelos" class="bloque"><div class="wrap"><p class="kicker oscuro">Por modelo</p>'
-              f'<h2>Repuestos por marca y modelo</h2>{"".join(nav)}</div></section>\n{b}')
+              f'<h2>Repuestos por tipo, marca y modelo</h2>{"".join(nav)}</div></section>\n{b}')
     ih = ih[: ih.index(a)] + bloque + ih[ih.index(b) + len(b):]
     idx.write_text(ih)
 
