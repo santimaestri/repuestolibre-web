@@ -468,7 +468,7 @@ def main():
     )
     (RAIZ / "feed.xml").write_text(feed)
 
-    urls = [BASE, f"{BASE}devoluciones.html"] + urls_extra + [f"{BASE}p/{p['id']}.html" for p in prods]
+    urls = [BASE, f"{BASE}tecnicos.html", f"{BASE}devoluciones.html"] + urls_extra + [f"{BASE}p/{p['id']}.html" for p in prods]
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
