@@ -155,3 +155,17 @@ section[id]{scroll-margin-top:64px}
 .btn-borde-claro{background:#fff;border:1px solid var(--cian);color:var(--cian-oscuro);cursor:pointer;font-size:15px;padding:11px 22px}
 .btn-borde-claro:hover{background:#F0FBFC}
 .ctas .btn-grande{margin:0}
+
+/* páginas por marca y modelo (06/12/2026) */
+.miga{font-size:.85rem;margin:16px 0 0;color:#5b5b7a}
+.miga a{color:inherit}
+.listado{padding:8px 0 48px}
+.listado h1{margin:12px 0 4px}
+.listado h2{margin:28px 0 12px}
+.chips.modelos{flex-wrap:wrap}
+.chips.modelos .chip{text-decoration:none}
+.modelos-marca{margin:0 0 20px}
+.modelos-marca h3{margin:0 0 8px}
+.modelos-marca h3 a{color:inherit}
+.producto-info h2{font-size:1.05rem;margin:18px 0 6px}
+.relacionados{padding:8px 0 40px}
