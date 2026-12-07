@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "productos": [
     {
       "id": "MLA4183258980",
@@ -181,31 +181,6 @@
       "color": "Negro",
       "modelo": "Xbox 360",
       "gtin": "7798360782232"
-    },
-    {
-      "id": "MLA4119019870",
-      "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Blanco",
-      "precio": 2759,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4119019870-juego-de-hongos-palanca-para-joystick-xbox-one-blanco-_JM",
-      "foto": "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
-        "https://http2.mlstatic.com/D_666931-MLA119724185480_112026-O.jpg",
-        "https://http2.mlstatic.com/D_991551-MLA118680637546_102026-O.webp",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
-        "https://http2.mlstatic.com/D_827547-MLA120235917540_112026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick Xbox One",
-      "gtin": null
     },
     {
       "id": "MLA2229370921",
@@ -590,32 +565,6 @@
       "gtin": null
     },
     {
-      "id": "MLA2229259997",
-      "titulo": "Membrana Flex Botones Repuesto Para Joystick Ps5 V2 Bdm-020",
-      "precio": 3459,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2229259997-membrana-flex-botones-repuesto-para-joystick-ps5-v2-bdm-020-_JM",
-      "foto": "https://http2.mlstatic.com/D_727848-MLA120068104065_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_727848-MLA120068104065_102026-O.jpg",
-        "https://http2.mlstatic.com/D_856504-MLA118415448338_102026-O.webp",
-        "https://http2.mlstatic.com/D_670026-MLA118415216912_102026-O.webp",
-        "https://http2.mlstatic.com/D_887675-MLA120356024197_102026-O.jpg",
-        "https://http2.mlstatic.com/D_908642-MLA118680894084_102026-O.jpg",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS5 V2 BDM-020",
-      "gtin": null
-    },
-    {
       "id": "MLA3309626842",
       "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 Todos Modelos 010 011 001",
       "precio": 2824,
@@ -639,32 +588,6 @@
       "color": null,
       "modelo": "PS4 JDM-001/010/011",
       "gtin": "7798360782041"
-    },
-    {
-      "id": "MLA3309588208",
-      "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 Todos Modelos 030",
-      "precio": 4899,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3309588208-membrana-keypad-flex-botones-joystick-para-ps4-todos-modelos-030-_JM",
-      "foto": "https://http2.mlstatic.com/D_888928-MLA111587889515_052026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_888928-MLA111587889515_052026-O.webp",
-        "https://http2.mlstatic.com/D_875180-MLA110639776944_052026-O.webp",
-        "https://http2.mlstatic.com/D_863554-MLA110637693272_052026-O.jpg",
-        "https://http2.mlstatic.com/D_780337-MLA110639537470_052026-O.jpg",
-        "https://http2.mlstatic.com/D_699020-MLA110639388830_052026-O.webp",
-        "https://http2.mlstatic.com/D_832500-MLA110639388832_052026-O.webp",
-        "https://http2.mlstatic.com/D_875471-MLA111589137131_052026-O.webp",
-        "https://http2.mlstatic.com/D_721140-MLA110639448700_052026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "PS4 JDM-030",
-      "gtin": "7798360782058"
     },
     {
       "id": "MLA2229384041",
@@ -2391,32 +2314,6 @@
       "gtin": "7798360782584"
     },
     {
-      "id": "MLA1678906125",
-      "titulo": "Modulo Para iPhone 11 Display Calidad Incell Transplanta Ic Negro",
-      "precio": 32999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1678906125-modulo-para-iphone-11-display-calidad-incell-transplanta-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_737521-MLA117054182895_092026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_737521-MLA117054182895_092026-O.jpg",
-        "https://http2.mlstatic.com/D_871829-MLA110077638931_042026-O.webp",
-        "https://http2.mlstatic.com/D_893878-MLA110037230021_042026-O.webp",
-        "https://http2.mlstatic.com/D_824187-MLA120224797815_102026-O.webp",
-        "https://http2.mlstatic.com/D_699768-MLA120224265119_102026-O.webp",
-        "https://http2.mlstatic.com/D_638846-MLA110037202681_042026-O.jpg",
-        "https://http2.mlstatic.com/D_931423-MLA110039012715_042026-O.webp",
-        "https://http2.mlstatic.com/D_808629-MLA110039012725_042026-O.webp"
-      ],
-      "compatibles": "iPhone 11",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "11",
-      "gtin": "7798360782423"
-    },
-    {
       "id": "MLA3065814332",
       "titulo": "Modulo Para iPhone 13 Pro Incell Kd Hd Ic Negro",
       "precio": 58825,
@@ -2513,32 +2410,6 @@
       "color": "Negro",
       "modelo": "14 pro",
       "gtin": "7798360782102"
-    },
-    {
-      "id": "MLA3065845172",
-      "titulo": "Modulo Para iPhone 14 Pro Max Incell Kd Hd Ic Negro",
-      "precio": 60200,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065845172-modulo-para-iphone-14-pro-max-incell-kd-hd-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_631036-MLA108881220133_032026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_631036-MLA108881220133_032026-O.webp",
-        "https://http2.mlstatic.com/D_671478-MLA108102939262_032026-O.jpg",
-        "https://http2.mlstatic.com/D_829608-MLA108102849322_032026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "14 pro max",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "14 pro max",
-      "gtin": "7798360782119"
     },
     {
       "id": "MLA3564094174",
@@ -3926,30 +3797,6 @@
       "color": "Negro",
       "modelo": "MOTO EDGE 40 / 40 NEO / XT2303",
       "gtin": "7798360781969"
-    },
-    {
-      "id": "MLA1802276015",
-      "titulo": "Modulo Edge 50 Pro Incell Xt2403 Edge 50 Pantalla Para Moto Negro",
-      "precio": 55999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1802276015-modulo-edge-50-pro-incell-xt2403-edge-50-pantalla-para-moto-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_922505-MLA116255127894_092026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_922505-MLA116255127894_092026-O.jpg",
-        "https://http2.mlstatic.com/D_772954-MLA112195144733_052026-O.webp",
-        "https://http2.mlstatic.com/D_788391-MLA118680712052_102026-O.jpg",
-        "https://http2.mlstatic.com/D_791300-MLA120355924603_102026-O.webp",
-        "https://http2.mlstatic.com/D_934687-MLA118680712076_102026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "Edge 50,Edge 50 Pro",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "Moto Edge 50 Pro / Edge 50 / XT2403",
-      "gtin": "7798360782010"
     },
     {
       "id": "MLA1981981105",
