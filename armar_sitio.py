@@ -265,6 +265,7 @@ def cabeza(titulo, desc, canon, prof, ld):
 <link rel="icon" href="{base}logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F0F43">
 <link rel="stylesheet" href="{base}style.css">
+<script src="{base}medir.js" defer></script>
 {lds}
 </head>
 <body>
@@ -466,6 +467,7 @@ def pagina(p, hermanos=None):
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F0F43">
 <link rel="stylesheet" href="../style.css">
+<script src="../medir.js" defer></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{ld_miga}</script>
 <script type="application/ld+json">{ld_faq}</script>
