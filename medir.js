@@ -2,7 +2,7 @@
 // Evento de Google Analytics 4: «clic_mercadolibre», con el MLA, la página y el texto del botón.
 // Para prenderlo: poner el ID de medición (G-XXXXXXX) en ID. Vacío = no hace nada.
 (function () {
-  var ID = "";
+  var ID = "G-6TQW4MQYC9";
   if (!ID) return;
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
