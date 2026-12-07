@@ -3,7 +3,7 @@
 (feed.xml) y el sitemap.xml a partir de productos.json.
 
 Lo corre la Action `Actualizar productos` después de bajar productos.json.
-Sin dependencias: sólo la biblioteca estándar.
+Sin dependencias: sólo la biblioteca estándar (las fotos cuadradas las arma fotos_google.py, antes).
 """
 import html
 import json
@@ -356,6 +356,25 @@ def clave_modelo(n):
 
 
 
+def grande(u):
+    """Foto de ML a 1200 px: la «-O» mide ~353x500 y Google exige 500x500 desde el 31/01/2027."""
+    return re.sub(r"-O\.(jpg|jpeg|webp|png)$", r"-F.\1", u or "")
+
+
+_MEDIDAS = None
+
+
+def foto_google(p):
+    """Foto principal del feed: la cuadrada de fotos-google/ si la de ML es angosta (ver fotos_google.py)."""
+    global _MEDIDAS
+    if _MEDIDAS is None:
+        f = RAIZ / "fotos-google" / "medidas.json"
+        _MEDIDAS = json.loads(f.read_text()) if f.exists() else {}
+    u = grande(p["foto"])
+    a = _MEDIDAS.get(u, {}).get("archivo")
+    return f"{BASE}fotos-google/{a}" if a else u
+
+
 def pagina(p, hermanos=None):
     t = html.escape(p["titulo"])
     d = html.escape(descripcion(p))
@@ -364,7 +383,7 @@ def pagina(p, hermanos=None):
         "@context": "https://schema.org",
         "@type": "Product",
         "name": p["titulo"],
-        "image": (p.get("fotos") or [p["foto"]])[:8],
+        "image": [grande(u) for u in (p.get("fotos") or [p["foto"]])[:8]],
         "description": descripcion(p),
         "sku": p["id"],
         "brand": {"@type": "Brand", "name": "RepuestoLibre"},
@@ -426,7 +445,7 @@ def pagina(p, hermanos=None):
     galeria = ""
     if len(fotos) > 1:
         galeria = ('<div class="galeria">' + "".join(
-            f'<a href="{html.escape(u)}" target="_blank" rel="noopener"><img src="{html.escape(u)}" alt="{t} — foto {i + 1}" loading="lazy"></a>'
+            f'<a href="{html.escape(grande(u))}" target="_blank" rel="noopener"><img src="{html.escape(u)}" alt="{t} — foto {i + 1}" loading="lazy"></a>'
             for i, u in enumerate(fotos[1:], 1)) + "</div>")
     otros = ""
     if hermanos:
@@ -442,7 +461,7 @@ def pagina(p, hermanos=None):
 <meta name="description" content="{d}">
 <link rel="canonical" href="{url_pag}">
 <meta property="og:title" content="{t}">
-<meta property="og:image" content="{html.escape(p['foto'])}">
+<meta property="og:image" content="{html.escape(grande(p['foto']))}">
 <meta property="og:type" content="product">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F0F43">
@@ -460,7 +479,7 @@ def pagina(p, hermanos=None):
 </header>
 <div class="wrap">{miga(migas, 1)}</div>
 <main class="wrap producto">
-  <div class="producto-fotos"><img class="producto-foto" src="{html.escape(p['foto'])}" alt="{t}">{galeria}</div>
+  <div class="producto-fotos"><img class="producto-foto" src="{html.escape(grande(p['foto']))}" alt="{t}">{galeria}</div>
   <div class="producto-info">
     <h1>{t}</h1>
     <div class="precio">{antes}{pesos(p['precio'])}</div>
@@ -486,7 +505,7 @@ def item_feed(p):
         ("title", p["titulo"][:150]),
         ("description", descripcion(p)),
         ("link", f"{BASE}p/{p['id']}.html"),
-        ("g:image_link", p["foto"]),
+        ("g:image_link", foto_google(p)),
         ("g:availability", "in_stock"),
         ("g:condition", "new"),
         ("g:price", f"{p['precio']:.2f} ARS"),
@@ -494,7 +513,7 @@ def item_feed(p):
         *([("g:gtin", p["gtin"])] if p.get("gtin") else [("g:identifier_exists", "no")]),
         ("g:product_type", p["grupo"]),
     ]
-    campos += [("g:additional_image_link", u) for u in (p.get("fotos") or [])[1:8]]
+    campos += [("g:additional_image_link", grande(u)) for u in (p.get("fotos") or [])[1:8]]
     if p.get("precio_antes") and p["precio_antes"] > p["precio"]:
         campos[7] = ("g:price", f"{p['precio_antes']:.2f} ARS")
         campos.append(("g:sale_price", f"{p['precio']:.2f} ARS"))
