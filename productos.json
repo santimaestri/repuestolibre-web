@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "productos": [
     {
       "id": "MLA4183258980",
@@ -312,32 +312,6 @@
       "gtin": null
     },
     {
-      "id": "MLA4085245040",
-      "titulo": "Kit Gatillos Repuesto Para Joystick Ps5 V2 Bdm-020",
-      "precio": 4599,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4085245040-kit-gatillos-repuesto-para-joystick-ps5-v2-bdm-020-_JM",
-      "foto": "https://http2.mlstatic.com/D_990648-MLA119166909780_112026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_990648-MLA119166909780_112026-O.jpg",
-        "https://http2.mlstatic.com/D_724450-MLA117926979330_102026-O.webp",
-        "https://http2.mlstatic.com/D_645574-MLA117927977210_102026-O.webp",
-        "https://http2.mlstatic.com/D_722240-MLA120356344899_102026-O.jpg",
-        "https://http2.mlstatic.com/D_640816-MLA118681039284_102026-O.jpg",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS5 V2 BDM-020",
-      "gtin": null
-    },
-    {
       "id": "MLA4084887352",
       "titulo": "Kit Gatillos Repuesto Para Joystick Ps5 V3 Bdm-030",
       "precio": 4999,
@@ -388,7 +362,7 @@
     {
       "id": "MLA3196423668",
       "titulo": "Kit Gomitas Conductivas Para Joystick Ps4 01 011 030 040 050 055",
-      "precio": 4327,
+      "precio": 3934,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3196423668-kit-gomitas-conductivas-para-joystick-ps4-01-011-030-040-050-055-_JM",
       "foto": "https://http2.mlstatic.com/D_708578-MLA118947088925_102026-O.webp",
@@ -670,7 +644,7 @@
     {
       "id": "MLA1785443339",
       "titulo": "Repuesto Joycon Joystick Stick Analog Para Nintendo Switch",
-      "precio": 8260,
+      "precio": 8699,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1785443339-repuesto-joycon-joystick-stick-analog-para-nintendo-switch-_JM",
       "foto": "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
@@ -815,7 +789,7 @@
     {
       "id": "MLA2221008749",
       "titulo": "Kit Destornillador + Tornillo Tarugo Cubierta 3 Medidas X15",
-      "precio": 12645,
+      "precio": 13657,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2221008749-kit-destornillador-tornillo-tarugo-cubierta-3-medidas-x15-_JM",
       "foto": "https://http2.mlstatic.com/D_614849-MLA122742427391_112026-O.jpg",
@@ -4319,29 +4293,6 @@
       "gtin": null
     },
     {
-      "id": "MLA2221004179",
-      "titulo": "Cable Usb C A Dc 5.5x2.1 Para Starlink Mini 5m Waterproof",
-      "precio": 26553,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2221004179-cable-usb-c-a-dc-55x21-para-starlink-mini-5m-waterproof-_JM",
-      "foto": "https://http2.mlstatic.com/D_773733-MLA119928526139_102026-O.webp",
-      "grupo": "Otros",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_773733-MLA119928526139_102026-O.webp",
-        "https://http2.mlstatic.com/D_636750-MLA119928439553_102026-O.jpg",
-        "https://http2.mlstatic.com/D_607852-MLA119724920270_112026-O.jpg",
-        "https://http2.mlstatic.com/D_771753-MLA118680895576_102026-O.jpg",
-        "https://http2.mlstatic.com/D_875934-MLA120355791511_102026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Starlink Mini 5m Waterproof",
-      "gtin": null
-    },
-    {
       "id": "MLA1678684841",
       "titulo": "Modulo A52s 5g A528 Con Marco Pantalla Calidad Incell Hd Negro",
       "precio": 45499,
@@ -4871,29 +4822,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A51",
-      "gtin": null
-    },
-    {
-      "id": "MLA2220181035",
-      "titulo": "Conector Fpc Display A52s Para Samsung Repuesto",
-      "precio": 3180,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2220181035-conector-fpc-display-a52s-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_934697-MLA118273093246_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_934697-MLA118273093246_102026-O.webp",
-        "https://http2.mlstatic.com/D_703490-MLA119918599617_102026-O.webp",
-        "https://http2.mlstatic.com/D_964326-MLA119919309231_102026-O.webp",
-        "https://http2.mlstatic.com/D_995645-MLA120356107291_102026-O.jpg",
-        "https://http2.mlstatic.com/D_633946-MLA120355700585_102026-O.jpg"
-      ],
-      "compatibles": "Galaxy a52s",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A52s",
       "gtin": null
     },
     {
@@ -6269,7 +6197,7 @@
     {
       "id": "MLA1831574523",
       "titulo": "Placa De Carga A14 Para Samsung A146 Repuesto Pin Plaqueta",
-      "precio": 9503,
+      "precio": 8639,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1831574523-placa-de-carga-a14-para-samsung-a146-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_641036-MLA113051066649_062026-O.webp",
