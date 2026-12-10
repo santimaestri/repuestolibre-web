@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "productos": [
+    {
+      "id": "MLA4183323960",
+      "titulo": "Flex Botón L Repuesto Para Joy-con Izquierdo Nintendo Switch",
+      "precio": 3111,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4183323960-flex-boton-l-repuesto-para-joy-con-izquierdo-nintendo-switch-_JM",
+      "foto": "https://http2.mlstatic.com/D_846857-MLA121194187239_112026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_846857-MLA121194187239_112026-O.webp",
+        "https://http2.mlstatic.com/D_600246-MLA121193953617_112026-O.webp",
+        "https://http2.mlstatic.com/D_612617-MLA121194394279_112026-O.jpg",
+        "https://http2.mlstatic.com/D_660112-MLA119479247870_112026-O.jpg",
+        "https://http2.mlstatic.com/D_646480-MLA122465055713_112026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joy-Con Izquierdo Nintendo Switch",
+      "gtin": null
+    },
     {
       "id": "MLA4183258980",
       "titulo": "Flex Botón Sl Para Joy-con Izquierdo Nintendo Switch",
@@ -183,9 +209,34 @@
       "gtin": "7798360782232"
     },
     {
+      "id": "MLA4119019870",
+      "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Blanco",
+      "precio": 2759,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4119019870-juego-de-hongos-palanca-para-joystick-xbox-one-blanco-_JM",
+      "foto": "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
+        "https://http2.mlstatic.com/D_666931-MLA119724185480_112026-O.jpg",
+        "https://http2.mlstatic.com/D_991551-MLA118680637546_102026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
+        "https://http2.mlstatic.com/D_827547-MLA120235917540_112026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick Xbox One",
+      "gtin": null
+    },
+    {
       "id": "MLA2229370921",
       "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Negro",
-      "precio": 3239,
+      "precio": 3563,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2229370921-juego-de-hongos-palanca-para-joystick-xbox-one-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_713316-MLA120067221695_102026-O.jpg",
@@ -263,7 +314,7 @@
     {
       "id": "MLA4119018726",
       "titulo": "Juego De Hongos Palanca Repuesto Para Joystick Ps5 Blanco",
-      "precio": 3072,
+      "precio": 3799,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4119018726-juego-de-hongos-palanca-repuesto-para-joystick-ps5-blanco-_JM",
       "foto": "https://http2.mlstatic.com/D_847703-MLA122135593801_112026-O.webp",
@@ -286,30 +337,29 @@
       "gtin": null
     },
     {
-      "id": "MLA4183322828",
-      "titulo": "Kit Gatillos Repuesto Para Joystick Ps4 Jdm-050 Jdm-055",
-      "precio": 4499,
+      "id": "MLA1748847659",
+      "titulo": "Juego Hongos Para Control Nintendo Gamecube Repuesto Palanca",
+      "precio": 4649,
       "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4183322828-kit-gatillos-repuesto-para-joystick-ps4-jdm-050-jdm-055-_JM",
-      "foto": "https://http2.mlstatic.com/D_701224-MLA119478188374_112026-O.jpg",
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1748847659-juego-hongos-para-control-nintendo-gamecube-repuesto-palanca-_JM",
+      "foto": "https://http2.mlstatic.com/D_989558-MLA109558306550_042026-O.webp",
       "grupo": "Consolas",
       "full": true,
       "envio_gratis": false,
       "fotos": [
-        "https://http2.mlstatic.com/D_701224-MLA119478188374_112026-O.jpg",
-        "https://http2.mlstatic.com/D_725282-MLA119478835718_112026-O.webp",
-        "https://http2.mlstatic.com/D_983414-MLA121193629201_112026-O.webp",
-        "https://http2.mlstatic.com/D_830637-MLA121193746653_112026-O.jpg",
-        "https://http2.mlstatic.com/D_849706-MLA119478835738_112026-O.webp",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
+        "https://http2.mlstatic.com/D_989558-MLA109558306550_042026-O.webp",
+        "https://http2.mlstatic.com/D_715053-MLA110432811937_042026-O.webp",
+        "https://http2.mlstatic.com/D_669277-MLA109558008228_042026-O.webp",
+        "https://http2.mlstatic.com/D_720992-MLA110432021545_042026-O.webp",
+        "https://http2.mlstatic.com/D_846117-MLA109556733514_042026-O.webp",
+        "https://http2.mlstatic.com/D_953311-MLA109557403446_042026-O.webp",
+        "https://http2.mlstatic.com/D_634014-MLA109557433306_042026-O.webp"
       ],
       "compatibles": null,
       "pantalla": null,
       "color": null,
-      "modelo": "Para Joystick PS4 JDM-050 / JDM-055",
-      "gtin": null
+      "modelo": "para Gamecube",
+      "gtin": "7798360782270"
     },
     {
       "id": "MLA4084887352",
@@ -333,6 +383,32 @@
       "color": null,
       "modelo": "Para Joystick PS5 V3 BDM-030",
       "gtin": null
+    },
+    {
+      "id": "MLA1750627057",
+      "titulo": "Kit Gomitas Conductivas Para Joystick Ps4 01 011 030 040 050 001 011",
+      "precio": 3818,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1750627057-kit-gomitas-conductivas-para-joystick-ps4-01-011-030-040-050-001-011-_JM",
+      "foto": "https://http2.mlstatic.com/D_817563-MLA109596904002_042026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_817563-MLA109596904002_042026-O.webp",
+        "https://http2.mlstatic.com/D_717313-MLA109597069536_042026-O.webp",
+        "https://http2.mlstatic.com/D_774913-MLA109596582694_042026-O.jpg",
+        "https://http2.mlstatic.com/D_622901-MLA109596959330_042026-O.webp",
+        "https://http2.mlstatic.com/D_977466-MLA110475959653_042026-O.jpg",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "PS4 JDM-001 / JDM-011",
+      "gtin": "7798360782201"
     },
     {
       "id": "MLA1750653369",
@@ -487,6 +563,31 @@
       "gtin": null
     },
     {
+      "id": "MLA1785458689",
+      "titulo": "Lb Rb Bumper Joystick 1914 Para Xbox Series X Y S Gatillo",
+      "precio": 6985,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1785458689-lb-rb-bumper-joystick-1914-para-xbox-series-x-y-s-gatillo-_JM",
+      "foto": "https://http2.mlstatic.com/D_803999-MLA117263457904_102026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_803999-MLA117263457904_102026-O.webp",
+        "https://http2.mlstatic.com/D_832390-MLA110635242428_052026-O.webp",
+        "https://http2.mlstatic.com/D_833323-MLA110637796926_052026-O.webp",
+        "https://http2.mlstatic.com/D_903448-MLA110635242468_052026-O.jpg",
+        "https://http2.mlstatic.com/D_795614-MLA110637766972_052026-O.jpg",
+        "https://http2.mlstatic.com/D_625054-MLA111585227575_052026-O.jpg",
+        "https://http2.mlstatic.com/D_867997-MLA111587166595_052026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Compatible con Xbox one series x s",
+      "gtin": "7798360782072"
+    },
+    {
       "id": "MLA1992398029",
       "titulo": "Lb Rb Bumper Para Joystick 1914 Xbox Series X Y S Blanco",
       "precio": 5219,
@@ -539,6 +640,32 @@
       "gtin": null
     },
     {
+      "id": "MLA2229259997",
+      "titulo": "Membrana Flex Botones Repuesto Para Joystick Ps5 V2 Bdm-020",
+      "precio": 3459,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2229259997-membrana-flex-botones-repuesto-para-joystick-ps5-v2-bdm-020-_JM",
+      "foto": "https://http2.mlstatic.com/D_727848-MLA120068104065_102026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_727848-MLA120068104065_102026-O.jpg",
+        "https://http2.mlstatic.com/D_856504-MLA118415448338_102026-O.webp",
+        "https://http2.mlstatic.com/D_670026-MLA118415216912_102026-O.webp",
+        "https://http2.mlstatic.com/D_887675-MLA120356024197_102026-O.jpg",
+        "https://http2.mlstatic.com/D_908642-MLA118680894084_102026-O.jpg",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5 V2 BDM-020",
+      "gtin": null
+    },
+    {
       "id": "MLA3309626842",
       "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 010 011 001",
       "precio": 2824,
@@ -564,9 +691,61 @@
       "gtin": "7798360782041"
     },
     {
+      "id": "MLA1785616105",
+      "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 040",
+      "precio": 3482,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1785616105-membrana-keypad-flex-botones-joystick-para-ps4-040-_JM",
+      "foto": "https://http2.mlstatic.com/D_674539-MLA111588335343_052026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_674539-MLA111588335343_052026-O.webp",
+        "https://http2.mlstatic.com/D_865538-MLA121519339976_122026-O.jpg",
+        "https://http2.mlstatic.com/D_742898-MLA110636439556_052026-O.jpg",
+        "https://http2.mlstatic.com/D_978821-MLA111587941177_052026-O.jpg",
+        "https://http2.mlstatic.com/D_710035-MLA110638635600_052026-O.webp",
+        "https://http2.mlstatic.com/D_972742-MLA110637684954_052026-O.jpg",
+        "https://http2.mlstatic.com/D_842443-MLA111585950541_052026-O.webp",
+        "https://http2.mlstatic.com/D_880554-MLA111587123943_052026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "PS4 JDM-040",
+      "gtin": "7798360782065"
+    },
+    {
+      "id": "MLA1785568207",
+      "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 050",
+      "precio": 4999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1785568207-membrana-keypad-flex-botones-joystick-para-ps4-050-_JM",
+      "foto": "https://http2.mlstatic.com/D_912771-MLA111587868999_052026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_912771-MLA111587868999_052026-O.jpg",
+        "https://http2.mlstatic.com/D_894821-MLA121518930248_122026-O.webp",
+        "https://http2.mlstatic.com/D_647158-MLA110476160171_042026-O.jpg",
+        "https://http2.mlstatic.com/D_710837-MLA110476280257_042026-O.jpg",
+        "https://http2.mlstatic.com/D_835615-MLA120357740661_102026-O.jpg",
+        "https://http2.mlstatic.com/D_724722-MLA120357414595_102026-O.jpg",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_680483-MLA120448810436_112026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "PS4 JDM-050/055",
+      "gtin": "7798360782171"
+    },
+    {
       "id": "MLA2229384041",
       "titulo": "Par De Resortes Gatillo Repuesto Para Joystick Ps5",
-      "precio": 2999,
+      "precio": 2759,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2229384041-par-de-resortes-gatillo-repuesto-para-joystick-ps5-_JM",
       "foto": "https://http2.mlstatic.com/D_874306-MLA120067547069_102026-O.jpg",
@@ -618,7 +797,7 @@
     {
       "id": "MLA3218665864",
       "titulo": "Repuesto Alps Stick Analogico Joystick Para Xbox One X S",
-      "precio": 3489,
+      "precio": 3999,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3218665864-repuesto-alps-stick-analogico-joystick-para-xbox-one-x-s-_JM",
       "foto": "https://http2.mlstatic.com/D_714716-MLA109807656716_042026-O.webp",
@@ -639,6 +818,32 @@
       "pantalla": null,
       "color": null,
       "modelo": "Compatible con Xbox One",
+      "gtin": "7798360782157"
+    },
+    {
+      "id": "MLA3218546416",
+      "titulo": "Repuesto Alps Stick Analógico Para Ps5 Palanca Joystick",
+      "precio": 6071,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3218546416-repuesto-alps-stick-analogico-para-ps5-palanca-joystick-_JM",
+      "foto": "https://http2.mlstatic.com/D_740863-MLA118916404957_102026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_740863-MLA118916404957_102026-O.jpg",
+        "https://http2.mlstatic.com/D_686443-MLA109809260536_042026-O.webp",
+        "https://http2.mlstatic.com/D_817327-MLA109807952856_042026-O.jpg",
+        "https://http2.mlstatic.com/D_770496-MLA109809319700_042026-O.webp",
+        "https://http2.mlstatic.com/D_756833-MLA109807745170_042026-O.jpg",
+        "https://http2.mlstatic.com/D_801167-MLA109806701222_042026-O.webp",
+        "https://http2.mlstatic.com/D_808079-MLA110702257795_042026-O.jpg",
+        "https://http2.mlstatic.com/D_874014-MLA110702734621_042026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5",
       "gtin": "7798360782157"
     },
     {
@@ -812,7 +1017,7 @@
     {
       "id": "MLA3983118100",
       "titulo": "Kit Pinchaduras Destornillador Cruz 3mm + Tornillos Emparcha Cubierta 1 A 5mm X20",
-      "precio": 15008.1,
+      "precio": 16908.1,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3983118100-kit-pinchaduras-destornillador-cruz-3mm-tornillos-emparcha-cubierta-1-a-5mm-x20-_JM",
       "foto": "https://http2.mlstatic.com/D_758841-MLA116559668714_092026-O.webp",
@@ -956,7 +1161,7 @@
     {
       "id": "MLA1667942939",
       "titulo": "Tornillo Emparcha Cubierta 1mm A 5mm Parche Moto Auto X20",
-      "precio": 12999,
+      "precio": 14999,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1667942939-tornillo-emparcha-cubierta-1mm-a-5mm-parche-moto-auto-x20-_JM",
       "foto": "https://http2.mlstatic.com/D_790889-MLA105896659090_022026-O.jpg",
@@ -1301,29 +1506,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 14 pro max",
-      "gtin": null
-    },
-    {
-      "id": "MLA4194858724",
-      "titulo": "Conector Fpc Display Para iPhone 14 Pro Repuesto",
-      "precio": 3183,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4194858724-conector-fpc-display-para-iphone-14-pro-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_779515-MLA121456257357_112026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_779515-MLA121456257357_112026-O.jpg",
-        "https://http2.mlstatic.com/D_756434-MLA121456257361_112026-O.jpg",
-        "https://http2.mlstatic.com/D_808746-MLA121454753695_112026-O.jpg",
-        "https://http2.mlstatic.com/D_676317-MLA121456286621_112026-O.webp",
-        "https://http2.mlstatic.com/D_933267-MLA119727684832_112026-O.webp"
-      ],
-      "compatibles": "iPhone 14 Pro",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone 14 Pro",
       "gtin": null
     },
     {
@@ -1741,7 +1923,7 @@
     {
       "id": "MLA3967147800",
       "titulo": "Flex Power Volumen Para iPhone 12 Repuesto",
-      "precio": 6657,
+      "precio": 6799,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3967147800-flex-power-volumen-para-iphone-12-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_829061-MLA118912634513_102026-O.webp",
@@ -2288,30 +2470,6 @@
       "gtin": "7798360782584"
     },
     {
-      "id": "MLA3065844098",
-      "titulo": "Modulo Para iPhone 14 Incell Kd Hd Ic Negro",
-      "precio": 48047,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065844098-modulo-para-iphone-14-incell-kd-hd-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_991902-MLA108880772917_032026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_991902-MLA108880772917_032026-O.webp",
-        "https://http2.mlstatic.com/D_618021-MLA108104212904_032026-O.webp",
-        "https://http2.mlstatic.com/D_607193-MLA109814149792_042026-O.jpg",
-        "https://http2.mlstatic.com/D_731580-MLA110705842753_042026-O.jpg",
-        "https://http2.mlstatic.com/D_781901-MLA110708279403_042026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "14",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "14",
-      "gtin": "7798360782409"
-    },
-    {
       "id": "MLA3564244994",
       "titulo": "Modulo Para iPhone 14 Oled Rj Hard Ic Negro",
       "precio": 94799,
@@ -2338,7 +2496,7 @@
     {
       "id": "MLA3065915760",
       "titulo": "Modulo Para iPhone 14 Pro Incell Kd Hd Ic Negro",
-      "precio": 54863,
+      "precio": 60349,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3065915760-modulo-para-iphone-14-pro-incell-kd-hd-ic-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_785643-MLA108102609154_032026-O.jpg",
@@ -2388,7 +2546,7 @@
     {
       "id": "MLA1708207927",
       "titulo": "Modulo Para iPhone XS Max Incell Kd Hd Negro",
-      "precio": 42749,
+      "precio": 47024,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1708207927-modulo-para-iphone-xs-max-incell-kd-hd-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_733065-MLA110843319457_042026-O.jpg",
@@ -2605,7 +2763,7 @@
     {
       "id": "MLA3854546254",
       "titulo": "Placa De Carga Para iPhone 14 Pro Max A2651 Repuesto Pin",
-      "precio": 14999,
+      "precio": 13799,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854546254-placa-de-carga-para-iphone-14-pro-max-a2651-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_962957-MLA118970544495_102026-O.jpg",
@@ -2791,6 +2949,31 @@
       "gtin": null
     },
     {
+      "id": "MLA3854678506",
+      "titulo": "Placa De Carga Para iPhone XR A1984 Repuesto Pin Plaqueta",
+      "precio": 5586,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678506-placa-de-carga-para-iphone-xr-a1984-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_710439-MLA118970544105_102026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_710439-MLA118970544105_102026-O.webp",
+        "https://http2.mlstatic.com/D_807556-MLA118970863687_102026-O.jpg",
+        "https://http2.mlstatic.com/D_944858-MLA118970863695_102026-O.jpg",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone XR",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para iPhone Xr",
+      "gtin": null
+    },
+    {
       "id": "MLA3854678492",
       "titulo": "Placa De Carga Para iPhone XS A1920 Repuesto Pin Plaqueta",
       "precio": 5849,
@@ -2834,31 +3017,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone Xs Max",
-      "gtin": null
-    },
-    {
-      "id": "MLA3854595126",
-      "titulo": "Placa De Carga Repuesto Para iPhone X",
-      "precio": 7219,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854595126-placa-de-carga-repuesto-para-iphone-x-_JM",
-      "foto": "https://http2.mlstatic.com/D_630530-MLA118970748737_102026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_630530-MLA118970748737_102026-O.webp",
-        "https://http2.mlstatic.com/D_821129-MLA117374335730_102026-O.webp",
-        "https://http2.mlstatic.com/D_997488-MLA118970544049_102026-O.webp",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_798530-MLA119444291431_102026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone X",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone X",
       "gtin": null
     },
     {
@@ -3495,6 +3653,29 @@
       "gtin": null
     },
     {
+      "id": "MLA4079029938",
+      "titulo": "Flex Power Volumen E6 Play Para Motorola Repuesto",
+      "precio": 2699,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4079029938-flex-power-volumen-e6-play-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_974588-MLA119446816943_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_974588-MLA119446816943_102026-O.webp",
+        "https://http2.mlstatic.com/D_792788-MLA117823528362_102026-O.jpg",
+        "https://http2.mlstatic.com/D_905771-MLA119447466187_102026-O.jpg",
+        "https://http2.mlstatic.com/D_694302-MLA120356312321_102026-O.webp",
+        "https://http2.mlstatic.com/D_859073-MLA120356425541_102026-O.webp"
+      ],
+      "compatibles": "Moto e6 play",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para E6 Play",
+      "gtin": null
+    },
+    {
       "id": "MLA2189835141",
       "titulo": "Flex Power Volumen E6i Para Motorola Repuesto",
       "precio": 2999,
@@ -3800,30 +3981,6 @@
       "gtin": "7798360781693"
     },
     {
-      "id": "MLA3576666330",
-      "titulo": "Modulo G17 G17 Power Para Motorola Moto Calidad Incell Negro",
-      "precio": 33182,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3576666330-modulo-g17-g17-power-para-motorola-moto-calidad-incell-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_883135-MLA114290035873_072026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_883135-MLA114290035873_072026-O.jpg",
-        "https://http2.mlstatic.com/D_780161-MLA113067117260_072026-O.jpg",
-        "https://http2.mlstatic.com/D_852000-MLA114290035875_072026-O.jpg",
-        "https://http2.mlstatic.com/D_747242-MLA118680602860_102026-O.jpg",
-        "https://http2.mlstatic.com/D_612983-MLA120355930231_102026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "Moto E15,Moto G05,Moto G15,Moto G17,Moto G17 Power",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "Para Moto G17 y G17 Power",
-      "gtin": "7798360781792"
-    },
-    {
       "id": "MLA1504552315",
       "titulo": "Modulo G42 Pantalla Incell Para Moto Motorola Xt2233 Negro",
       "precio": 31699,
@@ -3976,28 +4133,28 @@
       "gtin": null
     },
     {
-      "id": "MLA3786545524",
-      "titulo": "Placa De Carga E6 Play Para Motorola Xt2029 Repuesto Pin",
-      "precio": 4899,
+      "id": "MLA3786098444",
+      "titulo": "Placa De Carga E32 Para Motorola Xt2227 Repuesto Pin",
+      "precio": 4453,
       "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786545524-placa-de-carga-e6-play-para-motorola-xt2029-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_854889-MLA114775285910_082026-O.webp",
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786098444-placa-de-carga-e32-para-motorola-xt2227-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_949442-MLA116138032695_082026-O.jpg",
       "grupo": "Motorola",
       "full": true,
       "envio_gratis": false,
       "fotos": [
-        "https://http2.mlstatic.com/D_854889-MLA114775285910_082026-O.webp",
-        "https://http2.mlstatic.com/D_728633-MLA116144505605_082026-O.webp",
-        "https://http2.mlstatic.com/D_988388-MLA114774997848_082026-O.webp",
-        "https://http2.mlstatic.com/D_983406-MLA114774881848_082026-O.webp",
-        "https://http2.mlstatic.com/D_807486-MLA116145085055_082026-O.jpg",
+        "https://http2.mlstatic.com/D_949442-MLA116138032695_082026-O.jpg",
+        "https://http2.mlstatic.com/D_845176-MLA116138412003_082026-O.webp",
+        "https://http2.mlstatic.com/D_988791-MLA114769230844_082026-O.webp",
+        "https://http2.mlstatic.com/D_721363-MLA116138707397_082026-O.jpg",
+        "https://http2.mlstatic.com/D_926618-MLA114769114408_082026-O.webp",
         "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_936194-MLA116144417719_082026-O.webp"
+        "https://http2.mlstatic.com/D_809156-MLA116138529889_082026-O.jpg"
       ],
-      "compatibles": "E6 Play",
+      "compatibles": "Xt2227",
       "pantalla": null,
       "color": null,
-      "modelo": "Para E6 Play",
+      "modelo": "Para E32",
       "gtin": null
     },
     {
@@ -4102,28 +4259,28 @@
       "gtin": null
     },
     {
-      "id": "MLA3786098524",
-      "titulo": "Placa De Carga G8 Play Para Motorola Xt2015-2 Repuesto Pin",
-      "precio": 4785,
+      "id": "MLA3786532832",
+      "titulo": "Placa De Carga G9 Plus Para Motorola Xt2087-2 Repuesto Pin",
+      "precio": 5077,
       "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786098524-placa-de-carga-g8-play-para-motorola-xt2015-2-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_952071-MLA116138855675_082026-O.jpg",
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532832-placa-de-carga-g9-plus-para-motorola-xt2087-2-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_680537-MLA117374608754_102026-O.jpg",
       "grupo": "Motorola",
       "full": true,
       "envio_gratis": false,
       "fotos": [
-        "https://http2.mlstatic.com/D_952071-MLA116138855675_082026-O.jpg",
-        "https://http2.mlstatic.com/D_601182-MLA116139385869_082026-O.jpg",
-        "https://http2.mlstatic.com/D_758575-MLA116138707949_082026-O.webp",
-        "https://http2.mlstatic.com/D_709395-MLA116139061645_082026-O.webp",
-        "https://http2.mlstatic.com/D_658751-MLA116138412559_082026-O.jpg",
+        "https://http2.mlstatic.com/D_680537-MLA117374608754_102026-O.jpg",
+        "https://http2.mlstatic.com/D_768899-MLA117374782058_102026-O.jpg",
+        "https://http2.mlstatic.com/D_962628-MLA117374635856_102026-O.jpg",
+        "https://http2.mlstatic.com/D_948275-MLA114775169176_082026-O.jpg",
+        "https://http2.mlstatic.com/D_968456-MLA114775461668_082026-O.jpg",
         "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_946963-MLA116138471641_082026-O.webp"
+        "https://http2.mlstatic.com/D_983787-MLA116145084803_082026-O.webp"
       ],
-      "compatibles": "XT2015-2",
+      "compatibles": "G9 Plus",
       "pantalla": null,
       "color": null,
-      "modelo": "Para G8 Play",
+      "modelo": "Para G9 Plus",
       "gtin": null
     },
     {
@@ -4180,7 +4337,7 @@
     {
       "id": "MLA3576632466",
       "titulo": "Adaptador Dc A Usb C Resistente Al Agua Para Starlink Mini Negro",
-      "precio": 4721,
+      "precio": 5899,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3576632466-adaptador-dc-a-usb-c-resistente-al-agua-para-starlink-mini-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_641204-MLA114293296705_072026-O.webp",
@@ -5559,31 +5716,6 @@
       "gtin": "7798360780986"
     },
     {
-      "id": "MLA4013398690",
-      "titulo": "Flex Power Volumen A22 4g Para Samsung Repuesto",
-      "precio": 4999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4013398690-flex-power-volumen-a22-4g-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_712971-MLA117375183342_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_712971-MLA117375183342_102026-O.webp",
-        "https://http2.mlstatic.com/D_998675-MLA117375038506_102026-O.webp",
-        "https://http2.mlstatic.com/D_774350-MLA117375242788_102026-O.jpg",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_648152-MLA118341299698_102026-O.jpg"
-      ],
-      "compatibles": "Galaxy a22 4g",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A22 4g",
-      "gtin": "7798360780870"
-    },
-    {
       "id": "MLA2167987169",
       "titulo": "Flex Power Volumen A23 Para Samsung Repuesto",
       "precio": 13799,
@@ -6044,31 +6176,6 @@
       "gtin": "7798360781952"
     },
     {
-      "id": "MLA3131854302",
-      "titulo": "Modulo A30s Incell Con Marco Negro Para Samsung Negro",
-      "precio": 29999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3131854302-modulo-a30s-incell-con-marco-negro-para-samsung-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_814556-MLA118703357600_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_814556-MLA118703357600_102026-O.webp",
-        "https://http2.mlstatic.com/D_973142-MLA110078939191_042026-O.jpg",
-        "https://http2.mlstatic.com/D_727186-MLA109923375393_042026-O.jpg",
-        "https://http2.mlstatic.com/D_816821-MLA109087609266_042026-O.jpg",
-        "https://http2.mlstatic.com/D_785368-MLA109086983102_042026-O.webp",
-        "https://http2.mlstatic.com/D_774501-MLA109085441768_042026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A30S",
-      "pantalla": "Incell CON MARCO",
-      "color": "Negro",
-      "modelo": "A30S",
-      "gtin": "7798360782300"
-    },
-    {
       "id": "MLA1504226807",
       "titulo": "Modulo A31 Para Samsung Incell Pantalla Con Marco Negro",
       "precio": 32999,
@@ -6095,15 +6202,41 @@
       "gtin": "7798360782447"
     },
     {
+      "id": "MLA1730858809",
+      "titulo": "Módulo A32 4g A325 Pantalla Para Samsung Incell Con Marco - Negro",
+      "precio": 32450,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1730858809-modulo-a32-4g-a325-pantalla-para-samsung-incell-con-marco-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_875741-MLA110079575837_042026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_875741-MLA110079575837_042026-O.webp",
+        "https://http2.mlstatic.com/D_634267-MLA109232158184_042026-O.jpg",
+        "https://http2.mlstatic.com/D_862998-MLA98029271681_112025-O.jpg",
+        "https://http2.mlstatic.com/D_753686-MLA97565418850_112025-O.webp",
+        "https://http2.mlstatic.com/D_860169-MLA98029261635_112025-O.webp",
+        "https://http2.mlstatic.com/D_926729-MLA97565725770_112025-O.jpg",
+        "https://http2.mlstatic.com/D_886195-MLA97565527566_112025-O.jpg",
+        "https://http2.mlstatic.com/D_628914-MLA97565607020_112025-O.webp"
+      ],
+      "compatibles": "A32 a325",
+      "pantalla": "Módulo INCELL con marco",
+      "color": "Negro",
+      "modelo": "A32 4G, A325",
+      "gtin": "7798360782652"
+    },
+    {
       "id": "MLA2105586572",
       "titulo": "Modulo Pantalla A15 Incell Con Marco Para Samsung Negro",
-      "precio": 32999,
+      "precio": 38144,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2105586572-modulo-pantalla-a15-incell-con-marco-para-samsung-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_842777-MLA115139669052_082026-O.jpg",
       "grupo": "Samsung",
       "full": true,
-      "envio_gratis": false,
+      "envio_gratis": true,
       "fotos": [
         "https://http2.mlstatic.com/D_842777-MLA115139669052_082026-O.jpg",
         "https://http2.mlstatic.com/D_989823-MLA110077160255_042026-O.jpg",
@@ -6245,6 +6378,30 @@
       "gtin": null
     },
     {
+      "id": "MLA1831561843",
+      "titulo": "Placa De Carga A21s Para Samsung A217 Repuesto Pin Plaqueta",
+      "precio": 6308,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1831561843-placa-de-carga-a21s-para-samsung-a217-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_638306-MLA113049054495_062026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_638306-MLA113049054495_062026-O.jpg",
+        "https://http2.mlstatic.com/D_965283-MLA113050295363_062026-O.jpg",
+        "https://http2.mlstatic.com/D_606653-MLA113712553435_062026-O.webp",
+        "https://http2.mlstatic.com/D_966332-MLA113712345037_062026-O.webp",
+        "https://http2.mlstatic.com/D_851628-MLA113713053491_062026-O.jpg",
+        "https://http2.mlstatic.com/D_783930-MLA113712436085_062026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "A21s (a217)",
+      "gtin": null
+    },
+    {
       "id": "MLA3786570818",
       "titulo": "Placa De Carga A30 Para Samsung A305 Repuesto Pin Plaqueta",
       "precio": 5537,
@@ -6345,7 +6502,7 @@
     {
       "id": "MLA3786545198",
       "titulo": "Placa De Carga S22 Plus Para Samsung S906 Repuesto Pin",
-      "precio": 14443,
+      "precio": 17999,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786545198-placa-de-carga-s22-plus-para-samsung-s906-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_846561-MLA118970747387_102026-O.jpg",
