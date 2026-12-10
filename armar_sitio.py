@@ -376,6 +376,35 @@ def foto_google(p):
     return f"{BASE}fotos-google/{a}" if a else u
 
 
+# Lo mismo que Merchant Center (07/12): envío gratis desde $33.000, $8.990 abajo, 1 a 6 días.
+# Y lo mismo que devoluciones.html: 30 días, gratis, por correo (Compra Protegida de ML).
+ENVIO_GRATIS_DESDE = 33000
+ENVIO_COSTO = 8990
+DEVOLUCION_LD = {
+    "@type": "MerchantReturnPolicy",
+    "applicableCountry": "AR",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+    "merchantReturnDays": 30,
+    "returnMethod": "https://schema.org/ReturnByMail",
+    "returnFees": "https://schema.org/FreeReturn",
+}
+
+
+def envio_ld(precio):
+    return {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {"@type": "MonetaryAmount",
+                         "value": "0" if precio >= ENVIO_GRATIS_DESDE else f"{ENVIO_COSTO:.2f}",
+                         "currency": "ARS"},
+        "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "AR"},
+        "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY"},
+            "transitTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 5, "unitCode": "DAY"},
+        },
+    }
+
+
 def pagina(p, hermanos=None):
     t = html.escape(p["titulo"])
     d = html.escape(descripcion(p))
@@ -397,6 +426,8 @@ def pagina(p, hermanos=None):
             "priceCurrency": "ARS",
             "availability": "https://schema.org/InStock",
             "itemCondition": "https://schema.org/NewCondition",
+            "shippingDetails": envio_ld(p["precio"]),
+            "hasMerchantReturnPolicy": DEVOLUCION_LD,
         },
     }
     antes = (
