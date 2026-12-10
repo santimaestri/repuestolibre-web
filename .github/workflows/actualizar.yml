@@ -31,5 +31,5 @@ jobs:
         run: |
           git config user.name "repuestolibre-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A productos.json p repuestos index.html feed.xml sitemap.xml fotos-google
+          git add -A productos.json historial.json p repuestos index.html feed.xml sitemap.xml fotos-google
           git diff --cached --quiet || { git commit -m "productos: $(date -u +%F)"; git push; }

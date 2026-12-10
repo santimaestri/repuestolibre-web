@@ -523,6 +523,33 @@ def item_feed(p):
     return f"<item>{cuerpo}</item>"
 
 
+def ficha_hist(p):
+    """Lo mínimo para saber a dónde mandar la página si el producto deja de estar."""
+    t = tipo(p)[0]
+    return {"titulo": p["titulo"], "grupo": p["grupo"], "modelos": [ms for _, ms in modelos(p)],
+            "tipo": TIPO_SLUG.get(t) if t else None}
+
+
+def pagina_baja(h, destino):
+    """Página de algo que ya no está: redirige (meta refresh 0 + canonical) en vez de dar 404."""
+    u = BASE + destino
+    t = html.escape(h.get("titulo", "Repuesto"))
+    return f"""<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t} · ya no está a la venta</title>
+<meta http-equiv="refresh" content="0; url={u}">
+<link rel="canonical" href="{u}">
+</head>
+<body>
+<p>{t} ya no está a la venta. <a href="{u}">Ver repuestos parecidos</a>.</p>
+</body>
+</html>
+"""
+
+
 def main():
     datos = json.loads((RAIZ / "productos.json").read_text())
     prods = datos["productos"]
@@ -580,6 +607,39 @@ def main():
         (rep / ts).mkdir(parents=True)
         (rep / ts / "index.html").write_text(pagina_tipo(n, sorted(por_tipo[n], key=lambda x: (ORDEN_GRUPOS.index(x["grupo"]), x["titulo"]))))
         urls_extra.insert(0, f"{BASE}repuestos/{ts}/")
+    # páginas que existieron y ya no (10/12/2026): redirigen a la más parecida en vez de dar 404.
+    # historial.json guarda cada URL que la web publicó alguna vez.
+    hist_f = RAIZ / "historial.json"
+    hist = json.loads(hist_f.read_text()) if hist_f.exists() else {}
+    for p in prods:
+        hist[f"p/{p['id']}.html"] = ficha_hist(p)
+    for ms, (mn, g, _) in por_modelo.items():
+        hist[f"repuestos/{ms}/"] = {"titulo": "Repuestos para " + mn, "grupo": g}
+    for u in urls_extra:
+        hist.setdefault(u[len(BASE):], {"titulo": "Repuestos"})
+    vivas = {f"p/{p['id']}.html" for p in prods} | {u[len(BASE):] for u in urls_extra}
+    slugs_tipo = {TIPO_SLUG[n] for n in tipos_ok}
+
+    def destino(h):
+        for ms in h.get("modelos") or []:
+            if f"repuestos/{ms}/" in vivas:
+                return f"repuestos/{ms}/"
+        if h.get("tipo") in slugs_tipo:
+            return f"repuestos/{h['tipo']}/"
+        if h.get("grupo") in grupos:
+            return f"repuestos/{MARCA_SLUG[h['grupo']]}/"
+        return ""
+
+    bajas = 0
+    for url, h in hist.items():
+        if url in vivas:
+            continue
+        arch = RAIZ / (url + "index.html" if url.endswith("/") else url)
+        arch.parent.mkdir(parents=True, exist_ok=True)
+        arch.write_text(pagina_baja(h, destino(h)))
+        bajas += 1
+    hist_f.write_text(json.dumps(dict(sorted(hist.items())), ensure_ascii=False, indent=1) + "\n")
+
     chips_tipo = "".join(f'<a class="chip" href="repuestos/{TIPO_SLUG[n]}/">{html.escape(TIPO_PLURAL[n])} <small>({len(por_tipo[n])})</small></a>'
                          for n in tipos_ok)
     modulos = sorted(por_tipo.get("Módulo de pantalla", []), key=lambda x: (ORDEN_GRUPOS.index(x["grupo"]), x["titulo"]))
@@ -618,7 +678,7 @@ def main():
         + "\n</urlset>\n"
     )
     (RAIZ / "sitemap.xml").write_text(sitemap)
-    print(f"modelos: {len(por_modelo)} · marcas: {len(grupos)} · páginas: {len(prods)} · feed: {len(prods)} items · sitemap: {len(urls)} urls")
+    print(f"redirigidas: {bajas} · modelos: {len(por_modelo)} · marcas: {len(grupos)} · páginas: {len(prods)} · feed: {len(prods)} items · sitemap: {len(urls)} urls")
 
 
 if __name__ == "__main__":
