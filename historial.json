@@ -1096,6 +1096,22 @@
   ],
   "tipo": "modulos-de-pantalla"
  },
+ "p/MLA2317362403.html": {
+  "titulo": "Kit Gatillos Repuesto Para Joystick Ps4 Jdm-001 Jdm-011",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-4"
+  ],
+  "tipo": "gatillos-y-botones"
+ },
+ "p/MLA2317363549.html": {
+  "titulo": "Par De Resortes Gatillo Joystick Ps4 Jdm-030 Jdm-040 Jdm-055",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-4"
+  ],
+  "tipo": "gatillos-y-botones"
+ },
  "p/MLA2779128560.html": {
   "titulo": "Modulo Pantalla Para iPhone 13 Incell Ic Removible Negro",
   "grupo": "iPhone",
@@ -3031,6 +3047,28 @@
   "grupo": "Herramientas e insumos",
   "modelos": [],
   "tipo": "pegamentos"
+ },
+ "p/MLA4234857348.html": {
+  "titulo": "Kit Gatillos Repuesto Para Joystick Ps4 Jdm-030 Jdm-040",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-4"
+  ],
+  "tipo": "gatillos-y-botones"
+ },
+ "p/MLA4234857758.html": {
+  "titulo": "Par De Resortes Gatillo Para Joystick Ps4 Jdm-001 Jdm-011",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-4"
+  ],
+  "tipo": "gatillos-y-botones"
+ },
+ "p/MLA4244222652.html": {
+  "titulo": "Flex Power Volumen Note 20 Ultra Para Samsung Repuesto",
+  "grupo": "Samsung",
+  "modelos": [],
+  "tipo": "flex-de-encendido-y-volumen"
  },
  "repuestos/conectores-fpc/": {
   "titulo": "Repuestos"
