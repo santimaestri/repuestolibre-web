@@ -2,32 +2,6 @@
   "actualizado": "2026-12-12",
   "productos": [
     {
-      "id": "MLA4183323960",
-      "titulo": "Flex Botón L Repuesto Para Joy-con Izquierdo Nintendo Switch",
-      "precio": 3111,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4183323960-flex-boton-l-repuesto-para-joy-con-izquierdo-nintendo-switch-_JM",
-      "foto": "https://http2.mlstatic.com/D_846857-MLA121194187239_112026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_846857-MLA121194187239_112026-O.webp",
-        "https://http2.mlstatic.com/D_600246-MLA121193953617_112026-O.webp",
-        "https://http2.mlstatic.com/D_612617-MLA121194394279_112026-O.jpg",
-        "https://http2.mlstatic.com/D_660112-MLA119479247870_112026-O.jpg",
-        "https://http2.mlstatic.com/D_646480-MLA122465055713_112026-O.webp",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joy-Con Izquierdo Nintendo Switch",
-      "gtin": null
-    },
-    {
       "id": "MLA4183258980",
       "titulo": "Flex Botón Sl Para Joy-con Izquierdo Nintendo Switch",
       "precio": 3111,
@@ -2699,29 +2673,28 @@
       "gtin": "7798360781921"
     },
     {
-      "id": "MLA2779128560",
-      "titulo": "Modulo Pantalla Para iPhone 13 Incell Ic Removible Negro",
-      "precio": 44498,
+      "id": "MLA3564244994",
+      "titulo": "Modulo Pantalla Display Para iPhone 14 Oled Negro",
+      "precio": 89999,
       "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2779128560-modulo-pantalla-para-iphone-13-incell-ic-removible-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_719698-MLA119769114293_102026-O.jpg",
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3564244994-modulo-pantalla-display-para-iphone-14-oled-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_977226-MLA114179406933_072026-O.webp",
       "grupo": "iPhone",
       "full": true,
       "envio_gratis": true,
       "fotos": [
-        "https://http2.mlstatic.com/D_719698-MLA119769114293_102026-O.jpg",
-        "https://http2.mlstatic.com/D_721183-MLA120223552843_102026-O.webp",
-        "https://http2.mlstatic.com/D_618793-MLA104690022665_012026-O.jpg",
-        "https://http2.mlstatic.com/D_860591-MLA104146065396_012026-O.jpg",
-        "https://http2.mlstatic.com/D_630994-MLA104144825722_012026-O.webp",
-        "https://http2.mlstatic.com/D_822545-MLA109230935664_042026-O.jpg",
+        "https://http2.mlstatic.com/D_977226-MLA114179406933_072026-O.webp",
+        "https://http2.mlstatic.com/D_689286-MLA114179755035_072026-O.webp",
+        "https://http2.mlstatic.com/D_878719-MLA115650660427_082026-O.webp",
+        "https://http2.mlstatic.com/D_926246-MLA115649918715_082026-O.webp",
+        "https://http2.mlstatic.com/D_966335-MLA115651106099_082026-O.jpg",
         "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
       ],
-      "compatibles": "iPhone 13",
-      "pantalla": "Incell",
+      "compatibles": "14",
+      "pantalla": "OLED",
       "color": "Negro",
-      "modelo": "13",
-      "gtin": "7798360782584"
+      "modelo": "14",
+      "gtin": "7798360782409"
     },
     {
       "id": "MLA1801313757",
@@ -2773,30 +2746,6 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "11 pro max",
-      "gtin": "7798360782409"
-    },
-    {
-      "id": "MLA3564244994",
-      "titulo": "Modulo Para iPhone 14 Oled Rj Hard Ic Negro",
-      "precio": 94799,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3564244994-modulo-para-iphone-14-oled-rj-hard-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_977226-MLA114179406933_072026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_977226-MLA114179406933_072026-O.webp",
-        "https://http2.mlstatic.com/D_689286-MLA114179755035_072026-O.webp",
-        "https://http2.mlstatic.com/D_878719-MLA115650660427_082026-O.webp",
-        "https://http2.mlstatic.com/D_926246-MLA115649918715_082026-O.webp",
-        "https://http2.mlstatic.com/D_966335-MLA115651106099_082026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "14",
-      "pantalla": "OLED",
-      "color": "Negro",
-      "modelo": "14",
       "gtin": "7798360782409"
     },
     {
@@ -3115,7 +3064,7 @@
     {
       "id": "MLA3854545828",
       "titulo": "Placa De Carga Para iPhone 6 Plus A1522 Repuesto Pin",
-      "precio": 4990,
+      "precio": 4725,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854545828-placa-de-carga-para-iphone-6-plus-a1522-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_980737-MLA117372997286_102026-O.jpg",
@@ -3303,7 +3252,7 @@
     {
       "id": "MLA3854546064",
       "titulo": "Placa De Carga Para iPhone XS Max A1921 Repuesto Pin",
-      "precio": 6700,
+      "precio": 6899,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854546064-placa-de-carga-para-iphone-xs-max-a1921-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_897277-MLA118970544115_102026-O.webp",
@@ -3842,7 +3791,7 @@
     {
       "id": "MLA3854244222",
       "titulo": "Flex Main G8 Play Para Motorola Repuesto",
-      "precio": 3774,
+      "precio": 3932,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854244222-flex-main-g8-play-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_834709-MLA118971020983_102026-O.jpg",
@@ -3910,29 +3859,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E13",
-      "gtin": null
-    },
-    {
-      "id": "MLA2189831779",
-      "titulo": "Flex Power Volumen E20 Para Motorola Repuesto",
-      "precio": 2499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2189831779-flex-power-volumen-e20-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_826706-MLA119335973293_102026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_826706-MLA119335973293_102026-O.jpg",
-        "https://http2.mlstatic.com/D_729963-MLA119336209269_102026-O.jpg",
-        "https://http2.mlstatic.com/D_850064-MLA119337476805_102026-O.webp",
-        "https://http2.mlstatic.com/D_638970-MLA118681035522_102026-O.webp",
-        "https://http2.mlstatic.com/D_984956-MLA120355786163_102026-O.jpg"
-      ],
-      "compatibles": "Moto E20",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E20",
       "gtin": null
     },
     {
@@ -5199,29 +5125,6 @@
       "gtin": null
     },
     {
-      "id": "MLA2225363245",
-      "titulo": "Conector Fpc Display A30 Para Samsung Repuesto",
-      "precio": 2670,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2225363245-conector-fpc-display-a30-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_854578-MLA119996423417_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_854578-MLA119996423417_102026-O.webp",
-        "https://http2.mlstatic.com/D_897937-MLA118348101708_102026-O.webp",
-        "https://http2.mlstatic.com/D_673462-MLA119996482819_102026-O.webp",
-        "https://http2.mlstatic.com/D_639457-MLA120356077707_102026-O.webp",
-        "https://http2.mlstatic.com/D_896218-MLA118681185134_102026-O.webp"
-      ],
-      "compatibles": "Galaxy a30",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A30",
-      "gtin": null
-    },
-    {
       "id": "MLA4107614646",
       "titulo": "Conector Fpc Display A30s Para Samsung Repuesto",
       "precio": 3180,
@@ -5334,29 +5237,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A71",
-      "gtin": null
-    },
-    {
-      "id": "MLA2220154825",
-      "titulo": "Conector Fpc Display S21 Para Samsung Repuesto",
-      "precio": 3180,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2220154825-conector-fpc-display-s21-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_986384-MLA119724948994_112026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_986384-MLA119724948994_112026-O.jpg",
-        "https://http2.mlstatic.com/D_719233-MLA119919900307_102026-O.webp",
-        "https://http2.mlstatic.com/D_919857-MLA118273622924_102026-O.webp",
-        "https://http2.mlstatic.com/D_921130-MLA118681065214_102026-O.webp",
-        "https://http2.mlstatic.com/D_865692-MLA121452043061_112026-O.jpg"
-      ],
-      "compatibles": "Galaxy s21",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para S21",
       "gtin": null
     },
     {
