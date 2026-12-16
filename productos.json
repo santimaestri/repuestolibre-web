@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "productos": [
     {
       "id": "MLA4183258980",
@@ -185,7 +185,7 @@
     {
       "id": "MLA4119019870",
       "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Blanco",
-      "precio": 2759,
+      "precio": 2571,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4119019870-juego-de-hongos-palanca-para-joystick-xbox-one-blanco-_JM",
       "foto": "https://http2.mlstatic.com/D_939835-MLA122135507531_112026-O.webp",
@@ -975,7 +975,7 @@
     {
       "id": "MLA4094690548",
       "titulo": "Par De Sticks Analogicos Alps Compatible Joystick Ps4",
-      "precio": 9107,
+      "precio": 8279,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4094690548-par-de-sticks-analogicos-alps-compatible-joystick-ps4-_JM",
       "foto": "https://http2.mlstatic.com/D_799134-MLA119719786707_102026-O.webp",
@@ -1048,32 +1048,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Compatible con Xbox One",
-      "gtin": "7798360782157"
-    },
-    {
-      "id": "MLA3218546416",
-      "titulo": "Repuesto Alps Stick Analógico Para Ps5 Palanca Joystick",
-      "precio": 5519,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3218546416-repuesto-alps-stick-analogico-para-ps5-palanca-joystick-_JM",
-      "foto": "https://http2.mlstatic.com/D_740863-MLA118916404957_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_740863-MLA118916404957_102026-O.jpg",
-        "https://http2.mlstatic.com/D_686443-MLA109809260536_042026-O.webp",
-        "https://http2.mlstatic.com/D_817327-MLA109807952856_042026-O.jpg",
-        "https://http2.mlstatic.com/D_770496-MLA109809319700_042026-O.webp",
-        "https://http2.mlstatic.com/D_756833-MLA109807745170_042026-O.jpg",
-        "https://http2.mlstatic.com/D_801167-MLA109806701222_042026-O.webp",
-        "https://http2.mlstatic.com/D_808079-MLA110702257795_042026-O.jpg",
-        "https://http2.mlstatic.com/D_874014-MLA110702734621_042026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS5",
       "gtin": "7798360782157"
     },
     {
@@ -1368,7 +1342,7 @@
     {
       "id": "MLA4223496626",
       "titulo": "Pegamento T7000 15ml Pack X2 Unidades Para Modulos Celular Negro",
-      "precio": 5499,
+      "precio": 5059,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4223496626-pegamento-t7000-15ml-pack-x2-unidades-para-modulos-celular-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_952719-MLA122020609241_112026-O.webp",
@@ -1411,30 +1385,6 @@
       "color": null,
       "modelo": "Pack x 20 unidades (10 grandes + 10 chicos)",
       "gtin": "7798360782751"
-    },
-    {
-      "id": "MLA1677939899",
-      "titulo": "Tornillo Parche Tarugo 30 Unidades De 1mm A 5mm Moto Auto",
-      "precio": 23998,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1677939899-tornillo-parche-tarugo-30-unidades-de-1mm-a-5mm-moto-auto-_JM",
-      "foto": "https://http2.mlstatic.com/D_986947-MLA117732598591_092026-O.jpg",
-      "grupo": "Herramientas e insumos",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_986947-MLA117732598591_092026-O.jpg",
-        "https://http2.mlstatic.com/D_886158-MLA105896659192_022026-O.jpg",
-        "https://http2.mlstatic.com/D_878591-MLA106508339043_022026-O.webp",
-        "https://http2.mlstatic.com/D_932488-MLA106508785253_022026-O.jpg",
-        "https://http2.mlstatic.com/D_835915-MLA117363631258_102026-O.jpg",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Pack x 30 unidades (15 grandes + 15 chicos)",
-      "gtin": "7798360782515"
     },
     {
       "id": "MLA1667994833",
@@ -2037,7 +1987,7 @@
     {
       "id": "MLA3923747166",
       "titulo": "Flex Power Volumen Para iPhone 11 Pro Max Repuesto",
-      "precio": 6014,
+      "precio": 5754,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3923747166-flex-power-volumen-para-iphone-11-pro-max-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_941496-MLA119467163573_102026-O.jpg",
@@ -2724,31 +2674,6 @@
       "gtin": "7798360782409"
     },
     {
-      "id": "MLA2779128560",
-      "titulo": "Modulo Pantalla Para iPhone 13 Incell Ic Removible Negro",
-      "precio": 44498,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2779128560-modulo-pantalla-para-iphone-13-incell-ic-removible-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_719698-MLA119769114293_102026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_719698-MLA119769114293_102026-O.jpg",
-        "https://http2.mlstatic.com/D_721183-MLA120223552843_102026-O.webp",
-        "https://http2.mlstatic.com/D_618793-MLA104690022665_012026-O.jpg",
-        "https://http2.mlstatic.com/D_860591-MLA104146065396_012026-O.jpg",
-        "https://http2.mlstatic.com/D_630994-MLA104144825722_012026-O.webp",
-        "https://http2.mlstatic.com/D_822545-MLA109230935664_042026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "iPhone 13",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "13",
-      "gtin": "7798360782584"
-    },
-    {
       "id": "MLA1801313757",
       "titulo": "Modulo Para iPhone 11 Pantalla Calidad De Imagen Original Negro",
       "precio": 57697,
@@ -3302,29 +3227,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone Xs Max",
-      "gtin": null
-    },
-    {
-      "id": "MLA2225389667",
-      "titulo": "Conector Fpc Display G22 E32 Para Motorola Repuesto",
-      "precio": 2670,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2225389667-conector-fpc-display-g22-e32-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_852477-MLA119997217913_102026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_852477-MLA119997217913_102026-O.webp",
-        "https://http2.mlstatic.com/D_838822-MLA119996542447_102026-O.webp",
-        "https://http2.mlstatic.com/D_754682-MLA118348248768_102026-O.jpg",
-        "https://http2.mlstatic.com/D_717124-MLA120355670619_102026-O.webp",
-        "https://http2.mlstatic.com/D_729260-MLA120355758799_102026-O.jpg"
-      ],
-      "compatibles": "Moto e32",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para G22 E32",
       "gtin": null
     },
     {
@@ -4405,7 +4307,7 @@
     {
       "id": "MLA3449583996",
       "titulo": "Placa De Carga G22 Xt2231 Para Moto Repuesto Pin",
-      "precio": 4772,
+      "precio": 5249,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3449583996-placa-de-carga-g22-xt2231-para-moto-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_642216-MLA113050931109_062026-O.webp",
@@ -4950,29 +4852,6 @@
       "gtin": null
     },
     {
-      "id": "MLA4107615284",
-      "titulo": "Conector Fpc Display A12 Para Samsung Repuesto",
-      "precio": 2717,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4107615284-conector-fpc-display-a12-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_956403-MLA118273330220_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_956403-MLA118273330220_102026-O.webp",
-        "https://http2.mlstatic.com/D_983334-MLA119918688767_102026-O.jpg",
-        "https://http2.mlstatic.com/D_915764-MLA118274003162_102026-O.jpg",
-        "https://http2.mlstatic.com/D_868337-MLA119724303038_112026-O.webp",
-        "https://http2.mlstatic.com/D_792400-MLA120355816255_102026-O.jpg"
-      ],
-      "compatibles": "Galaxy a12",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A12",
-      "gtin": null
-    },
-    {
       "id": "MLA4107576732",
       "titulo": "Conector Fpc Display A12 Para Samsung Repuesto",
       "precio": 2717,
@@ -5154,29 +5033,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A30s",
-      "gtin": null
-    },
-    {
-      "id": "MLA2286773275",
-      "titulo": "Conector Fpc Display A31 Para Samsung Repuesto",
-      "precio": 2944,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2286773275-conector-fpc-display-a31-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_804548-MLA121456138369_112026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_804548-MLA121456138369_112026-O.jpg",
-        "https://http2.mlstatic.com/D_947494-MLA121456168311_112026-O.webp",
-        "https://http2.mlstatic.com/D_605206-MLA119728215696_112026-O.jpg",
-        "https://http2.mlstatic.com/D_862594-MLA119727684830_112026-O.webp",
-        "https://http2.mlstatic.com/D_976773-MLA121454783053_112026-O.jpg"
-      ],
-      "compatibles": "Galaxy a31",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A31",
       "gtin": null
     },
     {
@@ -6765,6 +6621,31 @@
       "gtin": null
     },
     {
+      "id": "MLA3786532536",
+      "titulo": "Placa De Carga S21 Para Samsung G991 Repuesto Pin Plaqueta",
+      "precio": 18199,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532536-placa-de-carga-s21-para-samsung-g991-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_684637-MLA117840841564_102026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_684637-MLA117840841564_102026-O.jpg",
+        "https://http2.mlstatic.com/D_892731-MLA118970658583_102026-O.jpg",
+        "https://http2.mlstatic.com/D_634163-MLA118971066013_102026-O.webp",
+        "https://http2.mlstatic.com/D_936426-MLA114775023942_082026-O.webp",
+        "https://http2.mlstatic.com/D_788355-MLA114774934070_082026-O.jpg",
+        "https://http2.mlstatic.com/D_921988-MLA114775457634_082026-O.webp",
+        "https://http2.mlstatic.com/D_785424-MLA114775457646_082026-O.webp"
+      ],
+      "compatibles": "S21",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para S21",
+      "gtin": null
+    },
+    {
       "id": "MLA3786545198",
       "titulo": "Placa De Carga S22 Plus Para Samsung S906 Repuesto Pin",
       "precio": 17999,
@@ -6811,31 +6692,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Samsung A02 A022F",
-      "gtin": null
-    },
-    {
-      "id": "MLA3786532810",
-      "titulo": "Placa Pin De Carga Para Samsung A52 A525f Repuesto Plaqueta",
-      "precio": 22430,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532810-placa-pin-de-carga-para-samsung-a52-a525f-repuesto-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_639635-MLA99871242413_112025-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_639635-MLA99871242413_112025-O.webp",
-        "https://http2.mlstatic.com/D_736547-MLU77378441593_072024-O.jpg",
-        "https://http2.mlstatic.com/D_909834-MLA91475184584_092025-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "Galaxy a52",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Samsung A52 A525F",
       "gtin": null
     },
     {
