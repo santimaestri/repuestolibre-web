@@ -45,10 +45,6 @@
   "h": 676,
   "w": 1200
  },
- "https://http2.mlstatic.com/D_614849-MLA122742427391_112026-F.jpg": {
-  "h": 1089,
-  "w": 1197
- },
  "https://http2.mlstatic.com/D_616309-MLA118971079933_102026-F.webp": {
   "archivo": "616309-MLA118971079933_102026.jpg",
   "h": 1200,
@@ -205,11 +201,6 @@
  "https://http2.mlstatic.com/D_662941-MLA115265133194_082026-F.jpg": {
   "h": 1200,
   "w": 1019
- },
- "https://http2.mlstatic.com/D_663414-MLA117374502708_102026-F.webp": {
-  "archivo": "663414-MLA117374502708_102026.jpg",
-  "h": 1200,
-  "w": 338
  },
  "https://http2.mlstatic.com/D_664848-MLA120868453771_112026-F.jpg": {
   "h": 1197,
@@ -500,10 +491,6 @@
   "h": 422,
   "w": 1198
  },
- "https://http2.mlstatic.com/D_770717-MLA115961750299_082026-F.jpg": {
-  "h": 557,
-  "w": 1200
- },
  "https://http2.mlstatic.com/D_770853-MLA119919279281_102026-F.jpg": {
   "archivo": "770853-MLA119919279281_102026.jpg",
   "h": 242,
@@ -533,10 +520,6 @@
   "archivo": "775707-MLA119726983794_112026.jpg",
   "h": 292,
   "w": 1200
- },
- "https://http2.mlstatic.com/D_777283-MLA119478983270_112026-F.jpg": {
-  "h": 1200,
-  "w": 848
  },
  "https://http2.mlstatic.com/D_778274-MLA117373144002_102026-F.webp": {
   "h": 712,
@@ -783,6 +766,11 @@
   "h": 236,
   "w": 1200
  },
+ "https://http2.mlstatic.com/D_854889-MLA114775285910_082026-F.webp": {
+  "archivo": "854889-MLA114775285910_082026.jpg",
+  "h": 457,
+  "w": 1200
+ },
  "https://http2.mlstatic.com/D_856400-MLA119336802941_102026-F.webp": {
   "archivo": "856400-MLA119336802941_102026.jpg",
   "h": 1200,
@@ -1003,11 +991,6 @@
   "archivo": "928220-MLA119409317242_112026.jpg",
   "h": 446,
   "w": 1200
- },
- "https://http2.mlstatic.com/D_929009-MLA115259253110_082026-F.webp": {
-  "archivo": "929009-MLA115259253110_082026.jpg",
-  "h": 1200,
-  "w": 367
  },
  "https://http2.mlstatic.com/D_929716-MLA115259520200_082026-F.webp": {
   "archivo": "929716-MLA115259520200_082026.jpg",
