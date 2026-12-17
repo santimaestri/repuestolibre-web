@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -184,7 +184,7 @@
     {
       "id": "MLA2229370921",
       "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Negro",
-      "precio": 3563,
+      "precio": 3919,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2229370921-juego-de-hongos-palanca-para-joystick-xbox-one-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_713316-MLA120067221695_102026-O.jpg",
@@ -1217,7 +1217,7 @@
     {
       "id": "MLA2097278190",
       "titulo": "Pegamento B7000 15ml Para Modulos Transparente",
-      "precio": 3229,
+      "precio": 3219,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2097278190-pegamento-b7000-15ml-para-modulos-transparente-_JM",
       "foto": "https://http2.mlstatic.com/D_981891-MLA93450648195_092025-O.jpg",
@@ -2051,7 +2051,7 @@
     {
       "id": "MLA3967147800",
       "titulo": "Flex Power Volumen Para iPhone 12 Repuesto",
-      "precio": 6799,
+      "precio": 7183,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3967147800-flex-power-volumen-para-iphone-12-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_829061-MLA118912634513_102026-O.webp",
@@ -2703,7 +2703,7 @@
     {
       "id": "MLA3065915760",
       "titulo": "Modulo Para iPhone 14 Pro Incell Kd Hd Ic Negro",
-      "precio": 60349,
+      "precio": 66384,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3065915760-modulo-para-iphone-14-pro-incell-kd-hd-ic-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_785643-MLA108102609154_032026-O.jpg",
@@ -2844,31 +2844,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12",
-      "gtin": null
-    },
-    {
-      "id": "MLA3854595252",
-      "titulo": "Placa De Carga Para iPhone 12 Mini A2176 Repuesto Pin",
-      "precio": 7099,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854595252-placa-de-carga-para-iphone-12-mini-a2176-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_956110-MLA119464457817_102026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_956110-MLA119464457817_102026-O.webp",
-        "https://http2.mlstatic.com/D_952338-MLA118971067841_102026-O.webp",
-        "https://http2.mlstatic.com/D_840230-MLA117374219242_102026-O.webp",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 12 mini",
-      "pantalla": null,
-      "color": null,
-      "modelo": "iPhone 12 mini",
       "gtin": null
     },
     {
@@ -3864,29 +3839,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E7 Plus",
-      "gtin": null
-    },
-    {
-      "id": "MLA2195097497",
-      "titulo": "Flex Power Volumen Edge 20 Lite Para Motorola Repuesto",
-      "precio": 2699,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2195097497-flex-power-volumen-edge-20-lite-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_755193-MLA119447791553_102026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_755193-MLA119447791553_102026-O.jpg",
-        "https://http2.mlstatic.com/D_620245-MLA119447643327_102026-O.webp",
-        "https://http2.mlstatic.com/D_782494-MLA119446580497_102026-O.jpg",
-        "https://http2.mlstatic.com/D_629339-MLA120356110669_102026-O.jpg",
-        "https://http2.mlstatic.com/D_954341-MLA118681276542_102026-O.webp"
-      ],
-      "compatibles": "Motorola Edge 20 lite",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Edge 20 Lite",
       "gtin": null
     },
     {
@@ -6274,32 +6226,6 @@
       "color": "Negro",
       "modelo": "A31 A315 SM-A315",
       "gtin": "7798360782447"
-    },
-    {
-      "id": "MLA4194870136",
-      "titulo": "Modulo A34 A346 Pantalla Incell Para Samsung Negro",
-      "precio": 32999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4194870136-modulo-a34-a346-pantalla-incell-para-samsung-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_895692-MLA121454783007_112026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_895692-MLA121454783007_112026-O.webp",
-        "https://http2.mlstatic.com/D_789281-MLA121455635165_112026-O.jpg",
-        "https://http2.mlstatic.com/D_601726-MLA121455167507_112026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A34,A346",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "Para A34",
-      "gtin": "7798360780528"
     },
     {
       "id": "MLA3786570716",
