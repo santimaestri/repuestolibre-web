@@ -435,6 +435,14 @@ def pagina(p, hermanos=None):
         if p.get("precio_antes") and p["precio_antes"] > p["precio"]
         else ""
     )
+    # Nota de ML como texto visible, sin JSON-LD: Google no permite marcar opiniones de otro sitio.
+    op = p.get("opiniones") or {}
+    opinion = ""
+    if op.get("nota") and op.get("total"):
+        cuantas = f'{op["total"]} {"opiniones" if op["total"] != 1 else "opinión"}'
+        nota = f'{op["nota"]:.1f}'.replace(".", ",")
+        opinion = (f'<a class="opinion" href="{html.escape(p["url"])}" rel="noopener">'
+                   f'★ {nota} · {cuantas} del producto en Mercado Libre</a>')
     tags = ("<span class=\"tag\">Envío gratis</span>" if p.get("envio_gratis") else "") + (
         "<span class=\"tag\">⚡ Full</span>" if p.get("full") else ""
     )
@@ -516,6 +524,7 @@ def pagina(p, hermanos=None):
   <div class="producto-info">
     <h1>{t}</h1>
     <div class="precio">{antes}{pesos(p['precio'])}</div>
+    {opinion}
     <div class="tags">{tags}</div>
     <p>{d}</p>
     {sirve}
