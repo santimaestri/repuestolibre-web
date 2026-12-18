@@ -4365,7 +4365,10 @@
       "color": null,
       "modelo": "E22 / E22i / E22s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 4
+      }
     },
     {
       "id": "MLA1831576923",
@@ -4391,7 +4394,10 @@
       "color": null,
       "modelo": "Para E30 E40 XT-2159",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3786098444",
@@ -4528,7 +4534,10 @@
       "color": null,
       "modelo": "Para Moto G52 XT2221-1",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.7,
+        "total": 20
+      }
     },
     {
       "id": "MLA3786570902",
@@ -4759,7 +4768,10 @@
       "color": "Negro",
       "modelo": "A52s A528 SM-A528B SM-A528B/DS SM-A528N",
       "gtin": "7798360782430",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4062068496",
@@ -4784,7 +4796,10 @@
       "color": "Negro",
       "modelo": "Para Nubia Focus Pro",
       "gtin": "7798360781068",
-      "opiniones": null
+      "opiniones": {
+        "nota": 3.7,
+        "total": 3
+      }
     },
     {
       "id": "MLA4113346012",
@@ -5890,7 +5905,10 @@
       "color": null,
       "modelo": "Para A10s",
       "gtin": "7798360780900",
-      "opiniones": null
+      "opiniones": {
+        "nota": 3,
+        "total": 4
+      }
     },
     {
       "id": "MLA2143369765",
@@ -5916,7 +5934,10 @@
       "color": null,
       "modelo": "Para A12",
       "gtin": "7798360781037",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3986835902",
@@ -6609,7 +6630,10 @@
       "color": null,
       "modelo": "Para Samsung A03 Core SM-A032",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.8,
+        "total": 37
+      }
     },
     {
       "id": "MLA1831573179",
@@ -6852,7 +6876,10 @@
       "color": null,
       "modelo": "Para A70",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3786532536",
@@ -6904,7 +6931,10 @@
       "color": null,
       "modelo": "Para S22 Plus",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3786532582",
@@ -6956,5 +6986,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 86
+  "opiniones_leidas": 88
 }
