@@ -14,7 +14,7 @@ jobs:
         env:
           CLAVE: ${{ secrets.N8N_CLAVE }}
         run: |
-          curl -sf --max-time 120 -H "x-clave: $CLAVE" \
+          curl -sf --max-time 240 -H "x-clave: $CLAVE" \
             https://reviu.app.n8n.cloud/webhook/web-repuestolibre-catalogo -o nuevo.json
           n=$(jq '.productos | length' nuevo.json)
           echo "productos: $n"
