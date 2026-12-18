@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -25,7 +25,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joy-Con Derecho Nintendo Switch",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4183324318",
@@ -50,7 +51,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joy-Con Izquierdo Nintendo Switch",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4183260608",
@@ -76,7 +78,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joy-Con Derecho Nintendo Switch",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3191223482",
@@ -102,7 +105,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para PS3",
-      "gtin": "7798360782287"
+      "gtin": "7798360782287",
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA3196236690",
@@ -128,7 +135,11 @@
       "pantalla": null,
       "color": "Gris",
       "modelo": "Para Xbox 360",
-      "gtin": "7798360782232"
+      "gtin": "7798360782232",
+      "opiniones": {
+        "nota": 4.8,
+        "total": 9
+      }
     },
     {
       "id": "MLA1750557911",
@@ -154,7 +165,11 @@
       "pantalla": null,
       "color": "Negro",
       "modelo": "Xbox 360",
-      "gtin": "7798360782232"
+      "gtin": "7798360782232",
+      "opiniones": {
+        "nota": 4.7,
+        "total": 14
+      }
     },
     {
       "id": "MLA4119019870",
@@ -179,7 +194,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick Xbox One",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA2229370921",
@@ -205,7 +224,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick Xbox One",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3191215116",
@@ -231,7 +254,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Nintendo Switch",
-      "gtin": "7798360782263"
+      "gtin": "7798360782263",
+      "opiniones": null
     },
     {
       "id": "MLA1750560539",
@@ -257,7 +281,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para PS4",
-      "gtin": "7798360782218"
+      "gtin": "7798360782218",
+      "opiniones": {
+        "nota": 5,
+        "total": 14
+      }
     },
     {
       "id": "MLA3196238068",
@@ -283,7 +311,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para PS4",
-      "gtin": "7798360782225"
+      "gtin": "7798360782225",
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA4119018726",
@@ -308,7 +340,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA1748847659",
@@ -333,7 +369,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "para Gamecube",
-      "gtin": "7798360782270"
+      "gtin": "7798360782270",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2317362403",
@@ -358,7 +398,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4 JDM-001 / JDM-011",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4234857348",
@@ -383,7 +424,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4 JDM-030 / JDM-040",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4183322828",
@@ -409,7 +451,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4 JDM-050 / JDM-055",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4084887054",
@@ -435,7 +478,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V1 BDM-010",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4085245040",
@@ -461,7 +505,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V2 BDM-020",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4084887352",
@@ -484,7 +529,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V3 BDM-030",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA1750627057",
@@ -510,7 +559,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-001 / JDM-011",
-      "gtin": "7798360782201"
+      "gtin": "7798360782201",
+      "opiniones": {
+        "nota": 4.7,
+        "total": 9
+      }
     },
     {
       "id": "MLA1750653369",
@@ -535,7 +588,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-030 / JDM-040",
-      "gtin": "7798360782195"
+      "gtin": "7798360782195",
+      "opiniones": {
+        "nota": 4.6,
+        "total": 24
+      }
     },
     {
       "id": "MLA3196423668",
@@ -561,7 +618,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-050 / JDM-055",
-      "gtin": "7798360782188"
+      "gtin": "7798360782188",
+      "opiniones": {
+        "nota": 4.7,
+        "total": 25
+      }
     },
     {
       "id": "MLA4084887714",
@@ -587,7 +648,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V1 BDM-010",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4085232840",
@@ -613,7 +675,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V2 BDM-020",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4085258774",
@@ -636,7 +699,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick Xbox Series X S",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4085245878",
@@ -662,7 +729,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick Xbox 360",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA1785458689",
@@ -687,7 +758,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Compatible con Xbox one series x s",
-      "gtin": "7798360782072"
+      "gtin": "7798360782072",
+      "opiniones": {
+        "nota": 4.6,
+        "total": 11
+      }
     },
     {
       "id": "MLA1992398029",
@@ -713,7 +788,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Compatible con Xbox one series x s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 17
+      }
     },
     {
       "id": "MLA2229356615",
@@ -739,7 +818,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V1 BDM-010",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA2229259997",
@@ -765,7 +848,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5 V2 BDM-020",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3309626842",
@@ -790,7 +877,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-001/010/011",
-      "gtin": "7798360782041"
+      "gtin": "7798360782041",
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA3309588208",
@@ -816,7 +907,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-030",
-      "gtin": "7798360782058"
+      "gtin": "7798360782058",
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA1785616105",
@@ -842,7 +937,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-040",
-      "gtin": "7798360782065"
+      "gtin": "7798360782065",
+      "opiniones": {
+        "nota": 4.9,
+        "total": 9
+      }
     },
     {
       "id": "MLA1785568207",
@@ -868,7 +967,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4 JDM-050/055",
-      "gtin": "7798360782171"
+      "gtin": "7798360782171",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2317363549",
@@ -893,7 +996,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4 JDM-030 / JDM-040 / JDM-055",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4234857758",
@@ -918,7 +1022,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4 JDM-001 / JDM-011",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2229384041",
@@ -944,7 +1049,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS5",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4094690548",
@@ -970,7 +1079,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA1758478661",
@@ -996,7 +1109,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Placa de Encendido + Flex",
-      "gtin": "7798360782140"
+      "gtin": "7798360782140",
+      "opiniones": {
+        "nota": 4,
+        "total": 6
+      }
     },
     {
       "id": "MLA3218665864",
@@ -1022,31 +1139,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Compatible con Xbox One",
-      "gtin": "7798360782157"
-    },
-    {
-      "id": "MLA1785443339",
-      "titulo": "Repuesto Joycon Joystick Stick Analog Para Nintendo Switch",
-      "precio": 9569,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1785443339-repuesto-joycon-joystick-stick-analog-para-nintendo-switch-_JM",
-      "foto": "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
-        "https://http2.mlstatic.com/D_882073-MLA117731163861_092026-O.jpg",
-        "https://http2.mlstatic.com/D_998171-MLA111585842603_052026-O.webp",
-        "https://http2.mlstatic.com/D_973354-MLA110635598556_052026-O.jpg",
-        "https://http2.mlstatic.com/D_615636-MLA111585812745_052026-O.webp",
-        "https://http2.mlstatic.com/D_682158-MLA111583849365_052026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Joycon",
-      "gtin": "7798360782089"
+      "gtin": "7798360782157",
+      "opiniones": {
+        "nota": 4.5,
+        "total": 17
+      }
     },
     {
       "id": "MLA1758177611",
@@ -1072,7 +1169,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "PS4",
-      "gtin": "7798360782164"
+      "gtin": "7798360782164",
+      "opiniones": {
+        "nota": 4.5,
+        "total": 8
+      }
     },
     {
       "id": "MLA2229356257",
@@ -1098,12 +1199,13 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Joystick PS4",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3714477856",
       "titulo": "B7000 Tornillo Sellador Con Silicona Pack X2",
-      "precio": 2167,
+      "precio": 2384,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3714477856-b7000-tornillo-sellador-con-silicona-pack-x2-_JM",
       "foto": "https://http2.mlstatic.com/D_657796-MLA120865723011_112026-O.webp",
@@ -1123,7 +1225,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Pack x2",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.7,
+        "total": 19
+      }
     },
     {
       "id": "MLA3923750946",
@@ -1146,7 +1252,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Destornillador Cruz 3 mm",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 13
+      }
     },
     {
       "id": "MLA3983118166",
@@ -1167,7 +1277,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Destornillador Cruz 3 mm",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 51
+      }
     },
     {
       "id": "MLA3983118100",
@@ -1188,7 +1302,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Destornillador Cruz 3 mm",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.7,
+        "total": 96
+      }
     },
     {
       "id": "MLA4035332652",
@@ -1212,7 +1330,11 @@
       "pantalla": null,
       "color": "Transparente",
       "modelo": "B7000 15ml",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.8,
+        "total": 9
+      }
     },
     {
       "id": "MLA2097278190",
@@ -1238,7 +1360,11 @@
       "pantalla": "Pegamento",
       "color": "Transparente",
       "modelo": "B7000 15ml",
-      "gtin": "7798360781877"
+      "gtin": "7798360781877",
+      "opiniones": {
+        "nota": 5,
+        "total": 7
+      }
     },
     {
       "id": "MLA2097265714",
@@ -1262,7 +1388,11 @@
       "pantalla": "Pegamento",
       "color": "Transparente",
       "modelo": "B7000 3ml",
-      "gtin": "7798360783338"
+      "gtin": "7798360783338",
+      "opiniones": {
+        "nota": 4,
+        "total": 19
+      }
     },
     {
       "id": "MLA2779607332",
@@ -1288,7 +1418,8 @@
       "pantalla": "Pegamento",
       "color": "Negro",
       "modelo": "T-7000",
-      "gtin": "7798360782706"
+      "gtin": "7798360782706",
+      "opiniones": null
     },
     {
       "id": "MLA4223496626",
@@ -1311,7 +1442,8 @@
       "pantalla": null,
       "color": "Negro",
       "modelo": "T-7000",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1667942939",
@@ -1335,7 +1467,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Pack x 20 unidades (10 grandes + 10 chicos)",
-      "gtin": "7798360782751"
+      "gtin": "7798360782751",
+      "opiniones": {
+        "nota": 4.7,
+        "total": 175
+      }
     },
     {
       "id": "MLA1667994833",
@@ -1358,7 +1494,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Pack x 10 unidades (5 grandes + 5 chicos)",
-      "gtin": "7798360782768"
+      "gtin": "7798360782768",
+      "opiniones": {
+        "nota": 4.8,
+        "total": 62
+      }
     },
     {
       "id": "MLA4194859290",
@@ -1381,7 +1521,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 11 Pro Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194871328",
@@ -1404,7 +1545,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 11 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178271140",
@@ -1427,7 +1569,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 11",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2274899821",
@@ -1450,7 +1593,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12 Mini",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4195044908",
@@ -1473,7 +1617,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12 Pro Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178496710",
@@ -1496,7 +1641,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2275026281",
@@ -1519,7 +1665,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194870480",
@@ -1542,7 +1689,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 13 pro max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194871988",
@@ -1565,7 +1713,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 13 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178497058",
@@ -1588,7 +1737,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 13",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194871180",
@@ -1611,7 +1761,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 14 pro max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194858724",
@@ -1634,7 +1785,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 14 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194846450",
@@ -1657,7 +1809,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 14",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178272108",
@@ -1680,7 +1833,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178271836",
@@ -1703,7 +1857,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2274900649",
@@ -1726,7 +1881,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6s Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2275028635",
@@ -1749,7 +1905,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 6s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178272480",
@@ -1772,7 +1929,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2274902147",
@@ -1795,7 +1953,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2275029021",
@@ -1818,7 +1977,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 8 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2275137551",
@@ -1841,7 +2001,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 8",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2275137725",
@@ -1864,7 +2025,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone X",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4178271532",
@@ -1887,7 +2049,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xr",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4183309294",
@@ -1910,7 +2073,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xs Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4183321780",
@@ -1933,7 +2097,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xs",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3923747166",
@@ -1958,53 +2123,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 11 Pro Max",
-      "gtin": "7798360780689"
-    },
-    {
-      "id": "MLA3967134926",
-      "titulo": "Flex Power Volumen Para iPhone 11 Pro Repuesto",
-      "precio": 6149,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3967134926-flex-power-volumen-para-iphone-11-pro-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_960871-MLA117375243228_102026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_960871-MLA117375243228_102026-O.webp",
-        "https://http2.mlstatic.com/D_771878-MLA118972319311_102026-O.webp",
-        "https://http2.mlstatic.com/D_816213-MLA117375474206_102026-O.webp",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 11 Pro",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone 11 Pro",
-      "gtin": "7798360780696"
-    },
-    {
-      "id": "MLA3976160810",
-      "titulo": "Flex Power Volumen Para iPhone 11 Repuesto",
-      "precio": 6255,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3976160810-flex-power-volumen-para-iphone-11-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_742962-MLA116495818074_092026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_742962-MLA116495818074_092026-O.jpg",
-        "https://http2.mlstatic.com/D_746988-MLA116495876330_092026-O.webp",
-        "https://http2.mlstatic.com/D_706138-MLA116495468068_092026-O.jpg"
-      ],
-      "compatibles": "iPhone 11",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone 11",
-      "gtin": "7798360780702"
+      "gtin": "7798360780689",
+      "opiniones": null
     },
     {
       "id": "MLA2112054287",
@@ -2025,7 +2145,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12 Mini",
-      "gtin": "7798360780665"
+      "gtin": "7798360780665",
+      "opiniones": null
     },
     {
       "id": "MLA3976160152",
@@ -2046,7 +2167,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12 Pro Max",
-      "gtin": "7798360780641"
+      "gtin": "7798360780641",
+      "opiniones": null
     },
     {
       "id": "MLA3967147800",
@@ -2070,7 +2192,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12",
-      "gtin": "7798360780672"
+      "gtin": "7798360780672",
+      "opiniones": null
     },
     {
       "id": "MLA3967185114",
@@ -2096,7 +2219,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 13 pro max",
-      "gtin": "7798360780610"
+      "gtin": "7798360780610",
+      "opiniones": null
     },
     {
       "id": "MLA3967160134",
@@ -2121,7 +2245,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 13 Pro",
-      "gtin": "7798360780627"
+      "gtin": "7798360780627",
+      "opiniones": null
     },
     {
       "id": "MLA3923747064",
@@ -2146,7 +2271,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 13",
-      "gtin": "7798360780634"
+      "gtin": "7798360780634",
+      "opiniones": {
+        "nota": 4.9,
+        "total": 40
+      }
     },
     {
       "id": "MLA2100007615",
@@ -2171,7 +2300,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 14 pro max",
-      "gtin": "7798360780580"
+      "gtin": "7798360780580",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3923747170",
@@ -2196,7 +2329,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 14 Pro",
-      "gtin": "7798360780597"
+      "gtin": "7798360780597",
+      "opiniones": {
+        "nota": 4,
+        "total": 4
+      }
     },
     {
       "id": "MLA2168200865",
@@ -2217,7 +2354,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "PAra iPhone 15 Pro MAX",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2168012561",
@@ -2238,7 +2376,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 15 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4062261774",
@@ -2261,7 +2400,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 15",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3994309008",
@@ -2286,7 +2426,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6 Plus",
-      "gtin": "7798360780818"
+      "gtin": "7798360780818",
+      "opiniones": null
     },
     {
       "id": "MLA3923759038",
@@ -2311,7 +2452,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6",
-      "gtin": "7798360780849"
+      "gtin": "7798360780849",
+      "opiniones": null
     },
     {
       "id": "MLA3981446998",
@@ -2332,7 +2474,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6s Plus",
-      "gtin": "7798360780795"
+      "gtin": "7798360780795",
+      "opiniones": {
+        "nota": 4.5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3923747128",
@@ -2357,7 +2503,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iphone 6s",
-      "gtin": "7798360780801"
+      "gtin": "7798360780801",
+      "opiniones": null
     },
     {
       "id": "MLA2100007849",
@@ -2378,7 +2525,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7 Plus",
-      "gtin": "7798360780771"
+      "gtin": "7798360780771",
+      "opiniones": null
     },
     {
       "id": "MLA2112105111",
@@ -2401,7 +2549,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7",
-      "gtin": "7798360780788"
+      "gtin": "7798360780788",
+      "opiniones": null
     },
     {
       "id": "MLA3962540880",
@@ -2426,7 +2575,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 8 Plus",
-      "gtin": "7798360780757"
+      "gtin": "7798360780757",
+      "opiniones": null
     },
     {
       "id": "MLA2100084177",
@@ -2451,7 +2601,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 8",
-      "gtin": "7798360780764"
+      "gtin": "7798360780764",
+      "opiniones": null
     },
     {
       "id": "MLA3923747134",
@@ -2476,7 +2627,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Flex Power y Volumen para iPhone X",
-      "gtin": "7798360780740"
+      "gtin": "7798360780740",
+      "opiniones": null
     },
     {
       "id": "MLA3976160596",
@@ -2501,7 +2653,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xs Max",
-      "gtin": "7798360780719"
+      "gtin": "7798360780719",
+      "opiniones": null
     },
     {
       "id": "MLA3923747164",
@@ -2526,7 +2679,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xs",
-      "gtin": "7798360780733"
+      "gtin": "7798360780733",
+      "opiniones": null
     },
     {
       "id": "MLA3799285134",
@@ -2551,7 +2705,8 @@
       "pantalla": null,
       "color": "Blanco",
       "modelo": "Magnetic",
-      "gtin": "7798360781938"
+      "gtin": "7798360781938",
+      "opiniones": null
     },
     {
       "id": "MLA3799285082",
@@ -2575,7 +2730,8 @@
       "pantalla": null,
       "color": "Blanco",
       "modelo": "Magnetic",
-      "gtin": "7798360781945"
+      "gtin": "7798360781945",
+      "opiniones": null
     },
     {
       "id": "MLA1998485387",
@@ -2598,7 +2754,8 @@
       "pantalla": null,
       "color": "Blanco",
       "modelo": "Magnetic",
-      "gtin": "7798360781921"
+      "gtin": "7798360781921",
+      "opiniones": null
     },
     {
       "id": "MLA3564244994",
@@ -2622,33 +2779,8 @@
       "pantalla": "OLED",
       "color": "Negro",
       "modelo": "14",
-      "gtin": "7798360782409"
-    },
-    {
-      "id": "MLA1801313757",
-      "titulo": "Modulo Para iPhone 11 Pantalla Calidad De Imagen Original Negro",
-      "precio": 57697,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1801313757-modulo-para-iphone-11-pantalla-calidad-de-imagen-original-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_942989-MLA111153127240_052026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_942989-MLA111153127240_052026-O.webp",
-        "https://http2.mlstatic.com/D_677893-MLA111153685172_052026-O.jpg",
-        "https://http2.mlstatic.com/D_924960-MLA112156180231_052026-O.webp",
-        "https://http2.mlstatic.com/D_801773-MLA112156180225_052026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp"
-      ],
-      "compatibles": "iPhone 11",
-      "pantalla": "Calidad de fábrica",
-      "color": "Negro",
-      "modelo": "iPhone 11",
-      "gtin": "7798360782034"
+      "gtin": "7798360782409",
+      "opiniones": null
     },
     {
       "id": "MLA3065787394",
@@ -2674,7 +2806,11 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "11 pro max",
-      "gtin": "7798360782409"
+      "gtin": "7798360782409",
+      "opiniones": {
+        "nota": 4.8,
+        "total": 4
+      }
     },
     {
       "id": "MLA3065844098",
@@ -2698,7 +2834,8 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "14",
-      "gtin": "7798360782409"
+      "gtin": "7798360782409",
+      "opiniones": null
     },
     {
       "id": "MLA3065915760",
@@ -2724,7 +2861,8 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "14 pro",
-      "gtin": "7798360782102"
+      "gtin": "7798360782102",
+      "opiniones": null
     },
     {
       "id": "MLA3564094174",
@@ -2748,7 +2886,11 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "Para iPhone 15",
-      "gtin": "7798360781877"
+      "gtin": "7798360781877",
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3854595178",
@@ -2773,7 +2915,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone 11",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854546098",
@@ -2794,7 +2937,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 11 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854546116",
@@ -2819,7 +2963,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone 11 Pro Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854595240",
@@ -2844,7 +2989,34 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 12",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA3854595252",
+      "titulo": "Placa De Carga Para iPhone 12 Mini A2176 Repuesto Pin",
+      "precio": 7099,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3854595252-placa-de-carga-para-iphone-12-mini-a2176-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_956110-MLA119464457817_102026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_956110-MLA119464457817_102026-O.webp",
+        "https://http2.mlstatic.com/D_952338-MLA118971067841_102026-O.webp",
+        "https://http2.mlstatic.com/D_840230-MLA117374219242_102026-O.webp",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone 12 mini",
+      "pantalla": null,
+      "color": null,
+      "modelo": "iPhone 12 mini",
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854546164",
@@ -2869,7 +3041,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone 12 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854595326",
@@ -2894,7 +3067,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone 13 Pro Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854678676",
@@ -2919,7 +3093,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 14 Pro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854546254",
@@ -2944,7 +3119,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 14 Pro Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854678200",
@@ -2965,7 +3141,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854545828",
@@ -2990,7 +3170,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854678322",
@@ -3015,7 +3196,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 6s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854678346",
@@ -3040,7 +3222,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone 6s Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854678360",
@@ -3065,7 +3248,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854545930",
@@ -3086,7 +3270,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone 7 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.8,
+        "total": 27
+      }
     },
     {
       "id": "MLA3854678506",
@@ -3111,28 +3299,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para iPhone Xr",
-      "gtin": null
-    },
-    {
-      "id": "MLA3854678492",
-      "titulo": "Placa De Carga Para iPhone XS A1920 Repuesto Pin Plaqueta",
-      "precio": 5849,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678492-placa-de-carga-para-iphone-xs-a1920-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_662941-MLA115265133194_082026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_662941-MLA115265133194_082026-O.jpg",
-        "https://http2.mlstatic.com/D_792253-MLA115264897774_082026-O.jpg",
-        "https://http2.mlstatic.com/D_604104-MLA115265363234_082026-O.webp"
-      ],
-      "compatibles": "iPhone XS",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone Xs",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854546064",
@@ -3157,7 +3325,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "iPhone Xs Max",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4113347318",
@@ -3180,7 +3349,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G200",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2216723397",
@@ -3203,7 +3373,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E13",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4204053854",
@@ -3226,7 +3397,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E20",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294285143",
@@ -3249,7 +3421,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294442579",
@@ -3272,7 +3445,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6i",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294284603",
@@ -3295,7 +3469,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2229258853",
@@ -3318,7 +3493,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E7 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4203867868",
@@ -3341,7 +3517,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G10 G20 G30",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225389891",
@@ -3364,7 +3541,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G32",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4113348216",
@@ -3387,7 +3565,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G52",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225390483",
@@ -3410,7 +3589,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G60 G60s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2229258467",
@@ -3433,7 +3613,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G7 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2229380649",
@@ -3456,7 +3637,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G73",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4204053238",
@@ -3479,7 +3661,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G8 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294283575",
@@ -3502,7 +3685,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G9 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4203868596",
@@ -3525,7 +3709,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G9 Power",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294443105",
@@ -3548,7 +3733,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para One Macro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319408",
@@ -3573,7 +3759,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G200",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2032608401",
@@ -3598,7 +3785,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G32",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854244206",
@@ -3623,7 +3811,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G7 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854244176",
@@ -3648,7 +3837,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G73",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854244222",
@@ -3673,7 +3863,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G8 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319540",
@@ -3698,7 +3889,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G9 Power",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854244278",
@@ -3723,7 +3915,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para One Macro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2189796307",
@@ -3746,7 +3939,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E13",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4079029938",
@@ -3769,7 +3963,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2189835141",
@@ -3792,7 +3987,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6i",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2189833807",
@@ -3815,7 +4011,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4079407714",
@@ -3839,7 +4036,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E7 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4073356762",
@@ -3862,7 +4060,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G8 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4079030228",
@@ -3885,7 +4084,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para One Macro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2195096911",
@@ -3908,7 +4108,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E7 E7i E7 Power E7i Power",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2189783247",
@@ -3931,7 +4132,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G73",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2189795935",
@@ -3954,7 +4156,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G9 Power",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1802224371",
@@ -3978,33 +4181,8 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "MOTO EDGE 40 / 40 NEO / XT2303",
-      "gtin": "7798360781969"
-    },
-    {
-      "id": "MLA2303598545",
-      "titulo": "Modulo Edge 60 60s 60 Fusion Calidad Fabrica Para Motorola Negro",
-      "precio": 98073,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2303598545-modulo-edge-60-60s-60-fusion-calidad-fabrica-para-motorola-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_832846-MLA120155777730_112026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_832846-MLA120155777730_112026-O.webp",
-        "https://http2.mlstatic.com/D_720113-MLA121911339291_112026-O.jpg",
-        "https://http2.mlstatic.com/D_950737-MLA120155309112_112026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "Edge 60,Edge 60 Fusion,Edge 60s",
-      "pantalla": "Calidad de fábrica",
-      "color": "Negro",
-      "modelo": "Para Edge 60, 60s y 60 Fusion",
-      "gtin": "7798360780535"
+      "gtin": "7798360781969",
+      "opiniones": null
     },
     {
       "id": "MLA1981981105",
@@ -4030,7 +4208,8 @@
       "pantalla": "Incell",
       "color": null,
       "modelo": "Para Edge 60, 60S y 60 Fusion",
-      "gtin": "7798360781693"
+      "gtin": "7798360781693",
+      "opiniones": null
     },
     {
       "id": "MLA1504552315",
@@ -4056,7 +4235,11 @@
       "pantalla": "Incell",
       "color": "Negro",
       "modelo": "Moto G42 XT2233",
-      "gtin": "7798360782591"
+      "gtin": "7798360782591",
+      "opiniones": {
+        "nota": 4.5,
+        "total": 110
+      }
     },
     {
       "id": "MLA3671231000",
@@ -4082,32 +4265,8 @@
       "pantalla": "OLED",
       "color": "Negro",
       "modelo": "Para Moto G67 y G77",
-      "gtin": "7798360781723"
-    },
-    {
-      "id": "MLA3923747120",
-      "titulo": "Placa De Carga E20 Para Motorola Xt2155 Repuesto Pin",
-      "precio": 5017,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3923747120-placa-de-carga-e20-para-motorola-xt2155-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_613534-MLA117328319159_092026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_613534-MLA117328319159_092026-O.jpg",
-        "https://http2.mlstatic.com/D_983956-MLA117328007359_092026-O.jpg",
-        "https://http2.mlstatic.com/D_990550-MLA115863731890_092026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "Moto E20",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E20",
-      "gtin": null
+      "gtin": "7798360781723",
+      "opiniones": null
     },
     {
       "id": "MLA1831562645",
@@ -4133,7 +4292,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "E22 / E22i / E22s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831576923",
@@ -4158,7 +4318,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E30 E40 XT-2159",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786098444",
@@ -4183,7 +4344,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E32",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786545524",
@@ -4208,7 +4370,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E6 Play",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3449583742",
@@ -4234,7 +4397,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G10 G20 XT2128",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3449583996",
@@ -4259,7 +4423,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "G22 (xt2231)",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 8
+      }
     },
     {
       "id": "MLA3786098498",
@@ -4284,7 +4452,11 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Moto G52 XT2221-1",
-      "gtin": null
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.7,
+        "total": 20
+      }
     },
     {
       "id": "MLA3786570902",
@@ -4309,7 +4481,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G73",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786532832",
@@ -4334,7 +4507,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G9 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1832616839",
@@ -4360,7 +4534,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "E7",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786545538",
@@ -4385,7 +4560,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para One Macro",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3576632466",
@@ -4408,7 +4584,8 @@
       "pantalla": null,
       "color": "Negro",
       "modelo": "para Starlink",
-      "gtin": "7798360781785"
+      "gtin": "7798360781785",
+      "opiniones": null
     },
     {
       "id": "MLA2221004211",
@@ -4431,7 +4608,8 @@
       "pantalla": null,
       "color": "Gris",
       "modelo": "Para Starlink Mini 2m",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4108925824",
@@ -4454,7 +4632,8 @@
       "pantalla": null,
       "color": "Gris",
       "modelo": "Para Starlink Mini 50cm",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2221004199",
@@ -4477,7 +4656,8 @@
       "pantalla": null,
       "color": "Gris",
       "modelo": "Para Starlink Mini 5m",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1678684841",
@@ -4503,7 +4683,8 @@
       "pantalla": "Incell CON MARCO",
       "color": "Negro",
       "modelo": "A52s A528 SM-A528B SM-A528B/DS SM-A528N",
-      "gtin": "7798360782430"
+      "gtin": "7798360782430",
+      "opiniones": null
     },
     {
       "id": "MLA4062068496",
@@ -4527,7 +4708,8 @@
       "pantalla": "Calidad de fábrica",
       "color": "Negro",
       "modelo": "Para Nubia Focus Pro",
-      "gtin": "7798360781068"
+      "gtin": "7798360781068",
+      "opiniones": null
     },
     {
       "id": "MLA4113346012",
@@ -4550,7 +4732,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A02s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2286798945",
@@ -4573,7 +4756,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03 Core",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225375225",
@@ -4596,7 +4780,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225362445",
@@ -4619,7 +4804,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4113346348",
@@ -4642,7 +4828,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A04",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4195046650",
@@ -4665,7 +4852,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A04e",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220155757",
@@ -4688,7 +4876,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A04s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225388533",
@@ -4711,7 +4900,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A05",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4113346802",
@@ -4734,7 +4924,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A10",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4203867636",
@@ -4757,7 +4948,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A10s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4107576732",
@@ -4780,7 +4972,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A12",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220156247",
@@ -4803,7 +4996,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A13",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225375725",
@@ -4826,7 +5020,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A14",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2294282727",
@@ -4849,7 +5044,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A20",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194872256",
@@ -4872,7 +5068,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A21s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4107616182",
@@ -4895,7 +5092,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A22 4g",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220156419",
@@ -4918,7 +5116,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A23",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4107614646",
@@ -4941,7 +5140,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A30s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220155049",
@@ -4964,7 +5164,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A51",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194872996",
@@ -4987,7 +5188,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A52 4g",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4194860492",
@@ -5010,7 +5212,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A54",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4107614476",
@@ -5033,7 +5236,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A70",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4107576108",
@@ -5056,7 +5260,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A71",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220180353",
@@ -5079,7 +5284,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S21 Ultra",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2220157449",
@@ -5102,7 +5308,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225374885",
@@ -5125,7 +5332,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2225374987",
@@ -5148,7 +5356,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Ultra",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854318920",
@@ -5173,7 +5382,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A10",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2032608331",
@@ -5198,7 +5408,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A10s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319294",
@@ -5223,7 +5434,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A20",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854243892",
@@ -5248,7 +5460,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A21s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854244038",
@@ -5273,7 +5486,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A30s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319382",
@@ -5298,7 +5512,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A32 4g",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2032608015",
@@ -5323,7 +5538,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S20 Fe 5g",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319100",
@@ -5348,7 +5564,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3854319112",
@@ -5373,7 +5590,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Ultra",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4013399048",
@@ -5398,7 +5616,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A02",
-      "gtin": "7798360781129"
+      "gtin": "7798360781129",
+      "opiniones": null
     },
     {
       "id": "MLA4013411904",
@@ -5423,7 +5642,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A02s",
-      "gtin": "7798360781112"
+      "gtin": "7798360781112",
+      "opiniones": null
     },
     {
       "id": "MLA3986835568",
@@ -5448,7 +5668,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03",
-      "gtin": "7798360781105"
+      "gtin": "7798360781105",
+      "opiniones": null
     },
     {
       "id": "MLA4017188756",
@@ -5473,7 +5694,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03s",
-      "gtin": "7798360781099"
+      "gtin": "7798360781099",
+      "opiniones": null
     },
     {
       "id": "MLA4017162960",
@@ -5498,7 +5720,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A04",
-      "gtin": "7798360781082"
+      "gtin": "7798360781082",
+      "opiniones": null
     },
     {
       "id": "MLA4062261820",
@@ -5521,7 +5744,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A04e",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3986835776",
@@ -5546,7 +5770,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A05",
-      "gtin": "7798360781051"
+      "gtin": "7798360781051",
+      "opiniones": null
     },
     {
       "id": "MLA2153955449",
@@ -5571,7 +5796,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A10s",
-      "gtin": "7798360780900"
+      "gtin": "7798360780900",
+      "opiniones": null
     },
     {
       "id": "MLA2143369765",
@@ -5596,7 +5822,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A12",
-      "gtin": "7798360781037"
+      "gtin": "7798360781037",
+      "opiniones": null
     },
     {
       "id": "MLA3986835902",
@@ -5621,7 +5848,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A13",
-      "gtin": "7798360781020"
+      "gtin": "7798360781020",
+      "opiniones": null
     },
     {
       "id": "MLA4073241254",
@@ -5644,7 +5872,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A14",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2145317793",
@@ -5669,7 +5898,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A20",
-      "gtin": "7798360780931"
+      "gtin": "7798360780931",
+      "opiniones": null
     },
     {
       "id": "MLA2167987169",
@@ -5692,7 +5922,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A23",
-      "gtin": "7798360781006"
+      "gtin": "7798360781006",
+      "opiniones": null
     },
     {
       "id": "MLA2153908535",
@@ -5717,7 +5948,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A32 4g",
-      "gtin": "7798360780863"
+      "gtin": "7798360780863",
+      "opiniones": null
     },
     {
       "id": "MLA4079395308",
@@ -5740,7 +5972,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A34",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2145317731",
@@ -5765,7 +5998,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A51",
-      "gtin": "7798360780962"
+      "gtin": "7798360780962",
+      "opiniones": null
     },
     {
       "id": "MLA2123214027",
@@ -5790,7 +6024,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A52 4g",
-      "gtin": "7798360780856"
+      "gtin": "7798360780856",
+      "opiniones": null
     },
     {
       "id": "MLA4030675420",
@@ -5815,7 +6050,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A52s",
-      "gtin": "7798360780887"
+      "gtin": "7798360780887",
+      "opiniones": null
     },
     {
       "id": "MLA4017150314",
@@ -5840,7 +6076,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A54",
-      "gtin": "7798360780993"
+      "gtin": "7798360780993",
+      "opiniones": null
     },
     {
       "id": "MLA2145279013",
@@ -5865,7 +6102,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A70",
-      "gtin": "7798360780917"
+      "gtin": "7798360780917",
+      "opiniones": null
     },
     {
       "id": "MLA2123277965",
@@ -5890,7 +6128,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A71",
-      "gtin": "7798360780955"
+      "gtin": "7798360780955",
+      "opiniones": null
     },
     {
       "id": "MLA4079408006",
@@ -5913,7 +6152,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para M12",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4244222652",
@@ -5937,7 +6177,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Note 20 Ultra",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3981563930",
@@ -5958,7 +6199,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S20 Fe",
-      "gtin": "7798360781198"
+      "gtin": "7798360781198",
+      "opiniones": null
     },
     {
       "id": "MLA4079396234",
@@ -5981,7 +6223,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S20",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3981447514",
@@ -6005,7 +6248,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S21",
-      "gtin": "7798360781181"
+      "gtin": "7798360781181",
+      "opiniones": null
     },
     {
       "id": "MLA3986809828",
@@ -6030,7 +6274,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S21 Ultra",
-      "gtin": "7798360781174"
+      "gtin": "7798360781174",
+      "opiniones": null
     },
     {
       "id": "MLA3981563718",
@@ -6051,7 +6296,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22",
-      "gtin": "7798360781167"
+      "gtin": "7798360781167",
+      "opiniones": null
     },
     {
       "id": "MLA4013398830",
@@ -6076,7 +6322,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Plus",
-      "gtin": "7798360781150"
+      "gtin": "7798360781150",
+      "opiniones": null
     },
     {
       "id": "MLA3981447208",
@@ -6101,7 +6348,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Ultra",
-      "gtin": "7798360781143"
+      "gtin": "7798360781143",
+      "opiniones": null
     },
     {
       "id": "MLA3671230100",
@@ -6125,7 +6373,8 @@
       "pantalla": "OLED",
       "color": "Negro",
       "modelo": "A07 / SM-A075M",
-      "gtin": "7798360781754"
+      "gtin": "7798360781754",
+      "opiniones": null
     },
     {
       "id": "MLA2797531824",
@@ -6150,7 +6399,8 @@
       "pantalla": "Incell CON MARCO",
       "color": "Negro",
       "modelo": "A16",
-      "gtin": "7798360782560"
+      "gtin": "7798360782560",
+      "opiniones": null
     },
     {
       "id": "MLA3366408290",
@@ -6174,7 +6424,8 @@
       "pantalla": "Incell CON MARCO",
       "color": "Negro",
       "modelo": "A26",
-      "gtin": "7798360781952"
+      "gtin": "7798360781952",
+      "opiniones": null
     },
     {
       "id": "MLA3131854302",
@@ -6199,7 +6450,8 @@
       "pantalla": "Incell CON MARCO",
       "color": "Negro",
       "modelo": "A30S",
-      "gtin": "7798360782300"
+      "gtin": "7798360782300",
+      "opiniones": null
     },
     {
       "id": "MLA1504226807",
@@ -6225,7 +6477,8 @@
       "pantalla": "Incell CON MARCO",
       "color": "Negro",
       "modelo": "A31 A315 SM-A315",
-      "gtin": "7798360782447"
+      "gtin": "7798360782447",
+      "opiniones": null
     },
     {
       "id": "MLA3786570716",
@@ -6250,7 +6503,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Samsung A03 Core SM-A032",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831573179",
@@ -6275,7 +6529,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "A04E A042",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831585361",
@@ -6301,7 +6556,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "A05 A055",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831574523",
@@ -6326,7 +6582,34 @@
       "pantalla": null,
       "color": null,
       "modelo": "A14 5g (a146)",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA3786545358",
+      "titulo": "Placa De Carga A20 Para Samsung A205 Repuesto Pin Plaqueta",
+      "precio": 6091,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786545358-placa-de-carga-a20-para-samsung-a205-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_801661-MLA118971037183_102026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_801661-MLA118971037183_102026-O.jpg",
+        "https://http2.mlstatic.com/D_923211-MLA118970862431_102026-O.webp",
+        "https://http2.mlstatic.com/D_745707-MLA117374478666_102026-O.jpg",
+        "https://http2.mlstatic.com/D_967980-MLA114775460148_082026-O.webp",
+        "https://http2.mlstatic.com/D_976921-MLA116144850847_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_605470-MLA114774763290_082026-O.jpg"
+      ],
+      "compatibles": "Galaxy a20",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A20",
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831561843",
@@ -6350,7 +6633,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "A21s (a217)",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786570818",
@@ -6375,7 +6659,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A30",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786532730",
@@ -6400,12 +6685,13 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A30s",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786570772",
       "titulo": "Placa De Carga A31 Para Samsung A315 Repuesto Pin Plaqueta",
-      "precio": 6103,
+      "precio": 6134,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786570772-placa-de-carga-a31-para-samsung-a315-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_607001-MLA116144503335_082026-O.webp",
@@ -6425,7 +6711,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A31",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786570828",
@@ -6450,7 +6737,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A70",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786532536",
@@ -6475,7 +6763,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S21",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786545198",
@@ -6500,7 +6789,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para S22 Plus",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3786532582",
@@ -6524,7 +6814,8 @@
       "pantalla": null,
       "color": null,
       "modelo": "Samsung A02 A022F",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA2195096623",
@@ -6547,7 +6838,9 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para Mi A1",
-      "gtin": null
+      "gtin": null,
+      "opiniones": null
     }
-  ]
+  ],
+  "opiniones_leidas": 48
 }
