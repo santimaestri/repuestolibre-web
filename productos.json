@@ -2146,7 +2146,10 @@
       "color": null,
       "modelo": "Para iPhone 12 Mini",
       "gtin": "7798360780665",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3976160152",
@@ -2453,7 +2456,10 @@
       "color": null,
       "modelo": "Para iPhone 6",
       "gtin": "7798360780849",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3981446998",
@@ -2526,7 +2532,10 @@
       "color": null,
       "modelo": "Para iPhone 7 Plus",
       "gtin": "7798360780771",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2112105111",
@@ -2602,7 +2611,10 @@
       "color": null,
       "modelo": "Para iPhone 8",
       "gtin": "7798360780764",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3923747134",
@@ -2755,7 +2767,10 @@
       "color": "Blanco",
       "modelo": "Magnetic",
       "gtin": "7798360781921",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3564244994",
@@ -2835,7 +2850,10 @@
       "color": "Negro",
       "modelo": "14",
       "gtin": "7798360782409",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.3,
+        "total": 4
+      }
     },
     {
       "id": "MLA3065915760",
@@ -2916,7 +2934,10 @@
       "color": null,
       "modelo": "iPhone 11",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3854546098",
@@ -2964,7 +2985,10 @@
       "color": null,
       "modelo": "iPhone 11 Pro Max",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA3854595240",
@@ -3016,7 +3040,10 @@
       "color": null,
       "modelo": "iPhone 12 mini",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854546164",
@@ -3068,7 +3095,10 @@
       "color": null,
       "modelo": "iPhone 13 Pro Max",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854678676",
@@ -3094,7 +3124,10 @@
       "color": null,
       "modelo": "Para iPhone 14 Pro",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA3854546254",
@@ -3120,7 +3153,10 @@
       "color": null,
       "modelo": "Para iPhone 14 Pro Max",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854678200",
@@ -3171,7 +3207,10 @@
       "color": null,
       "modelo": "Para iPhone 6 Plus",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854678322",
@@ -3197,7 +3236,10 @@
       "color": null,
       "modelo": "Para iPhone 6s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854678346",
@@ -3223,7 +3265,10 @@
       "color": null,
       "modelo": "iPhone 6s Plus",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3854678360",
@@ -3249,7 +3294,10 @@
       "color": null,
       "modelo": "Para iPhone 7",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4,
+        "total": 15
+      }
     },
     {
       "id": "MLA3854545930",
@@ -3300,7 +3348,10 @@
       "color": null,
       "modelo": "Para iPhone Xr",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3854546064",
@@ -3326,7 +3377,10 @@
       "color": null,
       "modelo": "iPhone Xs Max",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4113347318",
@@ -3760,7 +3814,10 @@
       "color": null,
       "modelo": "Para G200",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.8,
+        "total": 46
+      }
     },
     {
       "id": "MLA2032608401",
@@ -3786,7 +3843,10 @@
       "color": null,
       "modelo": "Para G32",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854244206",
@@ -3812,7 +3872,10 @@
       "color": null,
       "modelo": "Para G7 Play",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854244176",
@@ -3988,7 +4051,10 @@
       "color": null,
       "modelo": "Para E6i",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA2189833807",
@@ -4012,7 +4078,10 @@
       "color": null,
       "modelo": "Para E6s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA4079407714",
@@ -4037,7 +4106,10 @@
       "color": null,
       "modelo": "Para E7 Plus",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4073356762",
@@ -4398,7 +4470,10 @@
       "color": null,
       "modelo": "Para G10 G20 XT2128",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4,
+        "total": 2
+      }
     },
     {
       "id": "MLA3449583996",
@@ -4453,10 +4528,7 @@
       "color": null,
       "modelo": "Para Moto G52 XT2221-1",
       "gtin": null,
-      "opiniones": {
-        "nota": 4.7,
-        "total": 20
-      }
+      "opiniones": null
     },
     {
       "id": "MLA3786570902",
@@ -4585,7 +4657,10 @@
       "color": "Negro",
       "modelo": "para Starlink",
       "gtin": "7798360781785",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.4,
+        "total": 18
+      }
     },
     {
       "id": "MLA2221004211",
@@ -5461,7 +5536,10 @@
       "color": null,
       "modelo": "Para A21s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 3.7,
+        "total": 3
+      }
     },
     {
       "id": "MLA3854244038",
@@ -5487,7 +5565,10 @@
       "color": null,
       "modelo": "Para A30s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.7,
+        "total": 91
+      }
     },
     {
       "id": "MLA3854319382",
@@ -5539,7 +5620,10 @@
       "color": null,
       "modelo": "Para S20 Fe 5g",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854319100",
@@ -5695,7 +5779,10 @@
       "color": null,
       "modelo": "Para A03s",
       "gtin": "7798360781099",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.6,
+        "total": 38
+      }
     },
     {
       "id": "MLA4017162960",
@@ -5745,7 +5832,10 @@
       "color": null,
       "modelo": "Para A04e",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3986835776",
@@ -5771,7 +5861,10 @@
       "color": null,
       "modelo": "Para A05",
       "gtin": "7798360781051",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA2153955449",
@@ -5949,7 +6042,10 @@
       "color": null,
       "modelo": "Para A32 4g",
       "gtin": "7798360780863",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4079395308",
@@ -6025,7 +6121,10 @@
       "color": null,
       "modelo": "Para A52 4g",
       "gtin": "7798360780856",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.5,
+        "total": 2
+      }
     },
     {
       "id": "MLA4030675420",
@@ -6374,7 +6473,10 @@
       "color": "Negro",
       "modelo": "A07 / SM-A075M",
       "gtin": "7798360781754",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2797531824",
@@ -6478,7 +6580,10 @@
       "color": "Negro",
       "modelo": "A31 A315 SM-A315",
       "gtin": "7798360782447",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.6,
+        "total": 37
+      }
     },
     {
       "id": "MLA3786570716",
@@ -6557,7 +6662,10 @@
       "color": null,
       "modelo": "A05 A055",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.4,
+        "total": 5
+      }
     },
     {
       "id": "MLA1831574523",
@@ -6609,7 +6717,10 @@
       "color": null,
       "modelo": "Para A20",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4,
+        "total": 2
+      }
     },
     {
       "id": "MLA1831561843",
@@ -6712,7 +6823,10 @@
       "color": null,
       "modelo": "Para A31",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3786570828",
@@ -6842,5 +6956,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 48
+  "opiniones_leidas": 86
 }
