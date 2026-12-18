@@ -1311,7 +1311,7 @@
     {
       "id": "MLA4035332652",
       "titulo": "Pegamento B7000 15ml Pack X5 Unidades Para Modulos Celular Transparente",
-      "precio": 14299,
+      "precio": 14999,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4035332652-pegamento-b7000-15ml-pack-x5-unidades-para-modulos-celular-transparente-_JM",
       "foto": "https://http2.mlstatic.com/D_978529-MLA119274657025_102026-O.webp",
@@ -1339,7 +1339,7 @@
     {
       "id": "MLA2097278190",
       "titulo": "Pegamento B7000 15ml Para Modulos Transparente",
-      "precio": 3219,
+      "precio": 3799,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2097278190-pegamento-b7000-15ml-para-modulos-transparente-_JM",
       "foto": "https://http2.mlstatic.com/D_981891-MLA93450648195_092025-O.jpg",
@@ -1397,7 +1397,7 @@
     {
       "id": "MLA2779607332",
       "titulo": "Pegamento T7000 15ml Negro Modulos Pantalla Negro",
-      "precio": 2725,
+      "precio": 3499,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2779607332-pegamento-t7000-15ml-negro-modulos-pantalla-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_889169-MLA104688175043_012026-O.webp",
@@ -1470,7 +1470,7 @@
       "gtin": "7798360782751",
       "opiniones": {
         "nota": 4.7,
-        "total": 175
+        "total": 176
       }
     },
     {
@@ -3242,35 +3242,6 @@
       }
     },
     {
-      "id": "MLA3854678346",
-      "titulo": "Placa De Carga Para iPhone 6s Plus A1634 Repuesto Pin",
-      "precio": 5499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678346-placa-de-carga-para-iphone-6s-plus-a1634-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
-        "https://http2.mlstatic.com/D_994400-MLA116670213141_082026-O.webp",
-        "https://http2.mlstatic.com/D_793384-MLA116670213151_082026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 6s Plus",
-      "pantalla": null,
-      "color": null,
-      "modelo": "iPhone 6s Plus",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 2
-      }
-    },
-    {
       "id": "MLA3854678360",
       "titulo": "Placa De Carga Para iPhone 7 A1660 Repuesto Pin Plaqueta",
       "precio": 5999,
@@ -4423,7 +4394,10 @@
       "color": null,
       "modelo": "Para E32",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.6,
+        "total": 33
+      }
     },
     {
       "id": "MLA3786545524",
@@ -5255,7 +5229,10 @@
       "color": null,
       "modelo": "Para A51",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4194872996",
@@ -5525,7 +5502,10 @@
       "color": null,
       "modelo": "Para A20",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854243892",
@@ -5716,7 +5696,10 @@
       "color": null,
       "modelo": "Para A02",
       "gtin": "7798360781129",
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.7,
+        "total": 3
+      }
     },
     {
       "id": "MLA4013411904",
@@ -5742,7 +5725,10 @@
       "color": null,
       "modelo": "Para A02s",
       "gtin": "7798360781112",
-      "opiniones": null
+      "opiniones": {
+        "nota": 3.7,
+        "total": 3
+      }
     },
     {
       "id": "MLA3986835568",
@@ -5963,7 +5949,10 @@
       "color": null,
       "modelo": "Para A13",
       "gtin": "7798360781020",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4073241254",
@@ -6500,32 +6489,6 @@
       }
     },
     {
-      "id": "MLA2797531824",
-      "titulo": "Modulo A16 Marco Incell Para Samsung Pantalla Display Negro",
-      "precio": 32999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2797531824-modulo-a16-marco-incell-para-samsung-pantalla-display-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_846284-MLA110077192617_042026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_846284-MLA110077192617_042026-O.webp",
-        "https://http2.mlstatic.com/D_982995-MLA121810771126_122026-O.webp",
-        "https://http2.mlstatic.com/D_770739-MLA110078938877_042026-O.jpg",
-        "https://http2.mlstatic.com/D_819669-MLA104797036920_012026-O.webp",
-        "https://http2.mlstatic.com/D_635510-MLA105362158563_012026-O.jpg",
-        "https://http2.mlstatic.com/D_784495-MLA105360462567_012026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A16,A16 4G,SM-A165M",
-      "pantalla": "Incell CON MARCO",
-      "color": "Negro",
-      "modelo": "A16",
-      "gtin": "7798360782560",
-      "opiniones": null
-    },
-    {
       "id": "MLA3366408290",
       "titulo": "Modulo A26 Incell Con Marco Para Samsung Pantalla Negro",
       "precio": 49499,
@@ -6715,7 +6678,10 @@
       "color": null,
       "modelo": "A14 5g (a146)",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.5,
+        "total": 4
+      }
     },
     {
       "id": "MLA3786545358",
@@ -6986,5 +6952,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 88
+  "opiniones_leidas": 83
 }

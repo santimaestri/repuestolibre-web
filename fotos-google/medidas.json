@@ -711,10 +711,6 @@
   "h": 540,
   "w": 1200
  },
- "https://http2.mlstatic.com/D_846284-MLA110077192617_042026-F.webp": {
-  "h": 1200,
-  "w": 825
- },
  "https://http2.mlstatic.com/D_846427-MLA117374647334_102026-F.webp": {
   "archivo": "846427-MLA117374647334_102026.jpg",
   "h": 1200,
@@ -1172,9 +1168,5 @@
  "https://http2.mlstatic.com/D_998226-MLA117374336100_102026-F.webp": {
   "h": 1200,
   "w": 1085
- },
- "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-F.jpg": {
-  "h": 1200,
-  "w": 1074
  }
 }
