@@ -1,6 +1,33 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "productos": [
+    {
+      "id": "MLA4183258980",
+      "titulo": "Flex Botón Sl Para Joy-con Izquierdo Nintendo Switch",
+      "precio": 3111,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4183258980-flex-boton-sl-para-joy-con-izquierdo-nintendo-switch-_JM",
+      "foto": "https://http2.mlstatic.com/D_777283-MLA119478983270_112026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_777283-MLA119478983270_112026-O.jpg",
+        "https://http2.mlstatic.com/D_666789-MLA119478835710_112026-O.webp",
+        "https://http2.mlstatic.com/D_659521-MLA119478129766_112026-O.jpg",
+        "https://http2.mlstatic.com/D_746369-MLA119478629840_112026-O.webp",
+        "https://http2.mlstatic.com/D_629914-MLA119478983304_112026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joy-Con Izquierdo Nintendo Switch",
+      "gtin": null,
+      "opiniones": null
+    },
     {
       "id": "MLA4183259404",
       "titulo": "Flex Botón Sr Repuesto Para Joy-con Derecho Nintendo Switch",
@@ -566,35 +593,6 @@
       }
     },
     {
-      "id": "MLA1750653369",
-      "titulo": "Kit Gomitas Conductivas Para Joystick Ps4 01 011 030 040 050 030 040",
-      "precio": 4499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1750653369-kit-gomitas-conductivas-para-joystick-ps4-01-011-030-040-050-030-040-_JM",
-      "foto": "https://http2.mlstatic.com/D_989214-MLA117350352798_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_989214-MLA117350352798_102026-O.jpg",
-        "https://http2.mlstatic.com/D_784477-MLA109596746544_042026-O.webp",
-        "https://http2.mlstatic.com/D_716363-MLA110476141675_042026-O.jpg",
-        "https://http2.mlstatic.com/D_776664-MLA117363631270_102026-O.jpg",
-        "https://http2.mlstatic.com/D_937312-MLA117363837128_102026-O.webp",
-        "https://http2.mlstatic.com/D_964349-MLA118959726103_102026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "PS4 JDM-030 / JDM-040",
-      "gtin": "7798360782195",
-      "opiniones": {
-        "nota": 4.6,
-        "total": 24
-      }
-    },
-    {
       "id": "MLA3196423668",
       "titulo": "Kit Gomitas Conductivas Para Joystick Ps4 01 011 030 040 050 055",
       "precio": 3934,
@@ -1111,8 +1109,8 @@
       "modelo": "Placa de Encendido + Flex",
       "gtin": "7798360782140",
       "opiniones": {
-        "nota": 4,
-        "total": 6
+        "nota": 4.1,
+        "total": 7
       }
     },
     {
@@ -1143,6 +1141,34 @@
       "opiniones": {
         "nota": 4.5,
         "total": 17
+      }
+    },
+    {
+      "id": "MLA1785443339",
+      "titulo": "Repuesto Joycon Joystick Stick Analog Para Nintendo Switch",
+      "precio": 9569,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1785443339-repuesto-joycon-joystick-stick-analog-para-nintendo-switch-_JM",
+      "foto": "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
+        "https://http2.mlstatic.com/D_882073-MLA117731163861_092026-O.jpg",
+        "https://http2.mlstatic.com/D_998171-MLA111585842603_052026-O.webp",
+        "https://http2.mlstatic.com/D_973354-MLA110635598556_052026-O.jpg",
+        "https://http2.mlstatic.com/D_615636-MLA111585812745_052026-O.webp",
+        "https://http2.mlstatic.com/D_682158-MLA111583849365_052026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Joycon",
+      "gtin": "7798360782089",
+      "opiniones": {
+        "nota": 4,
+        "total": 1
       }
     },
     {
@@ -1363,7 +1389,7 @@
       "gtin": "7798360781877",
       "opiniones": {
         "nota": 5,
-        "total": 7
+        "total": 8
       }
     },
     {
@@ -1470,7 +1496,65 @@
       "gtin": "7798360782751",
       "opiniones": {
         "nota": 4.7,
-        "total": 176
+        "total": 178
+      }
+    },
+    {
+      "id": "MLA1667979621",
+      "titulo": "Tornillo Para Cubierta Parche Tarugo Pack X4 Unidades",
+      "precio": 3548,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1667979621-tornillo-para-cubierta-parche-tarugo-pack-x4-unidades-_JM",
+      "foto": "https://http2.mlstatic.com/D_859432-MLA110070727168_042026-O.jpg",
+      "grupo": "Herramientas e insumos",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_859432-MLA110070727168_042026-O.jpg",
+        "https://http2.mlstatic.com/D_860642-MLA106505158629_022026-O.webp",
+        "https://http2.mlstatic.com/D_868098-MLA105892799352_022026-O.jpg",
+        "https://http2.mlstatic.com/D_633274-MLA106504090467_022026-O.jpg",
+        "https://http2.mlstatic.com/D_642083-MLA105894224912_022026-O.webp",
+        "https://http2.mlstatic.com/D_670562-MLA105891880818_022026-O.webp",
+        "https://http2.mlstatic.com/D_740701-MLA105894254906_022026-O.webp",
+        "https://http2.mlstatic.com/D_768250-MLA106504090481_022026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Pack x4 (2 grandes + 2 chicos)",
+      "gtin": "7798360782768",
+      "opiniones": {
+        "nota": 4.8,
+        "total": 14
+      }
+    },
+    {
+      "id": "MLA1677939899",
+      "titulo": "Tornillo Parche Tarugo 30 Unidades De 1mm A 5mm Moto Auto",
+      "precio": 23998,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1677939899-tornillo-parche-tarugo-30-unidades-de-1mm-a-5mm-moto-auto-_JM",
+      "foto": "https://http2.mlstatic.com/D_986947-MLA117732598591_092026-O.jpg",
+      "grupo": "Herramientas e insumos",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_986947-MLA117732598591_092026-O.jpg",
+        "https://http2.mlstatic.com/D_886158-MLA105896659192_022026-O.jpg",
+        "https://http2.mlstatic.com/D_878591-MLA106508339043_022026-O.webp",
+        "https://http2.mlstatic.com/D_932488-MLA106508785253_022026-O.jpg",
+        "https://http2.mlstatic.com/D_835915-MLA117363631258_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Pack x 30 unidades (15 grandes + 15 chicos)",
+      "gtin": "7798360782515",
+      "opiniones": {
+        "nota": 4.8,
+        "total": 122
       }
     },
     {
@@ -1498,6 +1582,34 @@
       "opiniones": {
         "nota": 4.8,
         "total": 62
+      }
+    },
+    {
+      "id": "MLA1677784517",
+      "titulo": "Tornillo Parche Tarugo Cubierta 50 Un De 1mm A 5mm Moto Auto",
+      "precio": 31349,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1677784517-tornillo-parche-tarugo-cubierta-50-un-de-1mm-a-5mm-moto-auto-_JM",
+      "foto": "https://http2.mlstatic.com/D_748011-MLA107321376997_022026-O.jpg",
+      "grupo": "Herramientas e insumos",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_748011-MLA107321376997_022026-O.jpg",
+        "https://http2.mlstatic.com/D_886158-MLA105896659192_022026-O.jpg",
+        "https://http2.mlstatic.com/D_878591-MLA106508339043_022026-O.webp",
+        "https://http2.mlstatic.com/D_932488-MLA106508785253_022026-O.jpg",
+        "https://http2.mlstatic.com/D_679443-MLA106666434488_022026-O.jpg",
+        "https://http2.mlstatic.com/D_639749-MLA107321674911_022026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Pack x 50 unidades (25 grandes + 25 chicos)",
+      "gtin": "7798360782478",
+      "opiniones": {
+        "nota": 4.7,
+        "total": 26
       }
     },
     {
@@ -2277,7 +2389,7 @@
       "gtin": "7798360780634",
       "opiniones": {
         "nota": 4.9,
-        "total": 40
+        "total": 41
       }
     },
     {
@@ -2585,7 +2697,10 @@
       "color": null,
       "modelo": "Para iPhone 8 Plus",
       "gtin": "7798360780757",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2100084177",
@@ -2796,36 +2911,6 @@
       "modelo": "14",
       "gtin": "7798360782409",
       "opiniones": null
-    },
-    {
-      "id": "MLA3065787394",
-      "titulo": "Modulo Para iPhone 11 Pro Max Incell Hx Ic Negro",
-      "precio": 43377,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065787394-modulo-para-iphone-11-pro-max-incell-hx-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_943839-MLA108101469684_032026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_943839-MLA108101469684_032026-O.jpg",
-        "https://http2.mlstatic.com/D_848629-MLA108103077956_032026-O.jpg",
-        "https://http2.mlstatic.com/D_633541-MLA108879066121_032026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "11 pro max",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "11 pro max",
-      "gtin": "7798360782409",
-      "opiniones": {
-        "nota": 4.8,
-        "total": 4
-      }
     },
     {
       "id": "MLA3065844098",
@@ -3184,35 +3269,6 @@
       }
     },
     {
-      "id": "MLA3854545828",
-      "titulo": "Placa De Carga Para iPhone 6 Plus A1522 Repuesto Pin",
-      "precio": 4725,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854545828-placa-de-carga-para-iphone-6-plus-a1522-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_980737-MLA117372997286_102026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_980737-MLA117372997286_102026-O.jpg",
-        "https://http2.mlstatic.com/D_617440-MLA118969783909_102026-O.webp",
-        "https://http2.mlstatic.com/D_680556-MLA117373173398_102026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 6 Plus",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone 6 Plus",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
       "id": "MLA3854678322",
       "titulo": "Placa De Carga Para iPhone 6s A1633 Repuesto Pin Plaqueta",
       "precio": 5880,
@@ -3354,6 +3410,35 @@
       }
     },
     {
+      "id": "MLA3854595126",
+      "titulo": "Placa De Carga Repuesto Para iPhone X",
+      "precio": 7219,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3854595126-placa-de-carga-repuesto-para-iphone-x-_JM",
+      "foto": "https://http2.mlstatic.com/D_630530-MLA118970748737_102026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_630530-MLA118970748737_102026-O.webp",
+        "https://http2.mlstatic.com/D_821129-MLA117374335730_102026-O.webp",
+        "https://http2.mlstatic.com/D_997488-MLA118970544049_102026-O.webp",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_798530-MLA119444291431_102026-O.webp",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone X",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para iPhone X",
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
+    },
+    {
       "id": "MLA4113347318",
       "titulo": "Conector Fpc Display Moto G200 Para Motorola Repuesto",
       "precio": 2670,
@@ -3422,6 +3507,30 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para E20",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA2294284327",
+      "titulo": "Conector Fpc Display Para Motorola Moto E22 Y E22i Repuesto",
+      "precio": 2670,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2294284327-conector-fpc-display-para-motorola-moto-e22-y-e22i-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_891452-MLA119925141240_112026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_891452-MLA119925141240_112026-O.webp",
+        "https://http2.mlstatic.com/D_777520-MLA121668448437_112026-O.webp",
+        "https://http2.mlstatic.com/D_695124-MLA121667448709_112026-O.webp",
+        "https://http2.mlstatic.com/D_942289-MLA121668184347_112026-O.webp",
+        "https://http2.mlstatic.com/D_687756-MLA119925141278_112026-O.jpg"
+      ],
+      "compatibles": "Moto E22",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para E22 Y E22i",
       "gtin": null,
       "opiniones": null
     },
@@ -3924,7 +4033,10 @@
       "color": null,
       "modelo": "Para G9 Power",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3854244278",
@@ -3998,7 +4110,10 @@
       "color": null,
       "modelo": "Para E6 Play",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2189835141",
@@ -4281,7 +4396,7 @@
       "gtin": "7798360782591",
       "opiniones": {
         "nota": 4.5,
-        "total": 110
+        "total": 111
       }
     },
     {
@@ -4590,7 +4705,10 @@
       "color": null,
       "modelo": "E7",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 4
+      }
     },
     {
       "id": "MLA3786545538",
@@ -5450,7 +5568,10 @@
       "color": null,
       "modelo": "Para A10",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2032608331",
@@ -5782,7 +5903,7 @@
       "gtin": "7798360781099",
       "opiniones": {
         "nota": 4.6,
-        "total": 38
+        "total": 39
       }
     },
     {
@@ -5976,32 +6097,6 @@
       "color": null,
       "modelo": "Para A14",
       "gtin": null,
-      "opiniones": null
-    },
-    {
-      "id": "MLA2145317793",
-      "titulo": "Flex Power Volumen A20 Para Samsung Repuesto",
-      "precio": 2399,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2145317793-flex-power-volumen-a20-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_809254-MLA117374853460_102026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_809254-MLA117374853460_102026-O.jpg",
-        "https://http2.mlstatic.com/D_828782-MLA117375172352_102026-O.jpg",
-        "https://http2.mlstatic.com/D_863483-MLA117374678074_102026-O.jpg",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_987986-MLA118341300526_102026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "Galaxy a20",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A20",
-      "gtin": "7798360780931",
       "opiniones": null
     },
     {
@@ -6458,7 +6553,10 @@
       "color": null,
       "modelo": "Para S22 Ultra",
       "gtin": "7798360781143",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3671230100",
@@ -6596,62 +6694,6 @@
       "opiniones": {
         "nota": 4.8,
         "total": 37
-      }
-    },
-    {
-      "id": "MLA1831573179",
-      "titulo": "Placa De Carga A04e Para Samsung A042 Repuesto Pin Plaqueta",
-      "precio": 6304,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1831573179-placa-de-carga-a04e-para-samsung-a042-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_774375-MLA113050765797_062026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_774375-MLA113050765797_062026-O.jpg",
-        "https://http2.mlstatic.com/D_991419-MLA111925241342_062026-O.webp",
-        "https://http2.mlstatic.com/D_764099-MLA113049253433_062026-O.webp",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_759891-MLA117819762354_102026-O.jpg"
-      ],
-      "compatibles": "A04e",
-      "pantalla": null,
-      "color": null,
-      "modelo": "A04E A042",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
-      "id": "MLA1831585361",
-      "titulo": "Placa De Carga A05 Para Samsung A055 Repuesto Pin Plaqueta",
-      "precio": 6645,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1831585361-placa-de-carga-a05-para-samsung-a055-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_677833-MLA113050256845_062026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_677833-MLA113050256845_062026-O.webp",
-        "https://http2.mlstatic.com/D_656606-MLA111926422436_062026-O.webp",
-        "https://http2.mlstatic.com/D_705787-MLA113050019701_062026-O.webp",
-        "https://http2.mlstatic.com/D_843953-MLA111926302656_062026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_646935-MLA120234769858_112026-O.jpg",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "A05",
-      "pantalla": null,
-      "color": null,
-      "modelo": "A05 A055",
-      "gtin": null,
-      "opiniones": {
-        "nota": 4.4,
-        "total": 5
       }
     },
     {
@@ -6819,35 +6861,6 @@
       }
     },
     {
-      "id": "MLA3786570828",
-      "titulo": "Placa De Carga A70 Para Samsung A705 Repuesto Pin Plaqueta",
-      "precio": 10349,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786570828-placa-de-carga-a70-para-samsung-a705-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_875359-MLA114774996266_082026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_875359-MLA114774996266_082026-O.jpg",
-        "https://http2.mlstatic.com/D_882996-MLA116144851005_082026-O.webp",
-        "https://http2.mlstatic.com/D_866777-MLA114774880316_082026-O.webp",
-        "https://http2.mlstatic.com/D_915461-MLA116144707513_082026-O.webp",
-        "https://http2.mlstatic.com/D_680720-MLA116144965471_082026-O.jpg",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_896189-MLA116144707539_082026-O.webp"
-      ],
-      "compatibles": "Galaxy a70",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A70",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
       "id": "MLA3786532536",
       "titulo": "Placa De Carga S21 Para Samsung G991 Repuesto Pin Plaqueta",
       "precio": 18199,
@@ -6952,5 +6965,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 83
+  "opiniones_leidas": 88
 }
