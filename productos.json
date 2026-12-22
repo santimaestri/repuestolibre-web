@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -511,7 +511,7 @@
     {
       "id": "MLA4084887352",
       "titulo": "Kit Gatillos Repuesto Para Joystick Ps5 V3 Bdm-030",
-      "precio": 4599,
+      "precio": 5059,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4084887352-kit-gatillos-repuesto-para-joystick-ps5-v3-bdm-030-_JM",
       "foto": "https://http2.mlstatic.com/D_664848-MLA120868453771_112026-O.jpg",
@@ -1301,8 +1301,8 @@
       "modelo": "B7000 15ml",
       "gtin": null,
       "opiniones": {
-        "nota": 4.8,
-        "total": 10
+        "nota": 4.5,
+        "total": 13
       }
     },
     {
@@ -1439,7 +1439,7 @@
       "gtin": "7798360782751",
       "opiniones": {
         "nota": 4.7,
-        "total": 179
+        "total": 184
       }
     },
     {
@@ -1497,7 +1497,7 @@
       "gtin": "7798360782515",
       "opiniones": {
         "nota": 4.8,
-        "total": 127
+        "total": 128
       }
     },
     {
@@ -2344,7 +2344,7 @@
     {
       "id": "MLA3923747170",
       "titulo": "Flex Power Volumen Para iPhone 14 Pro Repuesto",
-      "precio": 14075,
+      "precio": 12949,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3923747170-flex-power-volumen-para-iphone-14-pro-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_760405-MLA117802215343_092026-O.webp",
@@ -2860,34 +2860,6 @@
       "modelo": "14",
       "gtin": "7798360782409",
       "opiniones": null
-    },
-    {
-      "id": "MLA3065814332",
-      "titulo": "Modulo Para iPhone 13 Pro Incell Kd Hd Ic Negro",
-      "precio": 58825,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065814332-modulo-para-iphone-13-pro-incell-kd-hd-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_642717-MLA108101382232_032026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_642717-MLA108101382232_032026-O.webp",
-        "https://http2.mlstatic.com/D_751932-MLA108101471972_032026-O.jpg",
-        "https://http2.mlstatic.com/D_856209-MLA121390469735_112026-O.webp",
-        "https://http2.mlstatic.com/D_683500-MLA108101471984_032026-O.jpg",
-        "https://http2.mlstatic.com/D_614834-MLA108880647675_032026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "13 Pro",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "13 Pro",
-      "gtin": "7798360782409",
-      "opiniones": {
-        "nota": 5,
-        "total": 8
-      }
     },
     {
       "id": "MLA3065817032",
@@ -3657,54 +3629,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA2294284327",
-      "titulo": "Conector Fpc Display Para Motorola Moto E22 Y E22i Repuesto",
-      "precio": 2670,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2294284327-conector-fpc-display-para-motorola-moto-e22-y-e22i-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_891452-MLA119925141240_112026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_891452-MLA119925141240_112026-O.webp",
-        "https://http2.mlstatic.com/D_777520-MLA121668448437_112026-O.webp",
-        "https://http2.mlstatic.com/D_695124-MLA121667448709_112026-O.webp",
-        "https://http2.mlstatic.com/D_942289-MLA121668184347_112026-O.webp",
-        "https://http2.mlstatic.com/D_687756-MLA119925141278_112026-O.jpg"
-      ],
-      "compatibles": "Moto E22",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E22 Y E22i",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
-      "id": "MLA2294285143",
-      "titulo": "Conector Fpc Display Para Motorola Moto E6 Play Repuesto",
-      "precio": 2670,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2294285143-conector-fpc-display-para-motorola-moto-e6-play-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_654732-MLA121667861727_112026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_654732-MLA121667861727_112026-O.webp",
-        "https://http2.mlstatic.com/D_649477-MLA121668715797_112026-O.jpg",
-        "https://http2.mlstatic.com/D_905120-MLA121667596723_112026-O.webp",
-        "https://http2.mlstatic.com/D_933860-MLA119925171238_112026-O.webp",
-        "https://http2.mlstatic.com/D_781995-MLA119925171244_112026-O.webp"
-      ],
-      "compatibles": "Moto e6 play",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E6 Play",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
       "id": "MLA2294442579",
       "titulo": "Conector Fpc Display Para Motorola Moto E6i Repuesto",
       "precio": 2670,
@@ -4211,7 +4135,7 @@
     {
       "id": "MLA2189831779",
       "titulo": "Flex Power Volumen E20 Para Motorola Repuesto",
-      "precio": 2499,
+      "precio": 2618,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2189831779-flex-power-volumen-e20-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_826706-MLA119335973293_102026-O.jpg",
@@ -4231,8 +4155,8 @@
       "modelo": "Para E20",
       "gtin": null,
       "opiniones": {
-        "nota": 5,
-        "total": 4
+        "nota": 4.8,
+        "total": 116
       }
     },
     {
@@ -4844,32 +4768,6 @@
       }
     },
     {
-      "id": "MLA3786545524",
-      "titulo": "Placa De Carga E6 Play Para Motorola Xt2029 Repuesto Pin",
-      "precio": 4899,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786545524-placa-de-carga-e6-play-para-motorola-xt2029-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_854889-MLA114775285910_082026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_854889-MLA114775285910_082026-O.webp",
-        "https://http2.mlstatic.com/D_728633-MLA116144505605_082026-O.webp",
-        "https://http2.mlstatic.com/D_988388-MLA114774997848_082026-O.webp",
-        "https://http2.mlstatic.com/D_983406-MLA114774881848_082026-O.webp",
-        "https://http2.mlstatic.com/D_807486-MLA116145085055_082026-O.jpg",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_936194-MLA116144417719_082026-O.webp"
-      ],
-      "compatibles": "E6 Play",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E6 Play",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
       "id": "MLA3786570952",
       "titulo": "Placa De Carga E6s Para Motorola Xt2053-1/-2 Repuesto Pin",
       "precio": 3926,
@@ -4893,7 +4791,10 @@
       "color": null,
       "modelo": "Para E6s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.7,
+        "total": 3
+      }
     },
     {
       "id": "MLA3449583742",
@@ -6040,6 +5941,32 @@
       }
     },
     {
+      "id": "MLA2032608207",
+      "titulo": "Flex Main A31 Para Samsung Repuesto",
+      "precio": 3176,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2032608207-flex-main-a31-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_929009-MLA115259253110_082026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_929009-MLA115259253110_082026-O.webp",
+        "https://http2.mlstatic.com/D_838431-MLA115259633818_082026-O.webp",
+        "https://http2.mlstatic.com/D_701399-MLA116664545595_082026-O.jpg",
+        "https://http2.mlstatic.com/D_812754-MLA117912730013_092026-O.webp",
+        "https://http2.mlstatic.com/D_807622-MLA117912141505_092026-O.webp",
+        "https://http2.mlstatic.com/D_790038-MLA117912843063_092026-O.jpg",
+        "https://http2.mlstatic.com/D_818528-MLA117912200687_092026-O.jpg"
+      ],
+      "compatibles": "A315",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A31",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA3854319382",
       "titulo": "Flex Main A32 4g Para Samsung Repuesto",
       "precio": 3173,
@@ -6123,7 +6050,7 @@
     {
       "id": "MLA3854319112",
       "titulo": "Flex Main S22 Ultra Para Samsung Repuesto",
-      "precio": 3642,
+      "precio": 3982,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854319112-flex-main-s22-ultra-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_796972-MLA118971079751_102026-O.jpg",
@@ -6145,35 +6072,6 @@
       "modelo": "Para S22 Ultra",
       "gtin": null,
       "opiniones": null
-    },
-    {
-      "id": "MLA4013399048",
-      "titulo": "Flex Power Volumen A02 Para Samsung Repuesto",
-      "precio": 3073,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4013399048-flex-power-volumen-a02-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_765335-MLA117374619406_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_765335-MLA117374619406_102026-O.webp",
-        "https://http2.mlstatic.com/D_749311-MLA118505015109_092026-O.webp",
-        "https://http2.mlstatic.com/D_724710-MLA117375171168_102026-O.jpg",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "Galaxy A02",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A02",
-      "gtin": "7798360781129",
-      "opiniones": {
-        "nota": 4.7,
-        "total": 3
-      }
     },
     {
       "id": "MLA4013411904",
@@ -6229,35 +6127,6 @@
       "modelo": "Para A03",
       "gtin": "7798360781105",
       "opiniones": null
-    },
-    {
-      "id": "MLA4017188756",
-      "titulo": "Flex Power Volumen A03s Para Samsung Repuesto",
-      "precio": 3340,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4017188756-flex-power-volumen-a03s-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_762502-MLA117374793492_102026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_762502-MLA117374793492_102026-O.jpg",
-        "https://http2.mlstatic.com/D_961608-MLA117375171258_102026-O.jpg",
-        "https://http2.mlstatic.com/D_885436-MLA118555074661_102026-O.jpg",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_741116-MLA118344914898_102026-O.jpg"
-      ],
-      "compatibles": "Galaxy a03s",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A03s",
-      "gtin": "7798360781099",
-      "opiniones": {
-        "nota": 4.6,
-        "total": 39
-      }
     },
     {
       "id": "MLA4017162960",
@@ -6366,8 +6235,8 @@
       "modelo": "Para A10",
       "gtin": "7798360780948",
       "opiniones": {
-        "nota": 4.8,
-        "total": 65
+        "nota": 5,
+        "total": 1
       }
     },
     {
@@ -6395,8 +6264,8 @@
       "modelo": "Para A10s",
       "gtin": "7798360780900",
       "opiniones": {
-        "nota": 3,
-        "total": 4
+        "nota": 2.8,
+        "total": 5
       }
     },
     {
@@ -6585,7 +6454,10 @@
       "color": null,
       "modelo": "Para A30",
       "gtin": "7798360780924",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2153908535",
@@ -6719,32 +6591,6 @@
       "color": null,
       "modelo": "Para A52s",
       "gtin": "7798360780887",
-      "opiniones": null
-    },
-    {
-      "id": "MLA4017150314",
-      "titulo": "Flex Power Volumen A54 Para Samsung Repuesto",
-      "precio": 2499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4017150314-flex-power-volumen-a54-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_941582-MLA118971462907_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_941582-MLA118971462907_102026-O.webp",
-        "https://http2.mlstatic.com/D_604536-MLA117374647370_102026-O.jpg",
-        "https://http2.mlstatic.com/D_753970-MLA118971722243_102026-O.webp",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "Galaxy A54",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A54",
-      "gtin": "7798360780993",
       "opiniones": null
     },
     {
@@ -7101,32 +6947,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA3131854302",
-      "titulo": "Modulo A30s Incell Con Marco Negro Para Samsung Negro",
-      "precio": 29999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3131854302-modulo-a30s-incell-con-marco-negro-para-samsung-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_814556-MLA118703357600_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_814556-MLA118703357600_102026-O.webp",
-        "https://http2.mlstatic.com/D_973142-MLA110078939191_042026-O.jpg",
-        "https://http2.mlstatic.com/D_727186-MLA109923375393_042026-O.jpg",
-        "https://http2.mlstatic.com/D_816821-MLA109087609266_042026-O.jpg",
-        "https://http2.mlstatic.com/D_785368-MLA109086983102_042026-O.webp",
-        "https://http2.mlstatic.com/D_774501-MLA109085441768_042026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A30S",
-      "pantalla": "Incell CON MARCO",
-      "color": "Negro",
-      "modelo": "A30S",
-      "gtin": "7798360782300",
-      "opiniones": null
-    },
-    {
       "id": "MLA1730858809",
       "titulo": "Módulo A32 4g A325 Pantalla Para Samsung Incell Con Marco - Negro",
       "precio": 32450,
@@ -7152,8 +6972,8 @@
       "modelo": "A32 4G, A325",
       "gtin": "7798360782652",
       "opiniones": {
-        "nota": 4.3,
-        "total": 36
+        "nota": 4.2,
+        "total": 37
       }
     },
     {
@@ -7179,31 +6999,6 @@
       "color": "Negro",
       "modelo": "Para A36",
       "gtin": "7798360780542",
-      "opiniones": null
-    },
-    {
-      "id": "MLA3436818444",
-      "titulo": "Modulo Para Samsung A15 Incell Sin Marco Repuestolibre Negro",
-      "precio": 32999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3436818444-modulo-para-samsung-a15-incell-sin-marco-repuestolibre-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_919158-MLA117745143823_092026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_919158-MLA117745143823_092026-O.webp",
-        "https://http2.mlstatic.com/D_858467-MLA111836664900_062026-O.webp",
-        "https://http2.mlstatic.com/D_902208-MLA111836872250_062026-O.webp",
-        "https://http2.mlstatic.com/D_799664-MLA111835604286_062026-O.jpg",
-        "https://http2.mlstatic.com/D_921536-MLA111836872254_062026-O.jpg",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A15 4G,A155,Samsung A15",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "Modulo A15",
-      "gtin": "7798360781976",
       "opiniones": null
     },
     {
@@ -7349,6 +7144,32 @@
       "opiniones": null
     },
     {
+      "id": "MLA1831574523",
+      "titulo": "Placa De Carga A14 Para Samsung A146 Repuesto Pin Plaqueta",
+      "precio": 8639,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1831574523-placa-de-carga-a14-para-samsung-a146-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_641036-MLA113051066649_062026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_641036-MLA113051066649_062026-O.webp",
+        "https://http2.mlstatic.com/D_756467-MLA111925542974_062026-O.jpg",
+        "https://http2.mlstatic.com/D_644536-MLA111925954230_062026-O.webp",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_864281-MLA119443839465_102026-O.jpg"
+      ],
+      "compatibles": "A14",
+      "pantalla": null,
+      "color": null,
+      "modelo": "A14 5g (a146)",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA3786545358",
       "titulo": "Placa De Carga A20 Para Samsung A205 Repuesto Pin Plaqueta",
       "precio": 6091,
@@ -7376,31 +7197,6 @@
         "nota": 4,
         "total": 2
       }
-    },
-    {
-      "id": "MLA1831561843",
-      "titulo": "Placa De Carga A21s Para Samsung A217 Repuesto Pin Plaqueta",
-      "precio": 6308,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1831561843-placa-de-carga-a21s-para-samsung-a217-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_638306-MLA113049054495_062026-O.jpg",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_638306-MLA113049054495_062026-O.jpg",
-        "https://http2.mlstatic.com/D_965283-MLA113050295363_062026-O.jpg",
-        "https://http2.mlstatic.com/D_606653-MLA113712553435_062026-O.webp",
-        "https://http2.mlstatic.com/D_966332-MLA113712345037_062026-O.webp",
-        "https://http2.mlstatic.com/D_851628-MLA113713053491_062026-O.jpg",
-        "https://http2.mlstatic.com/D_783930-MLA113712436085_062026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "A21s (a217)",
-      "gtin": null,
-      "opiniones": null
     },
     {
       "id": "MLA3786570818",
@@ -7644,5 +7440,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 98
+  "opiniones_leidas": 103
 }
