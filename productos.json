@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -320,7 +320,7 @@
     {
       "id": "MLA4119018726",
       "titulo": "Juego De Hongos Palanca Repuesto Para Joystick Ps5 Blanco",
-      "precio": 3799,
+      "precio": 4179,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4119018726-juego-de-hongos-palanca-repuesto-para-joystick-ps5-blanco-_JM",
       "foto": "https://http2.mlstatic.com/D_847703-MLA122135593801_112026-O.webp",
@@ -344,6 +344,33 @@
       "opiniones": {
         "nota": 5,
         "total": 1
+      }
+    },
+    {
+      "id": "MLA4085232528",
+      "titulo": "Juego De Hongos Palanca Repuesto Para Joystick Ps5 Negro",
+      "precio": 3449,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4085232528-juego-de-hongos-palanca-repuesto-para-joystick-ps5-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_702011-MLA119554639121_102026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_702011-MLA119554639121_102026-O.webp",
+        "https://http2.mlstatic.com/D_850607-MLA119555022235_102026-O.webp",
+        "https://http2.mlstatic.com/D_808133-MLA117927214802_102026-O.webp",
+        "https://http2.mlstatic.com/D_733259-MLA118680893462_102026-O.jpg",
+        "https://http2.mlstatic.com/D_756176-MLA118680492682_102026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 135
       }
     },
     {
@@ -483,36 +510,9 @@
       "opiniones": null
     },
     {
-      "id": "MLA4084887352",
-      "titulo": "Kit Gatillos Repuesto Para Joystick Ps5 V3 Bdm-030",
-      "precio": 5059,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4084887352-kit-gatillos-repuesto-para-joystick-ps5-v3-bdm-030-_JM",
-      "foto": "https://http2.mlstatic.com/D_664848-MLA120868453771_112026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_664848-MLA120868453771_112026-O.jpg",
-        "https://http2.mlstatic.com/D_917692-MLA119554639133_102026-O.webp",
-        "https://http2.mlstatic.com/D_736079-MLA119556025411_102026-O.webp",
-        "https://http2.mlstatic.com/D_884090-MLA120868980409_112026-O.webp",
-        "https://http2.mlstatic.com/D_756228-MLA120356429147_102026-O.webp"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS5 V3 BDM-030",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
       "id": "MLA1750627057",
       "titulo": "Kit Gomitas Conductivas Para Joystick Ps4 01 011 030 040 050 001 011",
-      "precio": 4123,
+      "precio": 3818,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1750627057-kit-gomitas-conductivas-para-joystick-ps4-01-011-030-040-050-001-011-_JM",
       "foto": "https://http2.mlstatic.com/D_817563-MLA109596904002_042026-O.webp",
@@ -706,7 +706,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 4.9,
-        "total": 17
+        "total": 18
       }
     },
     {
@@ -770,6 +770,33 @@
       }
     },
     {
+      "id": "MLA2229382975",
+      "titulo": "Membrana Flex Botones Repuesto Para Joystick Ps5 V3 Bdm-030",
+      "precio": 3459,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2229382975-membrana-flex-botones-repuesto-para-joystick-ps5-v3-bdm-030-_JM",
+      "foto": "https://http2.mlstatic.com/D_743229-MLA120067221681_102026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_743229-MLA120067221681_102026-O.jpg",
+        "https://http2.mlstatic.com/D_605389-MLA118414716736_102026-O.webp",
+        "https://http2.mlstatic.com/D_643204-MLA120067311173_102026-O.jpg",
+        "https://http2.mlstatic.com/D_807751-MLA118681187152_102026-O.jpg",
+        "https://http2.mlstatic.com/D_623924-MLA120356316041_102026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5 V3 BDM-030",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.8,
+        "total": 70
+      }
+    },
+    {
       "id": "MLA3309626842",
       "titulo": "Membrana Keypad Flex Botones Joystick Para Ps4 010 011 001",
       "precio": 2842,
@@ -825,7 +852,7 @@
       "gtin": "7798360782065",
       "opiniones": {
         "nota": 4.9,
-        "total": 10
+        "total": 11
       }
     },
     {
@@ -855,7 +882,36 @@
       "gtin": "7798360782171",
       "opiniones": {
         "nota": 5,
-        "total": 1
+        "total": 2
+      }
+    },
+    {
+      "id": "MLA2317363549",
+      "titulo": "Par De Resortes Gatillo Joystick Ps4 Jdm-030 Jdm-040 Jdm-055",
+      "precio": 2999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2317363549-par-de-resortes-gatillo-joystick-ps4-jdm-030-jdm-040-jdm-055-_JM",
+      "foto": "https://http2.mlstatic.com/D_882795-MLA120506969098_112026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_882795-MLA120506969098_112026-O.jpg",
+        "https://http2.mlstatic.com/D_855229-MLA122281234337_112026-O.webp",
+        "https://http2.mlstatic.com/D_746109-MLA122281441025_112026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
+        "https://http2.mlstatic.com/D_779860-MLA121451713563_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS4 JDM-030 / JDM-040 / JDM-055",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.6,
+        "total": 40
       }
     },
     {
@@ -882,7 +938,10 @@
       "color": null,
       "modelo": "Para Joystick PS4 JDM-001 / JDM-011",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.9,
+        "total": 8
+      }
     },
     {
       "id": "MLA2229384041",
@@ -1007,7 +1066,7 @@
     {
       "id": "MLA1785443339",
       "titulo": "Repuesto Joycon Joystick Stick Analog Para Nintendo Switch",
-      "precio": 9569,
+      "precio": 10526,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-1785443339-repuesto-joycon-joystick-stick-analog-para-nintendo-switch-_JM",
       "foto": "https://http2.mlstatic.com/D_790457-MLA110635538202_052026-O.webp",
@@ -1059,6 +1118,36 @@
       "gtin": "7798360782164",
       "opiniones": {
         "nota": 4.5,
+        "total": 8
+      }
+    },
+    {
+      "id": "MLA1758488141",
+      "titulo": "Stick Analógico Magnético Tmr Anti Drift Para Joystick Ps5",
+      "precio": 8999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1758488141-stick-analogico-magnetico-tmr-anti-drift-para-joystick-ps5-_JM",
+      "foto": "https://http2.mlstatic.com/D_644031-MLA110705455229_042026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_644031-MLA110705455229_042026-O.webp",
+        "https://http2.mlstatic.com/D_658868-MLA109811445102_042026-O.webp",
+        "https://http2.mlstatic.com/D_808577-MLA110704621989_042026-O.jpg",
+        "https://http2.mlstatic.com/D_739096-MLA110705485687_042026-O.jpg",
+        "https://http2.mlstatic.com/D_887441-MLA109811417608_042026-O.webp",
+        "https://http2.mlstatic.com/D_747370-MLA110705426189_042026-O.jpg",
+        "https://http2.mlstatic.com/D_909378-MLA109809220912_042026-O.webp",
+        "https://http2.mlstatic.com/D_895193-MLA109809310536_042026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Stick Magnetico TMR PS5",
+      "gtin": "7798360782133",
+      "opiniones": {
+        "nota": 4.8,
         "total": 8
       }
     },
@@ -1278,7 +1367,7 @@
       "gtin": "7798360783338",
       "opiniones": {
         "nota": 4.1,
-        "total": 20
+        "total": 21
       }
     },
     {
@@ -2256,36 +2345,7 @@
       "gtin": "7798360780634",
       "opiniones": {
         "nota": 4.9,
-        "total": 41
-      }
-    },
-    {
-      "id": "MLA2100007615",
-      "titulo": "Flex Power Volumen Para iPhone 14 Pro Max Repuesto",
-      "precio": 14348,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2100007615-flex-power-volumen-para-iphone-14-pro-max-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_782180-MLA118971763429_102026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_782180-MLA118971763429_102026-O.webp",
-        "https://http2.mlstatic.com/D_831275-MLA118971734349_102026-O.webp",
-        "https://http2.mlstatic.com/D_881707-MLA119467156387_102026-O.jpg",
-        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 14 Pro Max",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iphone 14 pro max",
-      "gtin": "7798360780580",
-      "opiniones": {
-        "nota": 5,
-        "total": 1
+        "total": 42
       }
     },
     {
@@ -2754,7 +2814,10 @@
       "color": "Blanco",
       "modelo": "Magnetic",
       "gtin": "7798360781945",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA1998485387",
@@ -2869,7 +2932,7 @@
     {
       "id": "MLA3065915760",
       "titulo": "Modulo Para iPhone 14 Pro Incell Kd Hd Ic Negro",
-      "precio": 66384,
+      "precio": 60349,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3065915760-modulo-para-iphone-14-pro-incell-kd-hd-ic-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_785643-MLA108102609154_032026-O.jpg",
@@ -3168,6 +3231,32 @@
       }
     },
     {
+      "id": "MLA3854678626",
+      "titulo": "Placa De Carga Para iPhone 13 A2482 Repuesto Pin Plaqueta",
+      "precio": 11370,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678626-placa-de-carga-para-iphone-13-a2482-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_633950-MLA118971075687_102026-O.jpg",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_633950-MLA118971075687_102026-O.jpg",
+        "https://http2.mlstatic.com/D_911636-MLA118970871675_102026-O.jpg",
+        "https://http2.mlstatic.com/D_778060-MLA118971217055_102026-O.jpg",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone 13",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para iPhone 13",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA3854595326",
       "titulo": "Placa De Carga Para iPhone 13 Pro Max A2484 Repuesto Pin",
       "precio": 10919,
@@ -3442,7 +3531,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 5,
-        "total": 3
+        "total": 2
       }
     },
     {
@@ -3500,7 +3589,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 5,
-        "total": 3
+        "total": 1
       }
     },
     {
@@ -4107,6 +4196,30 @@
       }
     },
     {
+      "id": "MLA2189787347",
+      "titulo": "Flex Power Volumen E22 Y E22i Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2189787347-flex-power-volumen-e22-y-e22i-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_856443-MLA117716621792_102026-O.jpg",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_856443-MLA117716621792_102026-O.jpg",
+        "https://http2.mlstatic.com/D_947595-MLA119337268865_102026-O.jpg",
+        "https://http2.mlstatic.com/D_790374-MLA119337006879_102026-O.jpg",
+        "https://http2.mlstatic.com/D_841844-MLA118681035548_102026-O.webp",
+        "https://http2.mlstatic.com/D_854686-MLA120355786197_102026-O.jpg"
+      ],
+      "compatibles": "Moto e22i",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para E22 E22i",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA4079029938",
       "titulo": "Flex Power Volumen E6 Play Para Motorola Repuesto",
       "precio": 2699,
@@ -4161,6 +4274,30 @@
       }
     },
     {
+      "id": "MLA2189833807",
+      "titulo": "Flex Power Volumen E6s Para Motorola Repuesto",
+      "precio": 2499,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2189833807-flex-power-volumen-e6s-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_720539-MLA117717379438_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_720539-MLA117717379438_102026-O.webp",
+        "https://http2.mlstatic.com/D_995265-MLA124289924367_122026-O.jpg",
+        "https://http2.mlstatic.com/D_999426-MLA119336596029_102026-O.webp",
+        "https://http2.mlstatic.com/D_908213-MLA118680604456_102026-O.jpg",
+        "https://http2.mlstatic.com/D_912938-MLA122422865532_122026-O.webp"
+      ],
+      "compatibles": "Moto E6s",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para E6s",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA4079407714",
       "titulo": "Flex Power Volumen E7 Plus Para Motorola Repuesto",
       "precio": 2499,
@@ -4187,6 +4324,30 @@
         "nota": 5,
         "total": 1
       }
+    },
+    {
+      "id": "MLA2195097497",
+      "titulo": "Flex Power Volumen Edge 20 Lite Para Motorola Repuesto",
+      "precio": 2699,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2195097497-flex-power-volumen-edge-20-lite-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_755193-MLA119447791553_102026-O.jpg",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_755193-MLA119447791553_102026-O.jpg",
+        "https://http2.mlstatic.com/D_620245-MLA119447643327_102026-O.webp",
+        "https://http2.mlstatic.com/D_782494-MLA119446580497_102026-O.jpg",
+        "https://http2.mlstatic.com/D_629339-MLA120356110669_102026-O.jpg",
+        "https://http2.mlstatic.com/D_954341-MLA118681276542_102026-O.webp"
+      ],
+      "compatibles": "Motorola Edge 20 lite",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Edge 20 Lite",
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA4066483238",
@@ -4240,6 +4401,30 @@
       }
     },
     {
+      "id": "MLA2180173155",
+      "titulo": "Flex Power Volumen G200 Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2180173155-flex-power-volumen-g200-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_829708-MLA119198460305_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_829708-MLA119198460305_102026-O.webp",
+        "https://http2.mlstatic.com/D_801663-MLA119197879899_102026-O.jpg",
+        "https://http2.mlstatic.com/D_837645-MLA119197791223_102026-O.webp",
+        "https://http2.mlstatic.com/D_681811-MLA120355550051_102026-O.jpg",
+        "https://http2.mlstatic.com/D_959623-MLA118680630882_102026-O.jpg"
+      ],
+      "compatibles": "Moto G200",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G200",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA4066443948",
       "titulo": "Flex Power Volumen G22 E32 Para Motorola Repuesto",
       "precio": 3340,
@@ -4260,6 +4445,132 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para G22 E32",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA4079408698",
+      "titulo": "Flex Power Volumen G31 Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4079408698-flex-power-volumen-g31-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_745210-MLA119447141927_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_745210-MLA119447141927_102026-O.webp",
+        "https://http2.mlstatic.com/D_887566-MLA120869217449_112026-O.webp",
+        "https://http2.mlstatic.com/D_901322-MLA120868394351_112026-O.jpg",
+        "https://http2.mlstatic.com/D_650979-MLA118680494492_102026-O.jpg",
+        "https://http2.mlstatic.com/D_614755-MLA118681069766_102026-O.jpg"
+      ],
+      "compatibles": "Moto g31",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G31",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA4066444056",
+      "titulo": "Flex Power Volumen G32 Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4066444056-flex-power-volumen-g32-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_828870-MLA119262868043_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_828870-MLA119262868043_102026-O.webp",
+        "https://http2.mlstatic.com/D_689190-MLA117646136400_102026-O.webp",
+        "https://http2.mlstatic.com/D_932723-MLA117645730844_102026-O.webp",
+        "https://http2.mlstatic.com/D_703380-MLA120355283989_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958897-MLA120355283995_102026-O.jpg"
+      ],
+      "compatibles": "Moto g32",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G32",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA4079408852",
+      "titulo": "Flex Power Volumen G42 Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4079408852-flex-power-volumen-g42-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_662159-MLA119447937415_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_662159-MLA119447937415_102026-O.webp",
+        "https://http2.mlstatic.com/D_678772-MLA119448085273_102026-O.jpg",
+        "https://http2.mlstatic.com/D_601618-MLA119446728803_102026-O.webp",
+        "https://http2.mlstatic.com/D_828789-MLA118681246094_102026-O.jpg",
+        "https://http2.mlstatic.com/D_623106-MLA120868980977_112026-O.jpg"
+      ],
+      "compatibles": "Moto g42",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G42",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.9,
+        "total": 13
+      }
+    },
+    {
+      "id": "MLA4066444254",
+      "titulo": "Flex Power Volumen G52 Para Motorola Repuesto",
+      "precio": 2599,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4066444254-flex-power-volumen-g52-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_623461-MLA119262722411_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_623461-MLA119262722411_102026-O.webp",
+        "https://http2.mlstatic.com/D_952312-MLA119262516979_102026-O.jpg",
+        "https://http2.mlstatic.com/D_864280-MLA119262780069_102026-O.jpg",
+        "https://http2.mlstatic.com/D_616742-MLA118680402326_102026-O.webp",
+        "https://http2.mlstatic.com/D_756110-MLA120355755575_102026-O.jpg"
+      ],
+      "compatibles": "Moto G52",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G52",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4,
+        "total": 1
+      }
+    },
+    {
+      "id": "MLA4079408958",
+      "titulo": "Flex Power Volumen G72 Para Motorola Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4079408958-flex-power-volumen-g72-para-motorola-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_882121-MLA119447201443_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_882121-MLA119447201443_102026-O.webp",
+        "https://http2.mlstatic.com/D_601311-MLA117823734000_102026-O.webp",
+        "https://http2.mlstatic.com/D_968677-MLA119446580299_102026-O.jpg",
+        "https://http2.mlstatic.com/D_846814-MLA118680724684_102026-O.jpg",
+        "https://http2.mlstatic.com/D_860461-MLA118680609482_102026-O.jpg"
+      ],
+      "compatibles": "Moto G72",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G72",
       "gtin": null,
       "opiniones": null
     },
@@ -4677,7 +4988,7 @@
         "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
         "https://http2.mlstatic.com/D_809156-MLA116138529889_082026-O.jpg"
       ],
-      "compatibles": "Xt2227",
+      "compatibles": "Moto e32",
       "pantalla": null,
       "color": null,
       "modelo": "Para E32",
@@ -4805,6 +5116,32 @@
       }
     },
     {
+      "id": "MLA3786532826",
+      "titulo": "Placa De Carga G60s Para Motorola Xt2133-2 Repuesto Pin",
+      "precio": 4490,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532826-placa-de-carga-g60s-para-motorola-xt2133-2-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_851612-MLA118971209315_102026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_851612-MLA118971209315_102026-O.webp",
+        "https://http2.mlstatic.com/D_813665-MLA118970544499_102026-O.jpg",
+        "https://http2.mlstatic.com/D_819343-MLA117373990018_102026-O.webp",
+        "https://http2.mlstatic.com/D_609855-MLA114775285270_082026-O.jpg",
+        "https://http2.mlstatic.com/D_700987-MLA116144417013_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_954106-MLA116144417027_082026-O.webp"
+      ],
+      "compatibles": "Moto g60s",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G60s",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA3786570902",
       "titulo": "Placa De Carga G73 Para Motorola Xt2237-2 Repuesto Pin",
       "precio": 4518,
@@ -4855,6 +5192,60 @@
       "modelo": "Para G9 Plus",
       "gtin": null,
       "opiniones": null
+    },
+    {
+      "id": "MLA3786073020",
+      "titulo": "Placa De Carga G9 Power Para Motorola Xt2091 Repuesto Pin",
+      "precio": 4453,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786073020-placa-de-carga-g9-power-para-motorola-xt2091-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_798920-MLA116138855467_082026-O.jpg",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_798920-MLA116138855467_082026-O.jpg",
+        "https://http2.mlstatic.com/D_705061-MLA116139177783_082026-O.jpg",
+        "https://http2.mlstatic.com/D_801575-MLA116139356405_082026-O.webp",
+        "https://http2.mlstatic.com/D_680828-MLA114769261660_082026-O.jpg",
+        "https://http2.mlstatic.com/D_656422-MLA116138471441_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_780154-MLA116139356435_082026-O.webp"
+      ],
+      "compatibles": "XT2091",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para G9 Power",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.5,
+        "total": 226
+      }
+    },
+    {
+      "id": "MLA1832655223",
+      "titulo": "Placa De Carga Moto E13 Xt2345 Para Motorola Repuesto Pin",
+      "precio": 4899,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1832655223-placa-de-carga-moto-e13-xt2345-para-motorola-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_790291-MLA113087552919_062026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_790291-MLA113087552919_062026-O.webp",
+        "https://http2.mlstatic.com/D_626832-MLA113087169627_062026-O.webp",
+        "https://http2.mlstatic.com/D_748546-MLA113086223239_062026-O.webp"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "E13",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.8,
+        "total": 29
+      }
     },
     {
       "id": "MLA1832616839",
@@ -4909,8 +5300,8 @@
       "modelo": "para Starlink",
       "gtin": "7798360781785",
       "opiniones": {
-        "nota": 4.2,
-        "total": 19
+        "nota": 4.3,
+        "total": 20
       }
     },
     {
@@ -5042,6 +5433,31 @@
         "nota": 4,
         "total": 4
       }
+    },
+    {
+      "id": "MLA3367475388",
+      "titulo": "Modulo Para Nubia Neo 2 5g Z2352n Pantalla Calidad Original Negro",
+      "precio": 39999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3367475388-modulo-para-nubia-neo-2-5g-z2352n-pantalla-calidad-original-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_735929-MLA111184615976_052026-O.jpg",
+      "grupo": "Otros",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_735929-MLA111184615976_052026-O.jpg",
+        "https://http2.mlstatic.com/D_925942-MLA112195185035_052026-O.webp",
+        "https://http2.mlstatic.com/D_664379-MLA112194890191_052026-O.jpg",
+        "https://http2.mlstatic.com/D_880764-MLA120356339307_102026-O.webp",
+        "https://http2.mlstatic.com/D_853937-MLA120356046741_102026-O.webp",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "Nubia Neo 2",
+      "pantalla": "Calidad de fábrica",
+      "color": "Negro",
+      "modelo": "Neo 2",
+      "gtin": "7798360781983",
+      "opiniones": null
     },
     {
       "id": "MLA4113346012",
@@ -5404,6 +5820,30 @@
       "opiniones": null
     },
     {
+      "id": "MLA2225363245",
+      "titulo": "Conector Fpc Display A30 Para Samsung Repuesto",
+      "precio": 2670,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2225363245-conector-fpc-display-a30-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_854578-MLA119996423417_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_854578-MLA119996423417_102026-O.webp",
+        "https://http2.mlstatic.com/D_897937-MLA118348101708_102026-O.webp",
+        "https://http2.mlstatic.com/D_673462-MLA119996482819_102026-O.webp",
+        "https://http2.mlstatic.com/D_639457-MLA120356077707_102026-O.webp",
+        "https://http2.mlstatic.com/D_896218-MLA118681185134_102026-O.webp"
+      ],
+      "compatibles": "Galaxy a30",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A30",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA4107614646",
       "titulo": "Conector Fpc Display A30s Para Samsung Repuesto",
       "precio": 3180,
@@ -5752,7 +6192,7 @@
     {
       "id": "MLA3854319294",
       "titulo": "Flex Main A20 Para Samsung Repuesto",
-      "precio": 3549,
+      "precio": 3678,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854319294-flex-main-a20-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_651971-MLA117374841464_102026-O.jpg",
@@ -5830,6 +6270,32 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A32 4g",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA2032608231",
+      "titulo": "Flex Main A51 Para Samsung Repuesto",
+      "precio": 4999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2032608231-flex-main-a51-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_848588-MLA115259341372_082026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_848588-MLA115259341372_082026-O.jpg",
+        "https://http2.mlstatic.com/D_719343-MLA115259253248_082026-O.webp",
+        "https://http2.mlstatic.com/D_618470-MLA115259519204_082026-O.webp",
+        "https://http2.mlstatic.com/D_835939-MLA116412645842_092026-O.webp",
+        "https://http2.mlstatic.com/D_807622-MLA117912141505_092026-O.webp",
+        "https://http2.mlstatic.com/D_790038-MLA117912843063_092026-O.jpg",
+        "https://http2.mlstatic.com/D_818528-MLA117912200687_092026-O.jpg"
+      ],
+      "compatibles": "Galaxy a51",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A51",
       "gtin": null,
       "opiniones": null
     },
@@ -5912,6 +6378,32 @@
       "color": null,
       "modelo": "Para S22 Ultra",
       "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA4013399048",
+      "titulo": "Flex Power Volumen A02 Para Samsung Repuesto",
+      "precio": 3073,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4013399048-flex-power-volumen-a02-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_765335-MLA117374619406_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_765335-MLA117374619406_102026-O.webp",
+        "https://http2.mlstatic.com/D_749311-MLA118505015109_092026-O.webp",
+        "https://http2.mlstatic.com/D_724710-MLA117375171168_102026-O.jpg",
+        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "Galaxy A02",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A02",
+      "gtin": "7798360781129",
       "opiniones": null
     },
     {
@@ -6049,6 +6541,35 @@
       "opiniones": {
         "nota": 5,
         "total": 2
+      }
+    },
+    {
+      "id": "MLA3986810062",
+      "titulo": "Flex Power Volumen A04s Para Samsung Repuesto",
+      "precio": 3073,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3986810062-flex-power-volumen-a04s-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_857448-MLA117375026978_102026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_857448-MLA117375026978_102026-O.jpg",
+        "https://http2.mlstatic.com/D_900915-MLA117374793822_102026-O.webp",
+        "https://http2.mlstatic.com/D_781149-MLA118971839279_102026-O.jpg",
+        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
+        "https://http2.mlstatic.com/D_726183-MLA117825644810_102026-O.webp",
+        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "Galaxy A04s",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A04s",
+      "gtin": "7798360781075",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
       }
     },
     {
@@ -6330,6 +6851,32 @@
       }
     },
     {
+      "id": "MLA2123252563",
+      "titulo": "Flex Power Volumen A30s Para Samsung Repuesto",
+      "precio": 3340,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2123252563-flex-power-volumen-a30s-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_966300-MLA118971762745_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_966300-MLA118971762745_102026-O.webp",
+        "https://http2.mlstatic.com/D_847436-MLA117375183272_102026-O.jpg",
+        "https://http2.mlstatic.com/D_612417-MLA119466473017_102026-O.webp",
+        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "Galaxy a30s",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A30s",
+      "gtin": "7798360780894",
+      "opiniones": null
+    },
+    {
       "id": "MLA2153908535",
       "titulo": "Flex Power Volumen A32 4g Para Samsung Repuesto",
       "precio": 3340,
@@ -6461,6 +7008,32 @@
       "color": null,
       "modelo": "Para A52s",
       "gtin": "7798360780887",
+      "opiniones": null
+    },
+    {
+      "id": "MLA4017150314",
+      "titulo": "Flex Power Volumen A54 Para Samsung Repuesto",
+      "precio": 2499,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4017150314-flex-power-volumen-a54-para-samsung-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_941582-MLA118971462907_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_941582-MLA118971462907_102026-O.webp",
+        "https://http2.mlstatic.com/D_604536-MLA117374647370_102026-O.jpg",
+        "https://http2.mlstatic.com/D_753970-MLA118971722243_102026-O.webp",
+        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "Galaxy A54",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A54",
+      "gtin": "7798360780993",
       "opiniones": null
     },
     {
@@ -6870,6 +7443,32 @@
       }
     },
     {
+      "id": "MLA3786532584",
+      "titulo": "Placa De Carga A02s Para Samsung A025 Repuesto Pin Plaqueta",
+      "precio": 6091,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532584-placa-de-carga-a02s-para-samsung-a025-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_888756-MLA114774733446_082026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_888756-MLA114774733446_082026-O.webp",
+        "https://http2.mlstatic.com/D_672096-MLA114774673872_082026-O.jpg",
+        "https://http2.mlstatic.com/D_766155-MLA114774761800_082026-O.webp",
+        "https://http2.mlstatic.com/D_813761-MLA114774733476_082026-O.jpg",
+        "https://http2.mlstatic.com/D_764123-MLA116144414491_082026-O.jpg",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_766045-MLA116144821099_082026-O.jpg"
+      ],
+      "compatibles": "A02s",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A02s",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA3786570716",
       "titulo": "Placa De Carga A03 Core Para Samsung A032 Repuesto Pin",
       "precio": 6009,
@@ -6894,9 +7493,35 @@
       "modelo": "Para Samsung A03 Core SM-A032",
       "gtin": null,
       "opiniones": {
-        "nota": 4.8,
-        "total": 37
+        "nota": 5,
+        "total": 1
       }
+    },
+    {
+      "id": "MLA1831573179",
+      "titulo": "Placa De Carga A04e Para Samsung A042 Repuesto Pin Plaqueta",
+      "precio": 6304,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1831573179-placa-de-carga-a04e-para-samsung-a042-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_774375-MLA113050765797_062026-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_774375-MLA113050765797_062026-O.jpg",
+        "https://http2.mlstatic.com/D_991419-MLA111925241342_062026-O.webp",
+        "https://http2.mlstatic.com/D_764099-MLA113049253433_062026-O.webp",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_759891-MLA117819762354_102026-O.jpg"
+      ],
+      "compatibles": "A04e",
+      "pantalla": null,
+      "color": null,
+      "modelo": "A04E A042",
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA1831585361",
@@ -6931,7 +7556,7 @@
     {
       "id": "MLA3786545390",
       "titulo": "Placa De Carga A10s Para Samsung A107 Repuesto Pin Plaqueta",
-      "precio": 4819,
+      "precio": 4824,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786545390-placa-de-carga-a10s-para-samsung-a107-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_990717-MLA116144851083_082026-O.jpg",
@@ -6947,10 +7572,36 @@
         "https://http2.mlstatic.com/D_920982-MLA120613429468_112026-O.jpg",
         "https://http2.mlstatic.com/D_617019-MLA114774880428_082026-O.webp"
       ],
-      "compatibles": "SM-A107",
+      "compatibles": "A10s",
       "pantalla": null,
       "color": null,
       "modelo": "Para A10s",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA1831574523",
+      "titulo": "Placa De Carga A14 Para Samsung A146 Repuesto Pin Plaqueta",
+      "precio": 8639,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1831574523-placa-de-carga-a14-para-samsung-a146-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_641036-MLA113051066649_062026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_641036-MLA113051066649_062026-O.webp",
+        "https://http2.mlstatic.com/D_756467-MLA111925542974_062026-O.jpg",
+        "https://http2.mlstatic.com/D_644536-MLA111925954230_062026-O.webp",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_864281-MLA119443839465_102026-O.jpg"
+      ],
+      "compatibles": "A14",
+      "pantalla": null,
+      "color": null,
+      "modelo": "A14 5g (a146)",
       "gtin": null,
       "opiniones": null
     },
@@ -7092,6 +7743,35 @@
       }
     },
     {
+      "id": "MLA3786532636",
+      "titulo": "Placa De Carga A54 Para Samsung A546 Repuesto Pin Plaqueta",
+      "precio": 8869.12,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532636-placa-de-carga-a54-para-samsung-a546-repuesto-pin-plaqueta-_JM",
+      "foto": "https://http2.mlstatic.com/D_751754-MLA114775283638_082026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_751754-MLA114775283638_082026-O.webp",
+        "https://http2.mlstatic.com/D_853841-MLA116144706789_082026-O.jpg",
+        "https://http2.mlstatic.com/D_742688-MLA116144415285_082026-O.jpg",
+        "https://http2.mlstatic.com/D_717937-MLA114774879574_082026-O.jpg",
+        "https://http2.mlstatic.com/D_613628-MLA116144706813_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_875753-MLA114775283660_082026-O.jpg"
+      ],
+      "compatibles": "A546",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para A54",
+      "gtin": null,
+      "opiniones": {
+        "nota": 4.5,
+        "total": 91
+      }
+    },
+    {
       "id": "MLA3786532656",
       "titulo": "Placa De Carga A71 Para Samsung A715 Repuesto Pin Plaqueta",
       "precio": 11283,
@@ -7116,6 +7796,30 @@
       "modelo": "Para A71",
       "gtin": null,
       "opiniones": null
+    },
+    {
+      "id": "MLA3786545266",
+      "titulo": "Placa De Carga Para Samsung A23 4g A235 Calidad",
+      "precio": 9623,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786545266-placa-de-carga-para-samsung-a23-4g-a235-calidad-_JM",
+      "foto": "https://http2.mlstatic.com/D_969195-MLA87792196568_072025-O.jpg",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_969195-MLA87792196568_072025-O.jpg",
+        "https://http2.mlstatic.com/D_625796-MLA88127585821_072025-O.webp"
+      ],
+      "compatibles": "SM-A235",
+      "pantalla": null,
+      "color": null,
+      "modelo": "A23 4g (a235)",
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
+      }
     },
     {
       "id": "MLA3786532536",
@@ -7144,6 +7848,35 @@
       "opiniones": {
         "nota": 4.5,
         "total": 21
+      }
+    },
+    {
+      "id": "MLA3786532546",
+      "titulo": "Placa De Carga S21 Ultra Para Samsung G998 Repuesto Pin",
+      "precio": 14999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532546-placa-de-carga-s21-ultra-para-samsung-g998-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_997185-MLA118971007537_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_997185-MLA118971007537_102026-O.webp",
+        "https://http2.mlstatic.com/D_809555-MLA118970804271_102026-O.jpg",
+        "https://http2.mlstatic.com/D_706822-MLA117374334366_102026-O.jpg",
+        "https://http2.mlstatic.com/D_817660-MLA116144413463_082026-O.jpg",
+        "https://http2.mlstatic.com/D_743546-MLA114774877792_082026-O.jpg",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_820693-MLA114775369558_082026-O.jpg"
+      ],
+      "compatibles": "Galaxy s21 ultra",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para S21 Ultra",
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 1
       }
     },
     {
@@ -7201,6 +7934,27 @@
       "opiniones": null
     },
     {
+      "id": "MLA1831548485",
+      "titulo": "Placa Pin De Carga Para Samsung A13 4g A135f Repuesto",
+      "precio": 6930,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1831548485-placa-pin-de-carga-para-samsung-a13-4g-a135f-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_874448-MLU76154751846_052024-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_874448-MLU76154751846_052024-O.webp",
+        "https://http2.mlstatic.com/D_694543-MLU76341147993_052024-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Samsung a13 4g a135f",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA2195096623",
       "titulo": "Flex Power Volumen Mi A1 Para Xiaomi Repuesto",
       "precio": 2499,
@@ -7225,5 +7979,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 96
+  "opiniones_leidas": 103
 }

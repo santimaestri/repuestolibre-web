@@ -294,6 +294,14 @@
   ],
   "tipo": "placas-de-carga"
  },
+ "p/MLA1832655223.html": {
+  "titulo": "Placa De Carga Moto E13 Xt2345 Para Motorola Repuesto Pin",
+  "grupo": "Motorola",
+  "modelos": [
+   "moto-e13"
+  ],
+  "tipo": "placas-de-carga"
+ },
  "p/MLA1981981105.html": {
   "titulo": "Modulo Edge 60 60s 60 Fusion Xt2503-4 Incell Para Motorola",
   "grupo": "Motorola",
@@ -340,6 +348,14 @@
   "grupo": "Samsung",
   "modelos": [
    "samsung-a31"
+  ],
+  "tipo": "flex-main"
+ },
+ "p/MLA2032608231.html": {
+  "titulo": "Flex Main A51 Para Samsung Repuesto",
+  "grupo": "Samsung",
+  "modelos": [
+   "samsung-a51"
   ],
   "tipo": "flex-main"
  },
@@ -465,6 +481,14 @@
   "grupo": "Samsung",
   "modelos": [
    "samsung-a10"
+  ],
+  "tipo": "flex-de-encendido-y-volumen"
+ },
+ "p/MLA2123252563.html": {
+  "titulo": "Flex Power Volumen A30s Para Samsung Repuesto",
+  "grupo": "Samsung",
+  "modelos": [
+   "samsung-a30s"
   ],
   "tipo": "flex-de-encendido-y-volumen"
  },
@@ -1475,6 +1499,14 @@
   ],
   "tipo": "placas-de-carga"
  },
+ "p/MLA3786073020.html": {
+  "titulo": "Placa De Carga G9 Power Para Motorola Xt2091 Repuesto Pin",
+  "grupo": "Motorola",
+  "modelos": [
+   "moto-g9-power"
+  ],
+  "tipo": "placas-de-carga"
+ },
  "p/MLA3786098444.html": {
   "titulo": "Placa De Carga E32 Para Motorola Xt2227 Repuesto Pin",
   "grupo": "Motorola",
@@ -1531,6 +1563,14 @@
   ],
   "tipo": "placas-de-carga"
  },
+ "p/MLA3786532636.html": {
+  "titulo": "Placa De Carga A54 Para Samsung A546 Repuesto Pin Plaqueta",
+  "grupo": "Samsung",
+  "modelos": [
+   "samsung-a54"
+  ],
+  "tipo": "placas-de-carga"
+ },
  "p/MLA3786532656.html": {
   "titulo": "Placa De Carga A71 Para Samsung A715 Repuesto Pin Plaqueta",
   "grupo": "Samsung",
@@ -1563,6 +1603,14 @@
   ],
   "tipo": "placas-de-carga"
  },
+ "p/MLA3786532826.html": {
+  "titulo": "Placa De Carga G60s Para Motorola Xt2133-2 Repuesto Pin",
+  "grupo": "Motorola",
+  "modelos": [
+   "moto-g60s"
+  ],
+  "tipo": "placas-de-carga"
+ },
  "p/MLA3786532832.html": {
   "titulo": "Placa De Carga G9 Plus Para Motorola Xt2087-2 Repuesto Pin",
   "grupo": "Motorola",
@@ -1584,6 +1632,14 @@
   "grupo": "Samsung",
   "modelos": [
    "samsung-a12"
+  ],
+  "tipo": "placas-de-carga"
+ },
+ "p/MLA3786545266.html": {
+  "titulo": "Placa De Carga Para Samsung A23 4g A235 Calidad",
+  "grupo": "Samsung",
+  "modelos": [
+   "samsung-a23-4g"
   ],
   "tipo": "placas-de-carga"
  },
@@ -3572,6 +3628,10 @@
  },
  "repuestos/samsung-a22-4g/": {
   "titulo": "Repuestos para Samsung A22 4G",
+  "grupo": "Samsung"
+ },
+ "repuestos/samsung-a23-4g/": {
+  "titulo": "Repuestos para Samsung A23 4G",
   "grupo": "Samsung"
  },
  "repuestos/samsung-a23/": {
