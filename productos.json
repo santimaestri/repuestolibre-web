@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -203,7 +203,7 @@
     {
       "id": "MLA2229370921",
       "titulo": "Juego De Hongos Palanca Para Joystick Xbox One Negro",
-      "precio": 3919,
+      "precio": 4311,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2229370921-juego-de-hongos-palanca-para-joystick-xbox-one-negro-_JM",
       "foto": "https://http2.mlstatic.com/D_713316-MLA120067221695_102026-O.jpg",
@@ -401,32 +401,6 @@
         "nota": 5,
         "total": 1
       }
-    },
-    {
-      "id": "MLA4234857348",
-      "titulo": "Kit Gatillos Repuesto Para Joystick Ps4 Jdm-030 Jdm-040",
-      "precio": 4499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4234857348-kit-gatillos-repuesto-para-joystick-ps4-jdm-030-jdm-040-_JM",
-      "foto": "https://http2.mlstatic.com/D_936736-MLA120506909876_112026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_936736-MLA120506909876_112026-O.jpg",
-        "https://http2.mlstatic.com/D_995424-MLA122281234355_112026-O.jpg",
-        "https://http2.mlstatic.com/D_750177-MLA122280889199_112026-O.jpg",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
-        "https://http2.mlstatic.com/D_779860-MLA121451713563_112026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS4 JDM-030 / JDM-040",
-      "gtin": null,
-      "opiniones": null
     },
     {
       "id": "MLA4183322828",
@@ -1504,7 +1478,7 @@
       "gtin": "7798360782515",
       "opiniones": {
         "nota": 4.8,
-        "total": 130
+        "total": 131
       }
     },
     {
@@ -2320,35 +2294,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA3923747064",
-      "titulo": "Flex Power Volumen Para iPhone 13 Repuesto",
-      "precio": 7344,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3923747064-flex-power-volumen-para-iphone-13-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_640687-MLA117802184897_092026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_640687-MLA117802184897_092026-O.jpg",
-        "https://http2.mlstatic.com/D_885724-MLA115863761212_092026-O.webp",
-        "https://http2.mlstatic.com/D_720679-MLA115863731436_092026-O.webp",
-        "https://http2.mlstatic.com/D_806784-MLA117912560509_092026-O.webp",
-        "https://http2.mlstatic.com/D_807622-MLA117912141505_092026-O.webp",
-        "https://http2.mlstatic.com/D_790038-MLA117912843063_092026-O.jpg",
-        "https://http2.mlstatic.com/D_818528-MLA117912200687_092026-O.jpg"
-      ],
-      "compatibles": "A2482",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone 13",
-      "gtin": "7798360780634",
-      "opiniones": {
-        "nota": 4.9,
-        "total": 42
-      }
-    },
-    {
       "id": "MLA3923747170",
       "titulo": "Flex Power Volumen Para iPhone 14 Pro Repuesto",
       "precio": 12949,
@@ -3041,6 +2986,62 @@
       }
     },
     {
+      "id": "MLA3564260736",
+      "titulo": "Modulo Para iPhone 15 Pro Incell Kd Hd Ic Gs Negro",
+      "precio": 87139.6,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3564260736-modulo-para-iphone-15-pro-incell-kd-hd-ic-gs-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_760652-MLA114179178147_072026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_760652-MLA114179178147_072026-O.webp",
+        "https://http2.mlstatic.com/D_610884-MLA114179089525_072026-O.webp",
+        "https://http2.mlstatic.com/D_719518-MLA114179984635_072026-O.webp",
+        "https://http2.mlstatic.com/D_783884-MLA114179983003_072026-O.webp",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "15 Pro",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "iPhone 15 Pro",
+      "gtin": "7798360781860",
+      "opiniones": {
+        "nota": 4,
+        "total": 2
+      }
+    },
+    {
+      "id": "MLA3576624746",
+      "titulo": "Modulo Para iPhone 15 Pro Max Incell Con Ic Negro",
+      "precio": 114563,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3576624746-modulo-para-iphone-15-pro-max-incell-con-ic-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_714322-MLA114285924133_072026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_714322-MLA114285924133_072026-O.webp",
+        "https://http2.mlstatic.com/D_799690-MLA114287137553_072026-O.jpg",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp",
+        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
+        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
+        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
+        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp"
+      ],
+      "compatibles": "iPhone 15 Pro Max",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "15 Pro Max",
+      "gtin": "7798360781853",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
+    },
+    {
       "id": "MLA3854595178",
       "titulo": "Placa De Carga Para iPhone 11 A2111 Repuesto Pin Plaqueta",
       "precio": 9126,
@@ -3395,6 +3396,35 @@
       "opiniones": {
         "nota": 5,
         "total": 1
+      }
+    },
+    {
+      "id": "MLA3854678346",
+      "titulo": "Placa De Carga Para iPhone 6s Plus A1634 Repuesto Pin",
+      "precio": 5499,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678346-placa-de-carga-para-iphone-6s-plus-a1634-repuesto-pin-_JM",
+      "foto": "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
+        "https://http2.mlstatic.com/D_994400-MLA116670213141_082026-O.webp",
+        "https://http2.mlstatic.com/D_793384-MLA116670213151_082026-O.jpg",
+        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone 6s Plus",
+      "pantalla": null,
+      "color": null,
+      "modelo": "iPhone 6s Plus",
+      "gtin": null,
+      "opiniones": {
+        "nota": 5,
+        "total": 2
       }
     },
     {
@@ -4192,7 +4222,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 4.8,
-        "total": 116
+        "total": 117
       }
     },
     {
@@ -4451,7 +4481,7 @@
     {
       "id": "MLA4079408698",
       "titulo": "Flex Power Volumen G31 Para Motorola Repuesto",
-      "precio": 3340,
+      "precio": 2925,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4079408698-flex-power-volumen-g31-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_745210-MLA119447141927_102026-O.webp",
@@ -4470,7 +4500,10 @@
       "color": null,
       "modelo": "Para G31",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.8,
+        "total": 21
+      }
     },
     {
       "id": "MLA4066444056",
@@ -4747,6 +4780,31 @@
       "opiniones": null
     },
     {
+      "id": "MLA1802276015",
+      "titulo": "Modulo Edge 50 Pro Incell Xt2403 Edge 50 Pantalla Para Moto Negro",
+      "precio": 55999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1802276015-modulo-edge-50-pro-incell-xt2403-edge-50-pantalla-para-moto-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_922505-MLA116255127894_092026-O.jpg",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_922505-MLA116255127894_092026-O.jpg",
+        "https://http2.mlstatic.com/D_772954-MLA112195144733_052026-O.webp",
+        "https://http2.mlstatic.com/D_788391-MLA118680712052_102026-O.jpg",
+        "https://http2.mlstatic.com/D_791300-MLA120355924603_102026-O.webp",
+        "https://http2.mlstatic.com/D_934687-MLA118680712076_102026-O.jpg",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "Edge 50,Edge 50 Pro",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "Moto Edge 50 Pro / Edge 50 / XT2403",
+      "gtin": "7798360782010",
+      "opiniones": null
+    },
+    {
       "id": "MLA1981981105",
       "titulo": "Modulo Edge 60 60s 60 Fusion Xt2503-4 Incell Para Motorola",
       "precio": 52559,
@@ -4772,6 +4830,34 @@
       "modelo": "Para Edge 60, 60S y 60 Fusion",
       "gtin": "7798360781693",
       "opiniones": null
+    },
+    {
+      "id": "MLA1882518091",
+      "titulo": "Modulo G14 G54 G64 G55 G32 G73 G54 Power Calidad Incell Negro",
+      "precio": 24749,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-1882518091-modulo-g14-g54-g64-g55-g32-g73-g54-power-calidad-incell-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_999767-MLA114287140639_072026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_999767-MLA114287140639_072026-O.webp",
+        "https://http2.mlstatic.com/D_790324-MLA114287052089_072026-O.jpg",
+        "https://http2.mlstatic.com/D_926180-MLA114310222306_082026-O.webp",
+        "https://http2.mlstatic.com/D_712221-MLA115650306705_082026-O.webp",
+        "https://http2.mlstatic.com/D_915049-MLA115649062489_082026-O.jpg",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "G14,G32,G54,G54 power,G55,G64,G73",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "G14 G54 G64 G55 G32 G73 G54 POWER",
+      "gtin": "7798360781846",
+      "opiniones": {
+        "nota": 5,
+        "total": 3
+      }
     },
     {
       "id": "MLA3576666330",
@@ -4853,6 +4939,32 @@
       "color": "Negro",
       "modelo": "Para Moto G67 y G77",
       "gtin": "7798360781723",
+      "opiniones": null
+    },
+    {
+      "id": "MLA3577725958",
+      "titulo": "Modulo G86 Y G86 Power Pantalla Incell Para Moto Motorola Negro",
+      "precio": 48019,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3577725958-modulo-g86-y-g86-power-pantalla-incell-para-moto-motorola-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_805869-MLA113065562818_072026-O.webp",
+      "grupo": "Motorola",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_805869-MLA113065562818_072026-O.webp",
+        "https://http2.mlstatic.com/D_820409-MLA114287742817_072026-O.webp",
+        "https://http2.mlstatic.com/D_997110-MLA114308710418_082026-O.webp",
+        "https://http2.mlstatic.com/D_835094-MLA115649064291_082026-O.jpg",
+        "https://http2.mlstatic.com/D_686971-MLA114308681936_082026-O.webp",
+        "https://http2.mlstatic.com/D_936245-MLA115650666927_082026-O.webp",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "G86,G86 Power",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "Para Moto G86 y G86 Power",
+      "gtin": "7798360781815",
       "opiniones": null
     },
     {
@@ -5111,8 +5223,8 @@
       "modelo": "Para Moto G52 XT2221-1",
       "gtin": null,
       "opiniones": {
-        "nota": 4.7,
-        "total": 20
+        "nota": 5,
+        "total": 1
       }
     },
     {
@@ -5433,31 +5545,6 @@
         "nota": 4,
         "total": 4
       }
-    },
-    {
-      "id": "MLA3367475388",
-      "titulo": "Modulo Para Nubia Neo 2 5g Z2352n Pantalla Calidad Original Negro",
-      "precio": 39999,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3367475388-modulo-para-nubia-neo-2-5g-z2352n-pantalla-calidad-original-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_735929-MLA111184615976_052026-O.jpg",
-      "grupo": "Otros",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_735929-MLA111184615976_052026-O.jpg",
-        "https://http2.mlstatic.com/D_925942-MLA112195185035_052026-O.webp",
-        "https://http2.mlstatic.com/D_664379-MLA112194890191_052026-O.jpg",
-        "https://http2.mlstatic.com/D_880764-MLA120356339307_102026-O.webp",
-        "https://http2.mlstatic.com/D_853937-MLA120356046741_102026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "Nubia Neo 2",
-      "pantalla": "Calidad de fábrica",
-      "color": "Negro",
-      "modelo": "Neo 2",
-      "gtin": "7798360781983",
-      "opiniones": null
     },
     {
       "id": "MLA4113346012",
@@ -6297,7 +6384,10 @@
       "color": null,
       "modelo": "Para A51",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 4.6,
+        "total": 36
+      }
     },
     {
       "id": "MLA2032608015",
@@ -6325,7 +6415,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 5,
-        "total": 1
+        "total": 2
       }
     },
     {
@@ -7415,6 +7505,33 @@
       "opiniones": null
     },
     {
+      "id": "MLA3194542274",
+      "titulo": "Modulo A70 A705 Incell Con Marco Pantalla Para Samsung Negro",
+      "precio": 32999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3194542274-modulo-a70-a705-incell-con-marco-pantalla-para-samsung-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_927881-MLA99160525402_112025-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_927881-MLA99160525402_112025-O.webp",
+        "https://http2.mlstatic.com/D_643272-MLA99160320168_112025-O.jpg",
+        "https://http2.mlstatic.com/D_759844-MLA107576974700_032026-O.webp",
+        "https://http2.mlstatic.com/D_632989-MLA109589391140_042026-O.webp",
+        "https://http2.mlstatic.com/D_670582-MLA109589451042_042026-O.webp",
+        "https://http2.mlstatic.com/D_616026-MLA110467233091_042026-O.jpg",
+        "https://http2.mlstatic.com/D_769766-MLA109589391544_042026-O.webp",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "A70,A705",
+      "pantalla": "Incell CON MARCO",
+      "color": "Negro",
+      "modelo": "A70 A705",
+      "gtin": "7798360782591",
+      "opiniones": null
+    },
+    {
       "id": "MLA2189780083",
       "titulo": "Modulo S21 Ultra G998 Pantalla Incell Para Samsung Con Marco Negro",
       "precio": 78881,
@@ -7441,6 +7558,59 @@
         "nota": 5,
         "total": 1
       }
+    },
+    {
+      "id": "MLA4073236430",
+      "titulo": "Modulo S22 Ultra S908 Pantalla Incell Para Samsung Con Marco Negro",
+      "precio": 87310,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4073236430-modulo-s22-ultra-s908-pantalla-incell-para-samsung-con-marco-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_806925-MLA117717379416_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_806925-MLA117717379416_102026-O.webp",
+        "https://http2.mlstatic.com/D_916154-MLA119167881190_112026-O.jpg",
+        "https://http2.mlstatic.com/D_859470-MLA119336356759_102026-O.jpg",
+        "https://http2.mlstatic.com/D_691066-MLA120355672613_102026-O.webp",
+        "https://http2.mlstatic.com/D_890826-MLA120356345355_102026-O.jpg",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "S22 Ultra",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "Para S22 Ultra",
+      "gtin": "7798360780573",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
+    },
+    {
+      "id": "MLA4073085806",
+      "titulo": "Modulo S23 Ultra S918 Pantalla Incell Para Samsung Con Marco Negro",
+      "precio": 76199,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-4073085806-modulo-s23-ultra-s918-pantalla-incell-para-samsung-con-marco-negro-_JM",
+      "foto": "https://http2.mlstatic.com/D_941180-MLA119336386841_102026-O.webp",
+      "grupo": "Samsung",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_941180-MLA119336386841_102026-O.webp",
+        "https://http2.mlstatic.com/D_745512-MLA119337387567_102026-O.jpg",
+        "https://http2.mlstatic.com/D_997072-MLA119337239201_102026-O.webp",
+        "https://http2.mlstatic.com/D_695187-MLA117717409028_102026-O.webp",
+        "https://http2.mlstatic.com/D_715736-MLA118680894640_102026-O.webp",
+        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
+      ],
+      "compatibles": "S23 Ultra",
+      "pantalla": "Incell",
+      "color": "Negro",
+      "modelo": "Para S23 Ultra",
+      "gtin": "7798360780566",
+      "opiniones": null
     },
     {
       "id": "MLA3786532584",
@@ -7521,36 +7691,9 @@
       "color": null,
       "modelo": "A04E A042",
       "gtin": null,
-      "opiniones": null
-    },
-    {
-      "id": "MLA1831585361",
-      "titulo": "Placa De Carga A05 Para Samsung A055 Repuesto Pin Plaqueta",
-      "precio": 6645,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1831585361-placa-de-carga-a05-para-samsung-a055-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_677833-MLA113050256845_062026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_677833-MLA113050256845_062026-O.webp",
-        "https://http2.mlstatic.com/D_656606-MLA111926422436_062026-O.webp",
-        "https://http2.mlstatic.com/D_705787-MLA113050019701_062026-O.webp",
-        "https://http2.mlstatic.com/D_843953-MLA111926302656_062026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_646935-MLA120234769858_112026-O.jpg",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "A05",
-      "pantalla": null,
-      "color": null,
-      "modelo": "A05 A055",
-      "gtin": null,
       "opiniones": {
-        "nota": 4.4,
-        "total": 5
+        "nota": 4.7,
+        "total": 6
       }
     },
     {
@@ -7774,7 +7917,7 @@
     {
       "id": "MLA3786532656",
       "titulo": "Placa De Carga A71 Para Samsung A715 Repuesto Pin Plaqueta",
-      "precio": 11283,
+      "precio": 11386,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786532656-placa-de-carga-a71-para-samsung-a715-repuesto-pin-plaqueta-_JM",
       "foto": "https://http2.mlstatic.com/D_741248-MLA114775025922_082026-O.webp",
@@ -7979,5 +8122,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 103
+  "opiniones_leidas": 112
 }

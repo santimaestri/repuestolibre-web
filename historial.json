@@ -302,6 +302,20 @@
   ],
   "tipo": "placas-de-carga"
  },
+ "p/MLA1882518091.html": {
+  "titulo": "Modulo G14 G54 G64 G55 G32 G73 G54 Power Calidad Incell Negro",
+  "grupo": "Motorola",
+  "modelos": [
+   "moto-g14",
+   "moto-g54",
+   "moto-g64",
+   "moto-g55",
+   "moto-g32",
+   "moto-g73",
+   "moto-g54-power"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
  "p/MLA1981981105.html": {
   "titulo": "Modulo Edge 60 60s 60 Fusion Xt2503-4 Incell Para Motorola",
   "grupo": "Motorola",
@@ -1394,6 +1408,22 @@
   "grupo": "iPhone",
   "modelos": [
    "iphone-14-pro-max"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
+ "p/MLA3564260736.html": {
+  "titulo": "Modulo Para iPhone 15 Pro Incell Kd Hd Ic Gs Negro",
+  "grupo": "iPhone",
+  "modelos": [
+   "iphone-15-pro"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
+ "p/MLA3576624746.html": {
+  "titulo": "Modulo Para iPhone 15 Pro Max Incell Con Ic Negro",
+  "grupo": "iPhone",
+  "modelos": [
+   "iphone-15-pro-max"
   ],
   "tipo": "modulos-de-pantalla"
  },
@@ -3394,6 +3424,10 @@
   "titulo": "Repuestos para Moto G13",
   "grupo": "Motorola"
  },
+ "repuestos/moto-g14/": {
+  "titulo": "Repuestos para Moto G14",
+  "grupo": "Motorola"
+ },
  "repuestos/moto-g17-power/": {
   "titulo": "Repuestos para Moto G17 Power",
   "grupo": "Motorola"
@@ -3438,6 +3472,18 @@
   "titulo": "Repuestos para Moto G52",
   "grupo": "Motorola"
  },
+ "repuestos/moto-g54-power/": {
+  "titulo": "Repuestos para Moto G54 Power",
+  "grupo": "Motorola"
+ },
+ "repuestos/moto-g54/": {
+  "titulo": "Repuestos para Moto G54",
+  "grupo": "Motorola"
+ },
+ "repuestos/moto-g55/": {
+  "titulo": "Repuestos para Moto G55",
+  "grupo": "Motorola"
+ },
  "repuestos/moto-g56/": {
   "titulo": "Repuestos para Moto G56",
   "grupo": "Motorola"
@@ -3452,6 +3498,10 @@
  },
  "repuestos/moto-g60s/": {
   "titulo": "Repuestos para Moto G60s",
+  "grupo": "Motorola"
+ },
+ "repuestos/moto-g64/": {
+  "titulo": "Repuestos para Moto G64",
   "grupo": "Motorola"
  },
  "repuestos/moto-g67-power/": {
