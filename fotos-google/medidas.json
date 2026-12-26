@@ -326,10 +326,6 @@
   "h": 1200,
   "w": 525
  },
- "https://http2.mlstatic.com/D_710348-MLA117717145084_102026-F.jpg": {
-  "h": 1200,
-  "w": 594
- },
  "https://http2.mlstatic.com/D_710365-MLA114774881224_082026-F.webp": {
   "h": 530,
   "w": 1200
@@ -644,10 +640,6 @@
   "h": 242,
   "w": 1200
  },
- "https://http2.mlstatic.com/D_785643-MLA108102609154_032026-F.jpg": {
-  "h": 1200,
-  "w": 669
- },
  "https://http2.mlstatic.com/D_785913-MLA118912751863_102026-F.jpg": {
   "archivo": "785913-MLA118912751863_102026.jpg",
   "h": 1199,
@@ -719,6 +711,11 @@
   "archivo": "803999-MLA117263457904_102026.jpg",
   "h": 189,
   "w": 1188
+ },
+ "https://http2.mlstatic.com/D_804548-MLA121456138369_112026-F.jpg": {
+  "archivo": "804548-MLA121456138369_112026.jpg",
+  "h": 253,
+  "w": 1200
  },
  "https://http2.mlstatic.com/D_804605-MLA119996304605_102026-F.webp": {
   "archivo": "804605-MLA119996304605_102026.jpg",
@@ -872,11 +869,6 @@
   "archivo": "854754-MLA122943707127_122026.jpg",
   "h": 236,
   "w": 1200
- },
- "https://http2.mlstatic.com/D_856400-MLA119336802941_102026-F.webp": {
-  "archivo": "856400-MLA119336802941_102026.jpg",
-  "h": 1200,
-  "w": 365
  },
  "https://http2.mlstatic.com/D_856443-MLA117716621792_102026-F.jpg": {
   "archivo": "856443-MLA117716621792_102026.jpg",
@@ -1212,6 +1204,11 @@
   "h": 1200,
   "w": 1101
  },
+ "https://http2.mlstatic.com/D_956403-MLA118273330220_102026-F.webp": {
+  "archivo": "956403-MLA118273330220_102026.jpg",
+  "h": 255,
+  "w": 1200
+ },
  "https://http2.mlstatic.com/D_957540-MLA117374503214_102026-F.webp": {
   "archivo": "957540-MLA117374503214_102026.jpg",
   "h": 1200,
@@ -1281,11 +1278,6 @@
   "h": 854,
   "w": 1200
  },
- "https://http2.mlstatic.com/D_980764-MLA118971220843_102026-F.webp": {
-  "archivo": "980764-MLA118971220843_102026.jpg",
-  "h": 1200,
-  "w": 256
- },
  "https://http2.mlstatic.com/D_981891-MLA93450648195_092025-F.jpg": {
   "h": 1155,
   "w": 1200
@@ -1319,10 +1311,6 @@
  "https://http2.mlstatic.com/D_990648-MLA119166909780_112026-F.jpg": {
   "h": 1197,
   "w": 993
- },
- "https://http2.mlstatic.com/D_990717-MLA116144851083_082026-F.jpg": {
-  "h": 617,
-  "w": 1200
  },
  "https://http2.mlstatic.com/D_990764-MLA117717145072_102026-F.jpg": {
   "h": 1200,
