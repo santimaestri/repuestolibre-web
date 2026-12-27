@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -344,33 +344,6 @@
       "opiniones": {
         "nota": 5,
         "total": 1
-      }
-    },
-    {
-      "id": "MLA4085232528",
-      "titulo": "Juego De Hongos Palanca Repuesto Para Joystick Ps5 Negro",
-      "precio": 3449,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4085232528-juego-de-hongos-palanca-repuesto-para-joystick-ps5-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_702011-MLA119554639121_102026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_702011-MLA119554639121_102026-O.webp",
-        "https://http2.mlstatic.com/D_850607-MLA119555022235_102026-O.webp",
-        "https://http2.mlstatic.com/D_808133-MLA117927214802_102026-O.webp",
-        "https://http2.mlstatic.com/D_733259-MLA118680893462_102026-O.jpg",
-        "https://http2.mlstatic.com/D_756176-MLA118680492682_102026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para Joystick PS5",
-      "gtin": null,
-      "opiniones": {
-        "nota": 4.9,
-        "total": 135
       }
     },
     {
@@ -860,6 +833,58 @@
       }
     },
     {
+      "id": "MLA2375574755",
+      "titulo": "Modulo Stick Besavior Repuesto Para Ps5 Dualsense Edge",
+      "precio": 89999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2375574755-modulo-stick-besavior-repuesto-para-ps5-dualsense-edge-_JM",
+      "foto": "https://http2.mlstatic.com/D_645605-MLA123642474905_122026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_645605-MLA123642474905_122026-O.webp",
+        "https://http2.mlstatic.com/D_662121-MLA121808802466_122026-O.jpg",
+        "https://http2.mlstatic.com/D_670519-MLA121809038620_122026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
+        "https://http2.mlstatic.com/D_779860-MLA121451713563_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5 DualSense Edge",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
+      "id": "MLA2375587619",
+      "titulo": "Modulo Stick Besavior Tmr Anti Drift Para Ps5 Dualsense Edge",
+      "precio": 119999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2375587619-modulo-stick-besavior-tmr-anti-drift-para-ps5-dualsense-edge-_JM",
+      "foto": "https://http2.mlstatic.com/D_874607-MLA123641849727_122026-O.webp",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_874607-MLA123641849727_122026-O.webp",
+        "https://http2.mlstatic.com/D_702887-MLA121809028364_122026-O.jpg",
+        "https://http2.mlstatic.com/D_652058-MLA121809351924_122026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
+        "https://http2.mlstatic.com/D_779860-MLA121451713563_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5 DualSense Edge",
+      "gtin": null,
+      "opiniones": null
+    },
+    {
       "id": "MLA2317363549",
       "titulo": "Par De Resortes Gatillo Joystick Ps4 Jdm-030 Jdm-040 Jdm-055",
       "precio": 2999,
@@ -1061,38 +1086,8 @@
       "modelo": "Joycon",
       "gtin": "7798360782089",
       "opiniones": {
-        "nota": 4,
-        "total": 1
-      }
-    },
-    {
-      "id": "MLA1758177611",
-      "titulo": "Repuesto Stick Alps Analogico Compatible Con Ps4",
-      "precio": 4799,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1758177611-repuesto-stick-alps-analogico-compatible-con-ps4-_JM",
-      "foto": "https://http2.mlstatic.com/D_816200-MLA110700775345_042026-O.webp",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_816200-MLA110700775345_042026-O.webp",
-        "https://http2.mlstatic.com/D_810891-MLA110698942713_042026-O.webp",
-        "https://http2.mlstatic.com/D_868940-MLA110696721565_042026-O.jpg",
-        "https://http2.mlstatic.com/D_881958-MLA110698300123_042026-O.webp",
-        "https://http2.mlstatic.com/D_650557-MLA110696632499_042026-O.jpg",
-        "https://http2.mlstatic.com/D_836271-MLA110698390825_042026-O.webp",
-        "https://http2.mlstatic.com/D_726957-MLA109806682198_042026-O.jpg",
-        "https://http2.mlstatic.com/D_749371-MLA110698300455_042026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "PS4",
-      "gtin": "7798360782164",
-      "opiniones": {
         "nota": 4.5,
-        "total": 8
+        "total": 2
       }
     },
     {
@@ -1124,6 +1119,32 @@
         "nota": 4.8,
         "total": 8
       }
+    },
+    {
+      "id": "MLA2375599987",
+      "titulo": "Stick Besavior Tmr Tension Ajustable Para Ps5 Dualsense Edge",
+      "precio": 139999,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2375599987-stick-besavior-tmr-tension-ajustable-para-ps5-dualsense-edge-_JM",
+      "foto": "https://http2.mlstatic.com/D_903826-MLA123641379283_122026-O.jpg",
+      "grupo": "Consolas",
+      "full": true,
+      "envio_gratis": true,
+      "fotos": [
+        "https://http2.mlstatic.com/D_903826-MLA123641379283_122026-O.jpg",
+        "https://http2.mlstatic.com/D_640116-MLA123641644221_122026-O.webp",
+        "https://http2.mlstatic.com/D_858655-MLA123641082147_122026-O.webp",
+        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
+        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
+        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg",
+        "https://http2.mlstatic.com/D_779860-MLA121451713563_112026-O.jpg"
+      ],
+      "compatibles": null,
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para Joystick PS5 DualSense Edge",
+      "gtin": null,
+      "opiniones": null
     },
     {
       "id": "MLA3714477856",
@@ -1478,7 +1499,7 @@
       "gtin": "7798360782515",
       "opiniones": {
         "nota": 4.8,
-        "total": 131
+        "total": 132
       }
     },
     {
@@ -1505,7 +1526,7 @@
       "gtin": "7798360782768",
       "opiniones": {
         "nota": 4.8,
-        "total": 62
+        "total": 63
       }
     },
     {
@@ -2817,36 +2838,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA3065817032",
-      "titulo": "Modulo Para iPhone 13 Pro Max Incell Kd Ic Negro",
-      "precio": 55799,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3065817032-modulo-para-iphone-13-pro-max-incell-kd-ic-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_742094-MLA116649402902_092026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_742094-MLA116649402902_092026-O.webp",
-        "https://http2.mlstatic.com/D_656619-MLA108102845668_032026-O.jpg",
-        "https://http2.mlstatic.com/D_886258-MLA108881126421_032026-O.webp",
-        "https://http2.mlstatic.com/D_990866-MLA108880711847_032026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp"
-      ],
-      "compatibles": "13 pro max",
-      "pantalla": "Incell",
-      "color": "Negro",
-      "modelo": "13 pro max",
-      "gtin": "7798360782096",
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
       "id": "MLA3065844098",
       "titulo": "Modulo Para iPhone 14 Incell Kd Hd Ic Negro",
       "precio": 48047,
@@ -2927,7 +2918,7 @@
       "gtin": "7798360782119",
       "opiniones": {
         "nota": 5,
-        "total": 7
+        "total": 8
       }
     },
     {
@@ -4093,32 +4084,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA3854244222",
-      "titulo": "Flex Main G8 Play Para Motorola Repuesto",
-      "precio": 3932,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854244222-flex-main-g8-play-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_834709-MLA118971020983_102026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_834709-MLA118971020983_102026-O.jpg",
-        "https://http2.mlstatic.com/D_990655-MLA117374782598_102026-O.jpg",
-        "https://http2.mlstatic.com/D_926082-MLA117374260138_102026-O.webp",
-        "https://http2.mlstatic.com/D_687496-MLA117912907529_092026-O.webp",
-        "https://http2.mlstatic.com/D_807622-MLA117912141505_092026-O.webp",
-        "https://http2.mlstatic.com/D_790038-MLA117912843063_092026-O.jpg",
-        "https://http2.mlstatic.com/D_818528-MLA117912200687_092026-O.jpg"
-      ],
-      "compatibles": "Moto g8 play",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para G8 Play",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
       "id": "MLA3854319540",
       "titulo": "Flex Main G9 Power Para Motorola Repuesto",
       "precio": 4600,
@@ -4173,30 +4138,6 @@
         "nota": 4.8,
         "total": 117
       }
-    },
-    {
-      "id": "MLA2189787347",
-      "titulo": "Flex Power Volumen E22 Y E22i Para Motorola Repuesto",
-      "precio": 3340,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2189787347-flex-power-volumen-e22-y-e22i-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_856443-MLA117716621792_102026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_856443-MLA117716621792_102026-O.jpg",
-        "https://http2.mlstatic.com/D_947595-MLA119337268865_102026-O.jpg",
-        "https://http2.mlstatic.com/D_790374-MLA119337006879_102026-O.jpg",
-        "https://http2.mlstatic.com/D_841844-MLA118681035548_102026-O.webp",
-        "https://http2.mlstatic.com/D_854686-MLA120355786197_102026-O.jpg"
-      ],
-      "compatibles": "Moto e22i",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E22 E22i",
-      "gtin": null,
-      "opiniones": null
     },
     {
       "id": "MLA4079029938",
@@ -4428,7 +4369,10 @@
       "color": null,
       "modelo": "Para G22 E32",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4079408698",
@@ -4730,7 +4674,10 @@
       "color": "Negro",
       "modelo": "Moto Edge 50 Pro / Edge 50 / XT2403",
       "gtin": "7798360782010",
-      "opiniones": null
+      "opiniones": {
+        "nota": 3.7,
+        "total": 6
+      }
     },
     {
       "id": "MLA1981981105",
@@ -5007,64 +4954,6 @@
       "opiniones": {
         "nota": 5,
         "total": 1
-      }
-    },
-    {
-      "id": "MLA3786098444",
-      "titulo": "Placa De Carga E32 Para Motorola Xt2227 Repuesto Pin",
-      "precio": 4453,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786098444-placa-de-carga-e32-para-motorola-xt2227-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_949442-MLA116138032695_082026-O.jpg",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_949442-MLA116138032695_082026-O.jpg",
-        "https://http2.mlstatic.com/D_845176-MLA116138412003_082026-O.webp",
-        "https://http2.mlstatic.com/D_988791-MLA114769230844_082026-O.webp",
-        "https://http2.mlstatic.com/D_721363-MLA116138707397_082026-O.jpg",
-        "https://http2.mlstatic.com/D_926618-MLA114769114408_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_809156-MLA116138529889_082026-O.jpg"
-      ],
-      "compatibles": "Moto e32",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E32",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
-      "id": "MLA3786570952",
-      "titulo": "Placa De Carga E6s Para Motorola Xt2053-1/-2 Repuesto Pin",
-      "precio": 3926,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786570952-placa-de-carga-e6s-para-motorola-xt2053-1-2-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_768834-MLA114775027930_082026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_768834-MLA114775027930_082026-O.webp",
-        "https://http2.mlstatic.com/D_613468-MLA114774881636_082026-O.webp",
-        "https://http2.mlstatic.com/D_723981-MLA114774937934_082026-O.webp",
-        "https://http2.mlstatic.com/D_796562-MLA116144417513_082026-O.webp",
-        "https://http2.mlstatic.com/D_935701-MLA114774997660_082026-O.jpg",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_721855-MLA116144824019_082026-O.webp"
-      ],
-      "compatibles": "XT2053-1/-2",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para E6s",
-      "gtin": null,
-      "opiniones": {
-        "nota": 4.7,
-        "total": 3
       }
     },
     {
@@ -5417,36 +5306,6 @@
       "opiniones": null
     },
     {
-      "id": "MLA1678684841",
-      "titulo": "Modulo A52s 5g A528 Con Marco Pantalla Calidad Incell Hd Negro",
-      "precio": 45499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1678684841-modulo-a52s-5g-a528-con-marco-pantalla-calidad-incell-hd-negro-_JM",
-      "foto": "https://http2.mlstatic.com/D_983425-MLA106727509118_022026-O.webp",
-      "grupo": "Otros",
-      "full": true,
-      "envio_gratis": true,
-      "fotos": [
-        "https://http2.mlstatic.com/D_983425-MLA106727509118_022026-O.webp",
-        "https://http2.mlstatic.com/D_835914-MLA106726767992_022026-O.jpg",
-        "https://http2.mlstatic.com/D_778087-MLA107393644903_022026-O.webp",
-        "https://http2.mlstatic.com/D_655091-MLA114664850560_082026-O.jpg",
-        "https://http2.mlstatic.com/D_884494-MLA114663966042_082026-O.webp",
-        "https://http2.mlstatic.com/D_725689-MLA116028317317_082026-O.webp",
-        "https://http2.mlstatic.com/D_783976-MLA114664526918_082026-O.webp",
-        "https://http2.mlstatic.com/D_944094-MLA121152283430_122026-O.webp"
-      ],
-      "compatibles": "A52s A528,SM-A528B,SM-A528B/DS,SM-A528N,Samsung",
-      "pantalla": "Incell CON MARCO",
-      "color": "Negro",
-      "modelo": "A52s A528 SM-A528B SM-A528B/DS SM-A528N",
-      "gtin": "7798360782430",
-      "opiniones": {
-        "nota": 5,
-        "total": 1
-      }
-    },
-    {
       "id": "MLA4062068496",
       "titulo": "Modulo Nubia Focus Pro Pantalla Calidad Fabrica Para Zte Negro",
       "precio": 32999,
@@ -5543,30 +5402,6 @@
       "pantalla": null,
       "color": null,
       "modelo": "Para A03",
-      "gtin": null,
-      "opiniones": null
-    },
-    {
-      "id": "MLA2225362445",
-      "titulo": "Conector Fpc Display A03s Para Samsung Repuesto",
-      "precio": 2670,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-2225362445-conector-fpc-display-a03s-para-samsung-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_739790-MLA119997010611_102026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_739790-MLA119997010611_102026-O.webp",
-        "https://http2.mlstatic.com/D_601482-MLA118347867058_102026-O.jpg",
-        "https://http2.mlstatic.com/D_766984-MLA119996482837_102026-O.webp",
-        "https://http2.mlstatic.com/D_768513-MLA122562168041_112026-O.webp",
-        "https://http2.mlstatic.com/D_910704-MLA120356021261_102026-O.jpg"
-      ],
-      "compatibles": "Galaxy a03s",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A03s",
       "gtin": null,
       "opiniones": null
     },
@@ -8043,5 +7878,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 105
+  "opiniones_leidas": 101
 }

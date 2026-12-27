@@ -79,8 +79,6 @@
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g9-plus/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g9-power/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-one-macro/</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e22/</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e22i/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e6-play/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-edge-20-lite/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g13/</loc></url>
@@ -112,13 +110,14 @@
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g56/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g57/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-g67-power/</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e22/</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e22i/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e22s/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e30/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/moto-e40/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a02s/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a03-core/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a03/</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a03s/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a04/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a04e/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a04s/</loc></url>
@@ -147,6 +146,7 @@
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-s22-ultra/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a32-4g/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a02/</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a03s/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a22-4g/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-a34/</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/repuestos/samsung-m12/</loc></url>
@@ -172,7 +172,6 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1750560539.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3196238068.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4119018726.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA4085232528.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1748847659.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4183322828.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4084887054.html</loc></url>
@@ -190,6 +189,8 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3309626842.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1785616105.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1785568207.html</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/p/MLA2375574755.html</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/p/MLA2375587619.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2317363549.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4234857758.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2229384041.html</loc></url>
@@ -197,8 +198,8 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1758478661.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3218665864.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1785443339.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA1758177611.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1758488141.html</loc></url>
+<url><loc>https://www.repuestolibre.com.ar/p/MLA2375599987.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3714477856.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3923750946.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3983118166.html</loc></url>
@@ -265,7 +266,6 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3799285082.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1998485387.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3564244994.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA3065817032.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3065844098.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3564248346.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3065845172.html</loc></url>
@@ -313,10 +313,8 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2032608401.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3854244206.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3854244176.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA3854244222.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3854319540.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2189831779.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA2189787347.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4079029938.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2189835141.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2189833807.html</loc></url>
@@ -348,8 +346,6 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3923747120.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1831562645.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA1831576923.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA3786098444.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA3786570952.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3449583742.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3449583996.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA3786098498.html</loc></url>
@@ -363,12 +359,10 @@
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2221004211.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4108925824.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2221004199.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA1678684841.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4062068496.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4113346012.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2286798945.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2225375225.html</loc></url>
-<url><loc>https://www.repuestolibre.com.ar/p/MLA2225362445.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4113346348.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA4195046650.html</loc></url>
 <url><loc>https://www.repuestolibre.com.ar/p/MLA2220155757.html</loc></url>

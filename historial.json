@@ -1150,6 +1150,30 @@
   ],
   "tipo": "gatillos-y-botones"
  },
+ "p/MLA2375574755.html": {
+  "titulo": "Modulo Stick Besavior Repuesto Para Ps5 Dualsense Edge",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-5"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
+ "p/MLA2375587619.html": {
+  "titulo": "Modulo Stick Besavior Tmr Anti Drift Para Ps5 Dualsense Edge",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-5"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
+ "p/MLA2375599987.html": {
+  "titulo": "Stick Besavior Tmr Tension Ajustable Para Ps5 Dualsense Edge",
+  "grupo": "Consolas",
+  "modelos": [
+   "playstation-5"
+  ],
+  "tipo": "sticks-analogicos"
+ },
  "p/MLA2779128560.html": {
   "titulo": "Modulo Pantalla Para iPhone 13 Incell Ic Removible Negro",
   "grupo": "iPhone",
