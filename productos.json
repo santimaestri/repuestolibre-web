@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "productos": [
     {
       "id": "MLA4183259404",
@@ -619,41 +619,11 @@
       "compatibles": null,
       "pantalla": null,
       "color": null,
-      "modelo": "Compatible con Xbox one series x s",
+      "modelo": "1914 (Xbox Series X/S)",
       "gtin": "7798360782072",
       "opiniones": {
         "nota": 4.6,
         "total": 11
-      }
-    },
-    {
-      "id": "MLA1992398029",
-      "titulo": "Lb Rb Bumper Para Joystick 1914 Xbox Series X Y S Blanco",
-      "precio": 5219,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-1992398029-lb-rb-bumper-para-joystick-1914-xbox-series-x-y-s-blanco-_JM",
-      "foto": "https://http2.mlstatic.com/D_646177-MLA118970747291_102026-O.jpg",
-      "grupo": "Consolas",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_646177-MLA118970747291_102026-O.jpg",
-        "https://http2.mlstatic.com/D_990756-MLA117374217348_102026-O.webp",
-        "https://http2.mlstatic.com/D_731510-MLA118971036999_102026-O.jpg",
-        "https://http2.mlstatic.com/D_781592-MLA118680487692_102026-O.jpg",
-        "https://http2.mlstatic.com/D_684739-MLA118680487694_102026-O.jpg",
-        "https://http2.mlstatic.com/D_970450-MLA119723739008_112026-O.webp",
-        "https://http2.mlstatic.com/D_777336-MLA119723532818_112026-O.webp",
-        "https://http2.mlstatic.com/D_654597-MLA121452566965_112026-O.jpg"
-      ],
-      "compatibles": null,
-      "pantalla": null,
-      "color": null,
-      "modelo": "Compatible con Xbox one series x s",
-      "gtin": null,
-      "opiniones": {
-        "nota": 4.9,
-        "total": 18
       }
     },
     {
@@ -740,7 +710,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 5,
-        "total": 1
+        "total": 2
       }
     },
     {
@@ -1199,7 +1169,7 @@
       "gtin": null,
       "opiniones": {
         "nota": 4.9,
-        "total": 13
+        "total": 14
       }
     },
     {
@@ -1340,7 +1310,7 @@
     {
       "id": "MLA2097265714",
       "titulo": "Pegamento B7000 3ml Transparente",
-      "precio": 2394,
+      "precio": 2202,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2097265714-pegamento-b7000-3ml-transparente-_JM",
       "foto": "https://http2.mlstatic.com/D_635469-MLA93447339863_092025-O.jpg",
@@ -1441,7 +1411,7 @@
       "gtin": "7798360782751",
       "opiniones": {
         "nota": 4.7,
-        "total": 186
+        "total": 188
       }
     },
     {
@@ -2315,6 +2285,64 @@
       "opiniones": null
     },
     {
+      "id": "MLA3923747064",
+      "titulo": "Flex Power Volumen Para iPhone 13 Repuesto",
+      "precio": 7344,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-3923747064-flex-power-volumen-para-iphone-13-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_640687-MLA117802184897_092026-O.jpg",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_640687-MLA117802184897_092026-O.jpg",
+        "https://http2.mlstatic.com/D_885724-MLA115863761212_092026-O.webp",
+        "https://http2.mlstatic.com/D_720679-MLA115863731436_092026-O.webp",
+        "https://http2.mlstatic.com/D_806784-MLA117912560509_092026-O.webp",
+        "https://http2.mlstatic.com/D_807622-MLA117912141505_092026-O.webp",
+        "https://http2.mlstatic.com/D_790038-MLA117912843063_092026-O.jpg",
+        "https://http2.mlstatic.com/D_818528-MLA117912200687_092026-O.jpg"
+      ],
+      "compatibles": "A2482",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para iPhone 13",
+      "gtin": "7798360780634",
+      "opiniones": {
+        "nota": 4.9,
+        "total": 42
+      }
+    },
+    {
+      "id": "MLA2100007615",
+      "titulo": "Flex Power Volumen Para iPhone 14 Pro Max Repuesto",
+      "precio": 14348,
+      "precio_antes": null,
+      "url": "https://articulo.mercadolibre.com.ar/MLA-2100007615-flex-power-volumen-para-iphone-14-pro-max-repuesto-_JM",
+      "foto": "https://http2.mlstatic.com/D_782180-MLA118971763429_102026-O.webp",
+      "grupo": "iPhone",
+      "full": true,
+      "envio_gratis": false,
+      "fotos": [
+        "https://http2.mlstatic.com/D_782180-MLA118971763429_102026-O.webp",
+        "https://http2.mlstatic.com/D_831275-MLA118971734349_102026-O.webp",
+        "https://http2.mlstatic.com/D_881707-MLA119467156387_102026-O.jpg",
+        "https://http2.mlstatic.com/D_886654-MLA117363281876_102026-O.jpg",
+        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
+        "https://http2.mlstatic.com/D_883784-MLA117363981494_102026-O.jpg",
+        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
+      ],
+      "compatibles": "iPhone 14 Pro Max",
+      "pantalla": null,
+      "color": null,
+      "modelo": "Para iphone 14 pro max",
+      "gtin": "7798360780580",
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
+    },
+    {
       "id": "MLA3923747170",
       "titulo": "Flex Power Volumen Para iPhone 14 Pro Repuesto",
       "precio": 12949,
@@ -2861,8 +2889,8 @@
       "modelo": "14",
       "gtin": "7798360782409",
       "opiniones": {
-        "nota": 4.3,
-        "total": 4
+        "nota": 4.4,
+        "total": 5
       }
     },
     {
@@ -3139,7 +3167,7 @@
     {
       "id": "MLA3854546174",
       "titulo": "Placa De Carga Para iPhone 12 Pro Max A2342 Repuesto Pin",
-      "precio": 8111,
+      "precio": 9448,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854546174-placa-de-carga-para-iphone-12-pro-max-a2342-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_810530-MLA115265164082_082026-O.jpg",
@@ -3333,35 +3361,6 @@
       }
     },
     {
-      "id": "MLA3854678346",
-      "titulo": "Placa De Carga Para iPhone 6s Plus A1634 Repuesto Pin",
-      "precio": 5499,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678346-placa-de-carga-para-iphone-6s-plus-a1634-repuesto-pin-_JM",
-      "foto": "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_998840-MLA115265305492_082026-O.jpg",
-        "https://http2.mlstatic.com/D_994400-MLA116670213141_082026-O.webp",
-        "https://http2.mlstatic.com/D_793384-MLA116670213151_082026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone 6s Plus",
-      "pantalla": null,
-      "color": null,
-      "modelo": "iPhone 6s Plus",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 2
-      }
-    },
-    {
       "id": "MLA3854678360",
       "titulo": "Placa De Carga Para iPhone 7 A1660 Repuesto Pin Plaqueta",
       "precio": 5999,
@@ -3467,35 +3466,6 @@
       "opiniones": {
         "nota": 5,
         "total": 4
-      }
-    },
-    {
-      "id": "MLA3854678506",
-      "titulo": "Placa De Carga Para iPhone XR A1984 Repuesto Pin Plaqueta",
-      "precio": 5586,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3854678506-placa-de-carga-para-iphone-xr-a1984-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_710439-MLA118970544105_102026-O.webp",
-      "grupo": "iPhone",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_710439-MLA118970544105_102026-O.webp",
-        "https://http2.mlstatic.com/D_807556-MLA118970863687_102026-O.jpg",
-        "https://http2.mlstatic.com/D_944858-MLA118970863695_102026-O.jpg",
-        "https://http2.mlstatic.com/D_905605-MLA114774764116_082026-O.webp",
-        "https://http2.mlstatic.com/D_687061-MLA116144966139_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_958530-MLA116144708221_082026-O.webp"
-      ],
-      "compatibles": "iPhone XR",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para iPhone Xr",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 2
       }
     },
     {
@@ -4261,7 +4231,10 @@
       "color": null,
       "modelo": "Para G10 G20 G30",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA4079116592",
@@ -4396,36 +4369,9 @@
       "opiniones": null
     },
     {
-      "id": "MLA4079408852",
-      "titulo": "Flex Power Volumen G42 Para Motorola Repuesto",
-      "precio": 3340,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-4079408852-flex-power-volumen-g42-para-motorola-repuesto-_JM",
-      "foto": "https://http2.mlstatic.com/D_662159-MLA119447937415_102026-O.webp",
-      "grupo": "Motorola",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_662159-MLA119447937415_102026-O.webp",
-        "https://http2.mlstatic.com/D_678772-MLA119448085273_102026-O.jpg",
-        "https://http2.mlstatic.com/D_601618-MLA119446728803_102026-O.webp",
-        "https://http2.mlstatic.com/D_828789-MLA118681246094_102026-O.jpg",
-        "https://http2.mlstatic.com/D_623106-MLA120868980977_112026-O.jpg"
-      ],
-      "compatibles": "Moto g42",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para G42",
-      "gtin": null,
-      "opiniones": {
-        "nota": 4.9,
-        "total": 13
-      }
-    },
-    {
       "id": "MLA4066444254",
       "titulo": "Flex Power Volumen G52 Para Motorola Repuesto",
-      "precio": 2599,
+      "precio": 2814,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-4066444254-flex-power-volumen-g52-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_623461-MLA119262722411_102026-O.webp",
@@ -4500,7 +4446,7 @@
     {
       "id": "MLA2189795797",
       "titulo": "Flex Power Volumen G9 Plus Para Motorola Repuesto",
-      "precio": 2499,
+      "precio": 2634,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2189795797-flex-power-volumen-g9-plus-para-motorola-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_682848-MLA117716621708_102026-O.webp",
@@ -4701,7 +4647,7 @@
       "gtin": "7798360781846",
       "opiniones": {
         "nota": 5,
-        "total": 3
+        "total": 4
       }
     },
     {
@@ -5013,7 +4959,7 @@
     {
       "id": "MLA3786570902",
       "titulo": "Placa De Carga G73 Para Motorola Xt2237-2 Repuesto Pin",
-      "precio": 4518,
+      "precio": 5252,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786570902-placa-de-carga-g73-para-motorola-xt2237-2-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_710365-MLA114774881224_082026-O.webp",
@@ -5415,7 +5361,10 @@
       "color": null,
       "modelo": "Para A04e",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA2220155757",
@@ -5564,7 +5513,7 @@
     {
       "id": "MLA2225375725",
       "titulo": "Conector Fpc Display A14 Para Samsung Repuesto",
-      "precio": 2670,
+      "precio": 2552,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-2225375725-conector-fpc-display-a14-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_612719-MLA118348278642_102026-O.webp",
@@ -6112,7 +6061,7 @@
     {
       "id": "MLA3854319382",
       "titulo": "Flex Main A32 4g Para Samsung Repuesto",
-      "precio": 3173,
+      "precio": 3346,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3854319382-flex-main-a32-4g-para-samsung-repuesto-_JM",
       "foto": "https://http2.mlstatic.com/D_616309-MLA118971079933_102026-O.webp",
@@ -6466,7 +6415,7 @@
       "gtin": "7798360781044",
       "opiniones": {
         "nota": 5,
-        "total": 1
+        "total": 2
       }
     },
     {
@@ -7282,7 +7231,7 @@
     {
       "id": "MLA3786570716",
       "titulo": "Placa De Carga A03 Core Para Samsung A032 Repuesto Pin",
-      "precio": 6009,
+      "precio": 6021,
       "precio_antes": null,
       "url": "https://articulo.mercadolibre.com.ar/MLA-3786570716-placa-de-carga-a03-core-para-samsung-a032-repuesto-pin-_JM",
       "foto": "https://http2.mlstatic.com/D_649303-MLA114774878530_082026-O.webp",
@@ -7304,8 +7253,8 @@
       "modelo": "Para Samsung A03 Core SM-A032",
       "gtin": null,
       "opiniones": {
-        "nota": 5,
-        "total": 1
+        "nota": 4.8,
+        "total": 39
       }
     },
     {
@@ -7504,35 +7453,6 @@
       }
     },
     {
-      "id": "MLA3786532636",
-      "titulo": "Placa De Carga A54 Para Samsung A546 Repuesto Pin Plaqueta",
-      "precio": 8869.12,
-      "precio_antes": null,
-      "url": "https://articulo.mercadolibre.com.ar/MLA-3786532636-placa-de-carga-a54-para-samsung-a546-repuesto-pin-plaqueta-_JM",
-      "foto": "https://http2.mlstatic.com/D_751754-MLA114775283638_082026-O.webp",
-      "grupo": "Samsung",
-      "full": true,
-      "envio_gratis": false,
-      "fotos": [
-        "https://http2.mlstatic.com/D_751754-MLA114775283638_082026-O.webp",
-        "https://http2.mlstatic.com/D_853841-MLA116144706789_082026-O.jpg",
-        "https://http2.mlstatic.com/D_742688-MLA116144415285_082026-O.jpg",
-        "https://http2.mlstatic.com/D_717937-MLA114774879574_082026-O.jpg",
-        "https://http2.mlstatic.com/D_613628-MLA116144706813_082026-O.webp",
-        "https://http2.mlstatic.com/D_991933-MLA117871520543_092026-O.webp",
-        "https://http2.mlstatic.com/D_875753-MLA114775283660_082026-O.jpg"
-      ],
-      "compatibles": "A546",
-      "pantalla": null,
-      "color": null,
-      "modelo": "Para A54",
-      "gtin": null,
-      "opiniones": {
-        "nota": 5,
-        "total": 3
-      }
-    },
-    {
       "id": "MLA3786532656",
       "titulo": "Placa De Carga A71 Para Samsung A715 Repuesto Pin Plaqueta",
       "precio": 11386,
@@ -7714,5 +7634,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 101
+  "opiniones_leidas": 106
 }
