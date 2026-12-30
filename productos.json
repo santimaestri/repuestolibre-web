@@ -1304,7 +1304,7 @@
       "gtin": "7798360781877",
       "opiniones": {
         "nota": 5,
-        "total": 9
+        "total": 10
       }
     },
     {
@@ -1469,7 +1469,7 @@
       "gtin": "7798360782515",
       "opiniones": {
         "nota": 4.8,
-        "total": 135
+        "total": 136
       }
     },
     {
@@ -2757,7 +2757,10 @@
       "color": null,
       "modelo": "Para iPhone Xs",
       "gtin": "7798360780733",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3799285134",
@@ -4075,8 +4078,8 @@
       "modelo": "Para E20",
       "gtin": null,
       "opiniones": {
-        "nota": 4.8,
-        "total": 117
+        "nota": 5,
+        "total": 4
       }
     },
     {
@@ -6945,7 +6948,10 @@
       "color": "Negro",
       "modelo": "Para A17",
       "gtin": "7798360780559",
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3366408290",
@@ -7129,7 +7135,10 @@
       "color": null,
       "modelo": "Para A02s",
       "gtin": null,
-      "opiniones": null
+      "opiniones": {
+        "nota": 5,
+        "total": 1
+      }
     },
     {
       "id": "MLA3786570716",
@@ -7512,5 +7521,5 @@
       "opiniones": null
     }
   ],
-  "opiniones_leidas": 98
+  "opiniones_leidas": 103
 }
