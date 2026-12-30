@@ -23,7 +23,7 @@ jobs:
           # Si ML frenó la nota de un producto hoy (429), queda la de la corrida anterior.
           jq --slurpfile viejo productos.json '(($viejo[0].productos // []) | map(select(.opiniones)) | map({key: .id, value: .opiniones}) | from_entries) as $v | .productos |= map(if (.opiniones == null) and ($v[.id] != null) then .opiniones = $v[.id] else . end)' nuevo.json > tmp.json && mv tmp.json productos.json && rm nuevo.json
           echo "con nota: $(jq '[.productos[]|select(.opiniones)]|length' productos.json)"
-      - name: Fotos cuadradas para Google (mínimo 500x500)
+      - name: Fotos cuadradas para Google (lado corto 1024 o más)
         run: |
           pip install --quiet pillow
           python3 fotos_google.py

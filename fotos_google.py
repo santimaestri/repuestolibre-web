@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Foto principal apta para Google Merchant Center (mínimo 500x500 desde el 31/01/2027).
+"""Foto principal apta para Google Merchant Center (lado corto de 1024 o más).
+
+El mínimo obligatorio de Google es 500x500 desde el 31/01/2027. La nota «Imágenes de alta
+resolución» de Merchant Center pide más: 1024 es una estimación (30/12/2026: 55 % medido, 52 % en Google).
 
 ML guarda muchas fotos de flex y placas angostas (ej. 1200x250). Para cada producto:
 - toma la foto principal en tamaño grande (-F, ~1200 px);
-- si el lado corto ya mide 500 o más, el feed usa esa URL de ML;
+- si el lado corto ya mide 1024 o más, el feed usa esa URL de ML;
 - si no, arma una copia cuadrada con fondo blanco en fotos-google/<foto>.jpg y el feed usa esa.
 
 Guarda las medidas en fotos-google/medidas.json para no volver a bajar lo ya medido.
@@ -20,7 +23,7 @@ from PIL import Image
 RAIZ = pathlib.Path(__file__).resolve().parent
 DIR = RAIZ / "fotos-google"
 MEDIDAS = DIR / "medidas.json"
-MINIMO = 500
+MINIMO = 1024
 
 
 def grande(u):
@@ -43,8 +46,15 @@ def main():
         if not u:
             continue
         usadas.add(u)
-        if u in medidas and (not medidas[u].get("archivo") or (DIR / medidas[u]["archivo"]).exists()):
-            continue
+        m = medidas.get(u)
+        if m:
+            # sirve lo ya medido si cumple el MINIMO de hoy (la copia mide el lado largo, o MINIMO)
+            if m.get("archivo"):
+                listo = (DIR / m["archivo"]).exists() and m.get("lado", max(m["w"], m["h"])) >= MINIMO
+            else:
+                listo = min(m["w"], m["h"]) >= MINIMO
+            if listo:
+                continue
         try:
             req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
             img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read()))
@@ -61,6 +71,7 @@ def main():
             if lado > 1200:
                 fondo = fondo.resize((1200, 1200), Image.LANCZOS)
             reg["archivo"] = nombre(u)
+            reg["lado"] = fondo.size[0]
             fondo.save(DIR / reg["archivo"], "JPEG", quality=85, optimize=True)
         medidas[u] = reg
     # se borra lo que ya no usa ningún producto
