@@ -1,9 +1,25 @@
 {
+ "p/MLA1504177227.html": {
+  "titulo": "Modulo Pantalla A22 5g Para Samsung Calidad Fabrica Negro",
+  "grupo": "Samsung",
+  "modelos": [
+   "samsung-a22-5g"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
  "p/MLA1504226807.html": {
   "titulo": "Modulo A31 Para Samsung Incell Pantalla Con Marco Negro",
   "grupo": "Samsung",
   "modelos": [
    "samsung-a31"
+  ],
+  "tipo": "modulos-de-pantalla"
+ },
+ "p/MLA1504413673.html": {
+  "titulo": "Modulo G13 Calidad Original Pantalla Para Motorola Moto Negro",
+  "grupo": "Motorola",
+  "modelos": [
+   "moto-g13"
   ],
   "tipo": "modulos-de-pantalla"
  },
@@ -3702,6 +3718,10 @@
  },
  "repuestos/samsung-a22-4g/": {
   "titulo": "Repuestos para Samsung A22 4G",
+  "grupo": "Samsung"
+ },
+ "repuestos/samsung-a22-5g/": {
+  "titulo": "Repuestos para Samsung A22 5G",
   "grupo": "Samsung"
  },
  "repuestos/samsung-a23-4g/": {
